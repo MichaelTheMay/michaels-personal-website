@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-28",
   "issues": [
+    {
+      "date": "2026-11-28",
+      "title": "Scoped multiplayer harnesses and local-model runtimes outpace single-user chatbots",
+      "blurb": "Today's picks center on team-scoped memory sandboxes, local-LLM permission gates, context governors, and microVM control planes that power users can clone and wire into durable loops. Fresh GitHub velocity favors obscure harness factories and isolation layers over household CLIs."
+    },
     {
       "date": "2026-11-27",
       "title": "MicroVM isolation and pluggable control planes that let power users own every agent loop",
@@ -348,6 +353,162 @@
     }
   ],
   "items": [
+    {
+      "id": "trail-code-2026-11-28",
+      "title": "Trail-Code",
+      "authors": "trailhq",
+      "source": "GitHub",
+      "url": "https://github.com/trailhq/Trail-Code",
+      "type": "tool",
+      "dateAdded": "2026-11-28",
+      "summary": "Self-learning context layer that builds a tree-sitter code map plus team learnings so coding agents query structure and decisions instead of dumping files.",
+      "tags": [
+        "context",
+        "knowledge-graph",
+        "tree-sitter",
+        "coding-agent"
+      ],
+      "usecase": "Use it to give any coding agent a live per-repo knowledge graph that refreshes on uncommitted edits.",
+      "returning": false
+    },
+    {
+      "id": "graft-flyingrobots-2026-11-28",
+      "title": "Graft (flyingrobots)",
+      "authors": "flyingrobots",
+      "source": "GitHub",
+      "url": "https://github.com/flyingrobots/graft",
+      "type": "tool",
+      "dateAdded": "2026-11-28",
+      "summary": "Context governor that sits between agents and the filesystem, returning minimal structurally correct views with receipts instead of raw dumps.",
+      "tags": [
+        "context",
+        "governor",
+        "mcp",
+        "coding"
+      ],
+      "usecase": "Use it to enforce read policy and cut token waste on large modules and lockfiles.",
+      "returning": false
+    },
+    {
+      "id": "e2b-2026-11-28",
+      "title": "E2B",
+      "authors": "e2b-dev",
+      "source": "GitHub",
+      "url": "https://github.com/e2b-dev/E2B",
+      "type": "repo",
+      "dateAdded": "2026-11-28",
+      "summary": "Open-source Firecracker microVM sandboxes with SDKs for secure code execution, custom templates, and pause/resume for agent workloads.",
+      "tags": [
+        "sandbox",
+        "microvm",
+        "firecracker",
+        "sdk"
+      ],
+      "usecase": "Use it to give agents isolated Linux machines that boot from snapshots in under 200 ms.",
+      "returning": false
+    },
+    {
+      "id": "e2b-runtime-2026-11-28",
+      "title": "E2B Runtime",
+      "authors": "e2b-dev",
+      "source": "GitHub",
+      "url": "https://github.com/e2b-dev/runtime",
+      "type": "repo",
+      "dateAdded": "2026-11-28",
+      "summary": "Go control plane and orchestrator behind E2B that drives Firecracker, edge routing, and template builds for cloud or self-hosted.",
+      "tags": [
+        "runtime",
+        "control-plane",
+        "microvm",
+        "go"
+      ],
+      "usecase": "Use it to self-host the full agent sandbox stack including pause/resume and multi-tenant isolation.",
+      "returning": false
+    },
+    {
+      "id": "graft-coconinja2-2026-11-28",
+      "title": "Graft (coconinja2)",
+      "authors": "coconinja2",
+      "source": "GitHub",
+      "url": "https://github.com/coconinja2/graft",
+      "type": "harness",
+      "dateAdded": "2026-11-28",
+      "summary": "Shared resource coordination layer bringing mutexes, signals and deadlock detection to parallel coding agent fleets.",
+      "tags": [
+        "coordination",
+        "parallel",
+        "mutex",
+        "coding"
+      ],
+      "usecase": "Use it to let multiple agents claim files and broadcast discoveries without merge conflicts.",
+      "returning": false
+    },
+    {
+      "id": "headroom-2026-11-28",
+      "title": "Headroom",
+      "authors": "headroomlabs-ai",
+      "source": "GitHub",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "type": "tool",
+      "dateAdded": "2026-11-28",
+      "summary": "Local reversible compressor for tool outputs, logs, JSON and history that cuts 60-95 percent tokens before the model.",
+      "tags": [
+        "compression",
+        "context",
+        "proxy",
+        "tokens"
+      ],
+      "usecase": "Use it as a proxy or library so long agent sessions stay under context limits without losing originals.",
+      "returning": false
+    },
+    {
+      "id": "sandbox-ai-agents-by-the-million-with-the-cosmonic-agent-sdk-2026-11-28",
+      "title": "Sandbox AI agents by the million with the Cosmonic Agent SDK",
+      "authors": "Cosmonic",
+      "source": "Cosmonic Blog",
+      "url": "https://cosmonic.com/blog/cosmonic-agent-sdk/",
+      "type": "release",
+      "dateAdded": "2026-11-28",
+      "summary": "The open-source Cosmonic Agent SDK lets every agent and tool run as a tiny wasmCloud component with millisecond starts and scale-to-zero. One host held 1.75 million idle agents at roughly 70 KB each while answering requests.",
+      "tags": [
+        "sandbox",
+        "wasm",
+        "scale",
+        "sdk"
+      ]
+    },
+    {
+      "id": "the-harness-is-the-new-runtime-running-ai-agents-as-first-class-kubernetes-workl-2026-11-28",
+      "title": "The Harness Is the New Runtime: Running AI Agents as First-Class Kubernetes Workloads",
+      "authors": "Naveen S",
+      "source": "DEV Community",
+      "url": "https://dev.to/naveens16/the-harness-is-the-new-runtime-running-ai-agents-as-first-class-kubernetes-workloads-29i0",
+      "type": "article",
+      "dateAdded": "2026-11-28",
+      "summary": "KubeCon talk recap argues agents need an execution layer above pods that understands idle lifetimes, suspend/resume and policy. Agent Substrate and related projects turn harnesses into the new operating system for production fleets.",
+      "tags": [
+        "kubernetes",
+        "harness",
+        "substrate",
+        "kubecon"
+      ]
+    },
+    {
+      "id": "e2b-2-66-adds-resizable-memory-and-acp-support-for-coding-agents-inside-sandboxe-2026-11-28",
+      "title": "E2B 2.66 adds resizable memory and ACP support for coding agents inside sandboxes",
+      "authors": "e2b-dev",
+      "source": "GitHub Releases",
+      "url": "https://github.com/e2b-dev/E2B/releases",
+      "type": "release",
+      "dateAdded": "2026-11-28",
+      "summary": "Latest E2B release lets templates declare maxMemoryMB and sandboxes pick memory and CPUs on create or resume. It also ships @e2b/acp so Agent Client Protocol agents such as goose or OpenCode run fully inside the microVM.",
+      "tags": [
+        "e2b",
+        "release",
+        "memory",
+        "acp"
+      ]
+    },
     {
       "id": "agy-fast-2026-11-27",
       "title": "agy-fast",
@@ -10656,157 +10817,6 @@
       ],
       "usecase": "Use it to route product tasks across Codex, Hermes, and Pi through one session-aware OpenAI-compatible endpoint.",
       "returning": false
-    },
-    {
-      "id": "prime-agent-2026-09-15",
-      "title": "Prime Agent",
-      "authors": "PrimeIntellect-ai",
-      "source": "GitHub",
-      "url": "https://github.com/PrimeIntellect-ai/prime-agent",
-      "type": "tool",
-      "dateAdded": "2026-09-15",
-      "summary": "Self-improving RLM coding and research agent with a continual harness for durable skills, memory, and subagents.",
-      "tags": [
-        "rlm",
-        "research",
-        "continual"
-      ],
-      "usecase": "Use it to run long-horizon research loops where context lives as REPL variables and refinable harness state.",
-      "returning": false
-    },
-    {
-      "id": "openrig-2026-09-15",
-      "title": "OpenRig",
-      "authors": "mvschwarz",
-      "source": "GitHub",
-      "url": "https://github.com/mvschwarz/openrig",
-      "type": "harness",
-      "dateAdded": "2026-09-15",
-      "summary": "YAML-defined multi-agent rig that boots mixed coding harnesses as a coordinated team.",
-      "tags": [
-        "multi-agent",
-        "yaml",
-        "orchestration"
-      ],
-      "usecase": "Use it to declare Claude-side and Codex-side agents in one config and launch them together.",
-      "returning": false
-    },
-    {
-      "id": "llmfit-2026-09-15",
-      "title": "llmfit",
-      "authors": "AlexsJones",
-      "source": "GitHub",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "type": "tool",
-      "dateAdded": "2026-09-15",
-      "summary": "Rust CLI and TUI that scores which local LLMs fit your CPU, RAM, and GPU before you wire them into agents.",
-      "tags": [
-        "local-llm",
-        "hardware",
-        "tui"
-      ],
-      "usecase": "Use it to pick quantizations and runtimes that actually sustain agent loops on your hardware.",
-      "returning": false
-    },
-    {
-      "id": "agent-browser-2026-09-15",
-      "title": "agent-browser",
-      "authors": "vercel-labs",
-      "source": "GitHub",
-      "url": "https://github.com/vercel-labs/agent-browser",
-      "type": "tool",
-      "dateAdded": "2026-09-15",
-      "summary": "Rust agent browser infrastructure aimed at fast, scriptable browser control for agent loops.",
-      "tags": [
-        "browser",
-        "rust",
-        "infra"
-      ],
-      "usecase": "Use it to give coding or research agents a low-latency browser surface without a full desktop stack.",
-      "returning": false
-    },
-    {
-      "id": "rig-2026-09-15",
-      "title": "rig",
-      "authors": "0xPlaygrounds",
-      "source": "GitHub",
-      "url": "https://github.com/0xPlaygrounds/rig",
-      "type": "repo",
-      "dateAdded": "2026-09-15",
-      "summary": "Rust agent framework for composing model providers, tools, and agent loops with strong typing.",
-      "tags": [
-        "rust",
-        "framework",
-        "agents"
-      ],
-      "usecase": "Use it to build custom systems-language agents that share one provider-agnostic core.",
-      "returning": false
-    },
-    {
-      "id": "agent-reliability-harness-2026-09-15",
-      "title": "Agent Reliability Harness",
-      "authors": "SUNRNEHUI",
-      "source": "GitHub",
-      "url": "https://github.com/SUNRNEHUI/agent-reliability-harness",
-      "type": "harness",
-      "dateAdded": "2026-09-15",
-      "summary": "Plan-native continuity layer with intent-to-contract synthesis, durable handoff, and evidence-based acceptance.",
-      "tags": [
-        "continuity",
-        "contracts",
-        "acceptance"
-      ],
-      "usecase": "Use it to keep multi-session coding work portable across model and runtime boundaries with audit modes.",
-      "returning": false
-    },
-    {
-      "id": "microsoft-agent-framework-harness-2026-09-15",
-      "title": "Microsoft Agent Framework Harness",
-      "authors": "Microsoft",
-      "source": "Microsoft Learn",
-      "url": "https://learn.microsoft.com/en-us/agent-framework/concepts/harness",
-      "type": "harness",
-      "dateAdded": "2026-09-15",
-      "summary": "Batteries-included harness agent for research, coding, and long-running work over any chat client.",
-      "tags": [
-        "dotnet",
-        "python",
-        "harness"
-      ],
-      "usecase": "Use it to wrap an IChatClient into sessioned multi-step agents with approval and context controls.",
-      "returning": false
-    },
-    {
-      "id": "aichat-2026-09-15",
-      "title": "aichat",
-      "authors": "sigoden",
-      "source": "GitHub",
-      "url": "https://github.com/sigoden/aichat",
-      "type": "tool",
-      "dateAdded": "2026-09-15",
-      "summary": "All-in-one Rust LLM CLI with shell integration, RAG, and agent-style tool use suitable as a thin local harness.",
-      "tags": [
-        "cli",
-        "rust",
-        "llm"
-      ],
-      "usecase": "Use it to script provider-agnostic tool loops from the terminal without a heavy IDE agent.",
-      "returning": false
-    },
-    {
-      "id": "what-is-an-agent-harness-the-architecture-behind-modern-coding-agents-2026-09-15",
-      "title": "What Is an Agent Harness? The Architecture Behind Modern Coding Agents",
-      "authors": "freeCodeCamp",
-      "source": "freeCodeCamp",
-      "url": "https://www.freecodecamp.org/news/what-is-an-agent-harness/",
-      "type": "article",
-      "dateAdded": "2026-09-15",
-      "summary": "Explains the harness as the runtime that decides recovery, tool policy, and context around a model core. Argues builders should treat harness choice as first-class infrastructure rather than an afterthought wrapper.",
-      "tags": [
-        "harness",
-        "architecture",
-        "essay"
-      ]
     }
   ]
 }

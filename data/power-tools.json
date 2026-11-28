@@ -1,7 +1,133 @@
 {
-  "lastUpdated": "2026-11-27",
-  "count": 649,
+  "lastUpdated": "2026-11-28",
+  "count": 653,
   "tools": [
+    {
+      "slug": "e2b",
+      "title": "E2B",
+      "authors": "e2b-dev",
+      "source": "GitHub",
+      "url": "https://github.com/e2b-dev/E2B",
+      "type": "repo",
+      "summary": "Open-source Firecracker microVM sandboxes with SDKs for secure code execution, custom templates, and pause/resume for agent workloads.",
+      "usecase": "Use it to give agents isolated Linux machines that boot from snapshots in under 200 ms.",
+      "tags": [
+        "sandbox",
+        "firecracker",
+        "code-execution",
+        "self-host"
+      ],
+      "firstSeen": "2026-09-10",
+      "lastSeen": "2026-11-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "runtime",
+      "title": "E2B Runtime",
+      "authors": "e2b-dev",
+      "source": "GitHub",
+      "url": "https://github.com/e2b-dev/runtime",
+      "type": "repo",
+      "summary": "Go control plane and orchestrator behind E2B that drives Firecracker, edge routing, and template builds for cloud or self-hosted.",
+      "usecase": "Use it to self-host the full agent sandbox stack including pause/resume and multi-tenant isolation.",
+      "tags": [
+        "runtime",
+        "control-plane",
+        "microvm",
+        "go"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "graft",
+      "title": "Graft (coconinja2)",
+      "authors": "coconinja2",
+      "source": "GitHub",
+      "url": "https://github.com/coconinja2/graft",
+      "type": "harness",
+      "summary": "Shared resource coordination layer bringing mutexes, signals and deadlock detection to parallel coding agent fleets.",
+      "usecase": "Use it to let multiple agents claim files and broadcast discoveries without merge conflicts.",
+      "tags": [
+        "coordination",
+        "parallel",
+        "mutex",
+        "coding"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "graft",
+      "title": "Graft (flyingrobots)",
+      "authors": "flyingrobots",
+      "source": "GitHub",
+      "url": "https://github.com/flyingrobots/graft",
+      "type": "tool",
+      "summary": "Context governor that sits between agents and the filesystem, returning minimal structurally correct views with receipts instead of raw dumps.",
+      "usecase": "Use it to enforce read policy and cut token waste on large modules and lockfiles.",
+      "tags": [
+        "context",
+        "governor",
+        "mcp",
+        "coding"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "headroom",
+      "title": "Headroom",
+      "authors": "headroomlabs-ai",
+      "source": "GitHub",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "type": "tool",
+      "summary": "Local reversible compressor for tool outputs, logs, JSON and history that cuts 60-95 percent tokens before the model.",
+      "usecase": "Use it as a proxy or library so long agent sessions stay under context limits without losing originals.",
+      "tags": [
+        "compression",
+        "context",
+        "proxy",
+        "mcp"
+      ],
+      "firstSeen": "2026-09-12",
+      "lastSeen": "2026-11-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "trail-code",
+      "title": "Trail-Code",
+      "authors": "trailhq",
+      "source": "GitHub",
+      "url": "https://github.com/trailhq/Trail-Code",
+      "type": "tool",
+      "summary": "Self-learning context layer that builds a tree-sitter code map plus team learnings so coding agents query structure and decisions instead of dumping files.",
+      "usecase": "Use it to give any coding agent a live per-repo knowledge graph that refreshes on uncommitted edits.",
+      "tags": [
+        "context",
+        "knowledge-graph",
+        "tree-sitter",
+        "coding-agent"
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-control",
       "title": "Agent Control",
@@ -10511,27 +10637,6 @@
       ]
     },
     {
-      "slug": "headroom",
-      "title": "Headroom",
-      "authors": "headroomlabs-ai",
-      "source": "GitHub",
-      "url": "https://github.com/headroomlabs-ai/headroom",
-      "type": "tool",
-      "summary": "Content-aware compressor for tool outputs, logs, files, and RAG that drops in as library, proxy, or MCP server.",
-      "usecase": "Use it to cut coding-agent token spend 20 percent or more while keeping full originals retrievable on demand.",
-      "tags": [
-        "compression",
-        "context",
-        "proxy",
-        "mcp"
-      ],
-      "firstSeen": "2026-09-12",
-      "lastSeen": "2026-09-12",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "introducing-omnigent-meta-harness-combine-control-and-share-your-agents",
       "title": "Omnigent",
       "authors": "Databricks",
@@ -11215,27 +11320,6 @@
         "self-host",
         "mcp",
         "tools"
-      ],
-      "firstSeen": "2026-09-10",
-      "lastSeen": "2026-09-10",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "e2b",
-      "title": "E2B",
-      "authors": "e2b-dev",
-      "source": "GitHub",
-      "url": "https://github.com/e2b-dev/E2B",
-      "type": "repo",
-      "summary": "Open-source secure cloud sandboxes with real tools for enterprise agents, Firecracker isolation, and self-hostable infrastructure.",
-      "usecase": "Use it to run agent-generated code in disposable microVMs with Python and JS SDKs while keeping the rest of your stack on your laptop.",
-      "tags": [
-        "sandbox",
-        "firecracker",
-        "code-execution",
-        "self-host"
       ],
       "firstSeen": "2026-09-10",
       "lastSeen": "2026-09-10",
