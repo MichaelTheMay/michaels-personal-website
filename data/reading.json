@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "issues": [
+    {
+      "date": "2026-11-29",
+      "title": "Local microVM harnesses that keep agents off the host kernel",
+      "blurb": "Power users are wiring branchable microVMs, local LLM harnesses, and isolation control planes into their loops. These clone-and-run repos deliver hardware boundaries, credential proxies, and durable sessions without the closed IDEs."
+    },
     {
       "date": "2026-11-28",
       "title": "Scoped multiplayer harnesses and local-model runtimes outpace single-user chatbots",
@@ -345,14 +350,117 @@
       "date": "2026-09-16",
       "title": "Cloneable control planes and sandboxes that let power users own the agent loop",
       "blurb": "Today's picks emphasize systems-language runtimes, detachable terminal multiplexers, harness optimizers, and isolation layers a power user can wire into long-running coding loops without renting a closed IDE. Fresh repos and rising infra beat brand recognition."
-    },
-    {
-      "date": "2026-09-15",
-      "title": "In-process agent OSes and durable control planes over disposable sandboxes",
-      "blurb": "Today's clone-and-run stack favors Rust and Go runtimes that embed isolation, policy, and multi-agent rooms inside your process or cluster instead of renting another microVM. Power users wire these control planes, OS sandboxes, and unified harness routers into long-lived loops."
     }
   ],
   "items": [
+    {
+      "id": "cloud-agent-runtime-2026-11-29",
+      "title": "cloud-agent-runtime",
+      "authors": "avaargsh",
+      "source": "GitHub",
+      "url": "https://github.com/avaargsh/cloud-agent-runtime",
+      "type": "harness",
+      "dateAdded": "2026-11-29",
+      "summary": "Reference architecture for one cloud agent per user with durable state, harness adapters, sandbox lifecycle, and Temporal-backed pause/resume.",
+      "tags": [
+        "control-plane",
+        "temporal",
+        "sandbox",
+        "session"
+      ],
+      "usecase": "Use it to bind sessions to isolated sandboxes that survive process restarts and rebind after snapshot loss.",
+      "returning": false
+    },
+    {
+      "id": "stateframe-2026-11-29",
+      "title": "StateFrame",
+      "authors": "StateFrame team",
+      "source": "Farside Research / GitHub",
+      "url": "https://farsideresearch.com/blog/best-open-source-agent-harnesses",
+      "type": "harness",
+      "dateAdded": "2026-11-29",
+      "summary": "Open-source harness optimized for long runs under fixed request budgets that engine-checks finish conditions inside sandboxes.",
+      "tags": [
+        "long-horizon",
+        "harness",
+        "budget",
+        "sandbox"
+      ],
+      "usecase": "Use it to keep multi-hour coding or research loops honest by refusing to accept a done claim until checks pass.",
+      "returning": false
+    },
+    {
+      "id": "spov-2026-11-29",
+      "title": "spov",
+      "authors": "jimutt",
+      "source": "GitHub",
+      "url": "https://github.com/jimutt/spov",
+      "type": "tool",
+      "dateAdded": "2026-11-29",
+      "summary": "MIT-licensed launcher that runs OpenCode inside disposable Modal sandboxes with credential proxy sidecars and optional web UI.",
+      "tags": [
+        "modal",
+        "sandbox",
+        "opencode",
+        "credentials"
+      ],
+      "usecase": "Use it to keep tokens out of the agent process while syncing changes back to a local checkout after autonomous jobs.",
+      "returning": false
+    },
+    {
+      "id": "drop-2026-11-29",
+      "title": "Drop",
+      "authors": "mixedbit",
+      "source": "GitHub / HN",
+      "url": "https://droprun.sh",
+      "type": "tool",
+      "dateAdded": "2026-11-29",
+      "summary": "Rootless Linux sandbox using namespaces plus optional gVisor that isolates third-party and agent workloads without root.",
+      "tags": [
+        "gvisor",
+        "rootless",
+        "namespace",
+        "sandbox"
+      ],
+      "usecase": "Use it to run untrusted agent packages or scripts under a user-space kernel while keeping the host kernel safer.",
+      "returning": false
+    },
+    {
+      "id": "fx-2026-11-29",
+      "title": "fx",
+      "authors": "vercel-labs",
+      "source": "GitHub",
+      "url": "https://github.com/vercel-labs/fx",
+      "type": "tool",
+      "dateAdded": "2026-11-29",
+      "summary": "Tiny embeddable native coding agent CLI written in Zig that stays model-agnostic and Unix-like.",
+      "tags": [
+        "cli",
+        "zig",
+        "native",
+        "embeddable"
+      ],
+      "usecase": "Use it to drop a single binary coding agent into scripts or CI that needs no JS runtime or heavy dependencies.",
+      "returning": false
+    },
+    {
+      "id": "axisagentic-2026-11-29",
+      "title": "AxisAgentic",
+      "authors": "XYZ AI Lab",
+      "source": "GitHub",
+      "url": "https://github.com/xyz-lab-ai/AxisAgentic",
+      "type": "harness",
+      "dateAdded": "2026-11-29",
+      "summary": "Extensible runtime and trajectory-collection framework for long-horizon agents with multi-turn tool orchestration and context budgeting.",
+      "tags": [
+        "runtime",
+        "trajectory",
+        "long-horizon",
+        "budget"
+      ],
+      "usecase": "Use it to instrument and budget context across extended agent runs while exporting clean trajectories for later training.",
+      "returning": false
+    },
     {
       "id": "trail-code-2026-11-28",
       "title": "Trail-Code",
@@ -10715,108 +10823,6 @@
         "cve",
         "deepseek"
       ]
-    },
-    {
-      "id": "openfang-2026-09-15",
-      "title": "OpenFang",
-      "authors": "RightNow-AI",
-      "source": "GitHub",
-      "url": "https://github.com/RightNow-AI/openfang",
-      "type": "tool",
-      "dateAdded": "2026-09-15",
-      "summary": "Single-binary Rust Agent OS with channels, skills, providers, scheduled Hands, and a local dashboard.",
-      "tags": [
-        "rust",
-        "agent-os",
-        "single-binary"
-      ],
-      "usecase": "Use it to run always-on autonomous agents from one ~32MB binary without a Python dependency tree.",
-      "returning": false
-    },
-    {
-      "id": "ironclaw-2026-09-15",
-      "title": "IronClaw",
-      "authors": "nearai",
-      "source": "GitHub",
-      "url": "https://github.com/nearai/ironclaw",
-      "type": "repo",
-      "dateAdded": "2026-09-15",
-      "summary": "Privacy and security focused Agent OS in Rust with extensible channels, WASM lanes, and supervised autonomy.",
-      "tags": [
-        "rust",
-        "privacy",
-        "agent-os"
-      ],
-      "usecase": "Use it to self-host a multi-channel personal agent stack with OS-level sandbox defaults.",
-      "returning": false
-    },
-    {
-      "id": "rebuno-2026-09-15",
-      "title": "Rebuno",
-      "authors": "rebuno",
-      "source": "GitHub",
-      "url": "https://github.com/rebuno/rebuno",
-      "type": "harness",
-      "dateAdded": "2026-09-15",
-      "summary": "Production execution runtime that records every tool and LLM call as durable steps with YAML policy gates.",
-      "tags": [
-        "durable",
-        "policy",
-        "go"
-      ],
-      "usecase": "Use it to resume interrupted multi-framework agents from Postgres event logs with approval holds.",
-      "returning": false
-    },
-    {
-      "id": "oh-my-agentic-coder-2026-09-15",
-      "title": "oh-my-agentic-coder",
-      "authors": "TNG",
-      "source": "GitHub",
-      "url": "https://github.com/TNG/oh-my-agentic-coder",
-      "type": "tool",
-      "dateAdded": "2026-09-15",
-      "summary": "Harness-agnostic Go CLI that sandboxes coding agents with Seatbelt, bubblewrap, and Landlock while bridging skills and secrets.",
-      "tags": [
-        "sandbox",
-        "go",
-        "os-primitives"
-      ],
-      "usecase": "Use it to confine OpenCode, Pi, or CodeWhale sessions so the harness never holds raw secrets.",
-      "returning": false
-    },
-    {
-      "id": "agentos-smartcomputer-2026-09-15",
-      "title": "AgentOS (smartcomputer)",
-      "authors": "smartcomputer-ai",
-      "source": "GitHub",
-      "url": "https://github.com/smartcomputer-ai/agent-os",
-      "type": "harness",
-      "dateAdded": "2026-09-15",
-      "summary": "Rust harness for self-evolving agents with deterministic replay, signed receipts, and governed self-modification.",
-      "tags": [
-        "self-modifying",
-        "rust",
-        "governance"
-      ],
-      "usecase": "Use it to let agents propose and apply harness changes under audit trails and simulation gates.",
-      "returning": false
-    },
-    {
-      "id": "harnessrouter-2026-09-15",
-      "title": "HarnessRouter",
-      "authors": "HarnessRouter",
-      "source": "GitHub",
-      "url": "https://github.com/HarnessRouter/harnessrouter",
-      "type": "harness",
-      "dateAdded": "2026-09-15",
-      "summary": "Self-hosted unified API that turns existing coding harnesses into backends via the Unified Harness Protocol.",
-      "tags": [
-        "router",
-        "uhp",
-        "self-hosted"
-      ],
-      "usecase": "Use it to route product tasks across Codex, Hermes, and Pi through one session-aware OpenAI-compatible endpoint.",
-      "returning": false
     }
   ]
 }

@@ -1,7 +1,133 @@
 {
-  "lastUpdated": "2026-11-28",
-  "count": 653,
+  "lastUpdated": "2026-11-29",
+  "count": 659,
   "tools": [
+    {
+      "slug": "axisagentic",
+      "title": "AxisAgentic",
+      "authors": "XYZ AI Lab",
+      "source": "GitHub",
+      "url": "https://github.com/xyz-lab-ai/AxisAgentic",
+      "type": "harness",
+      "summary": "Extensible runtime and trajectory-collection framework for long-horizon agents with multi-turn tool orchestration and context budgeting.",
+      "usecase": "Use it to instrument and budget context across extended agent runs while exporting clean trajectories for later training.",
+      "tags": [
+        "runtime",
+        "trajectory",
+        "long-horizon",
+        "budget"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "cloud-agent-runtime",
+      "title": "cloud-agent-runtime",
+      "authors": "avaargsh",
+      "source": "GitHub",
+      "url": "https://github.com/avaargsh/cloud-agent-runtime",
+      "type": "harness",
+      "summary": "Reference architecture for one cloud agent per user with durable state, harness adapters, sandbox lifecycle, and Temporal-backed pause/resume.",
+      "usecase": "Use it to bind sessions to isolated sandboxes that survive process restarts and rebind after snapshot loss.",
+      "tags": [
+        "control-plane",
+        "temporal",
+        "sandbox",
+        "session"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "drop",
+      "title": "Drop",
+      "authors": "mixedbit",
+      "source": "GitHub / HN",
+      "url": "https://droprun.sh",
+      "type": "tool",
+      "summary": "Rootless Linux sandbox using namespaces plus optional gVisor that isolates third-party and agent workloads without root.",
+      "usecase": "Use it to run untrusted agent packages or scripts under a user-space kernel while keeping the host kernel safer.",
+      "tags": [
+        "gvisor",
+        "rootless",
+        "namespace",
+        "sandbox"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "fx",
+      "title": "fx",
+      "authors": "vercel-labs",
+      "source": "GitHub",
+      "url": "https://github.com/vercel-labs/fx",
+      "type": "tool",
+      "summary": "Tiny embeddable native coding agent CLI written in Zig that stays model-agnostic and Unix-like.",
+      "usecase": "Use it to drop a single binary coding agent into scripts or CI that needs no JS runtime or heavy dependencies.",
+      "tags": [
+        "cli",
+        "zig",
+        "native",
+        "embeddable"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "spov",
+      "title": "spov",
+      "authors": "jimutt",
+      "source": "GitHub",
+      "url": "https://github.com/jimutt/spov",
+      "type": "tool",
+      "summary": "MIT-licensed launcher that runs OpenCode inside disposable Modal sandboxes with credential proxy sidecars and optional web UI.",
+      "usecase": "Use it to keep tokens out of the agent process while syncing changes back to a local checkout after autonomous jobs.",
+      "tags": [
+        "modal",
+        "sandbox",
+        "opencode",
+        "credentials"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "best-open-source-agent-harnesses",
+      "title": "StateFrame",
+      "authors": "StateFrame team",
+      "source": "Farside Research / GitHub",
+      "url": "https://farsideresearch.com/blog/best-open-source-agent-harnesses",
+      "type": "harness",
+      "summary": "Open-source harness optimized for long runs under fixed request budgets that engine-checks finish conditions inside sandboxes.",
+      "usecase": "Use it to keep multi-hour coding or research loops honest by refusing to accept a done claim until checks pass.",
+      "tags": [
+        "long-horizon",
+        "harness",
+        "budget",
+        "sandbox"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "e2b",
       "title": "E2B",
