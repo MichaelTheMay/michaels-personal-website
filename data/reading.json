@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-01",
   "issues": [
+    {
+      "date": "2026-12-01",
+      "title": "MicroVM isolation and cloneable harness loops take the center",
+      "blurb": "Today's power-user stack favors hardware-isolated sandboxes you can run locally, self-hosted control planes with snapshot forks, and minimal harnesses you wire yourself. The common thread is infrastructure under the agent, not another chat wrapper."
+    },
     {
       "date": "2026-11-29",
       "title": "Local microVM harnesses that keep agents off the host kernel",
@@ -353,6 +358,189 @@
     }
   ],
   "items": [
+    {
+      "id": "headlong-2026-12-01",
+      "title": "Headlong",
+      "authors": "Laude Institute",
+      "source": "GitHub",
+      "url": "https://github.com/laude-institute/headlong",
+      "type": "harness",
+      "dateAdded": "2026-12-01",
+      "summary": "Bash-first microharness of about 11k lines with persistent agency, recursive LLM shell loops, trajectory DAGs, and Docker-sandboxed generated code.",
+      "tags": [
+        "microharness",
+        "bash",
+        "persistent-agency",
+        "trajectory",
+        "local"
+      ],
+      "usecase": "Use it to run a always-on agent mind that keeps thinking between messages and composes tools entirely through shell.",
+      "returning": false
+    },
+    {
+      "id": "runtm-2026-12-01",
+      "title": "Runtm",
+      "authors": "runtm-ai",
+      "source": "GitHub",
+      "url": "https://github.com/runtm-ai/runtm",
+      "type": "tool",
+      "dateAdded": "2026-12-01",
+      "summary": "Open-source sandboxes where coding agents build and deploy, with OS-level isolation, live HTTPS endpoints, logs, and self-hostable control plane.",
+      "tags": [
+        "sandbox",
+        "deploy",
+        "control-plane",
+        "os-isolation",
+        "agents"
+      ],
+      "usecase": "Use it to spin an agent into an isolated workspace, let it ship, then deploy the result to a real URL with one command.",
+      "returning": false
+    },
+    {
+      "id": "mitos-2026-12-01",
+      "title": "Mitos",
+      "authors": "mitos-run",
+      "source": "GitHub",
+      "url": "https://github.com/mitos-run/mitos",
+      "type": "harness",
+      "dateAdded": "2026-12-01",
+      "summary": "Kubernetes-native snapshot-fork microVM sandbox pools with declarative API, warm pools, and developer surface that boots local kind in one command.",
+      "tags": [
+        "kubernetes",
+        "microvm",
+        "snapshot-fork",
+        "warm-pool",
+        "api"
+      ],
+      "usecase": "Use it to provision forked agent sandboxes from warm pools under Kubernetes with sub-second claims.",
+      "returning": false
+    },
+    {
+      "id": "agent-harness-develop-book-2026-12-01",
+      "title": "Agent Harness Develop Book",
+      "authors": "holny",
+      "source": "GitHub",
+      "url": "https://github.com/holny/Agent-Harness-Develop-Book",
+      "type": "repo",
+      "dateAdded": "2026-12-01",
+      "summary": "Architecture and core-module notes distilled from production harness sources covering loop engineering across multiple open agents.",
+      "tags": [
+        "architecture",
+        "loop-engineering",
+        "reference",
+        "docs",
+        "harness"
+      ],
+      "usecase": "Use it to study diagrams and module breakdowns before wiring your own control plane and tool layer.",
+      "returning": false
+    },
+    {
+      "id": "awesome-agent-harness-survey-2026-12-01",
+      "title": "Awesome Agent Harness Survey",
+      "authors": "Gloriaameng",
+      "source": "GitHub",
+      "url": "https://github.com/Gloriaameng/Awesome-Agent-Harness",
+      "type": "repo",
+      "dateAdded": "2026-12-01",
+      "summary": "Survey repo of LLM agent harnesses with evidence-coded systems, evaluation entries, and interactive paper overview.",
+      "tags": [
+        "survey",
+        "evidence",
+        "eval",
+        "harness",
+        "research"
+      ],
+      "usecase": "Use it to map design dimensions and pick comparable harness implementations backed by source locators.",
+      "returning": false
+    },
+    {
+      "id": "agent-harness-course-2026-12-01",
+      "title": "agent-harness-course",
+      "authors": "jiminelee",
+      "source": "GitHub",
+      "url": "https://github.com/jiminelee/agent-harness-course",
+      "type": "repo",
+      "dateAdded": "2026-12-01",
+      "summary": "Hands-on course that grows one project from a single LLM call into tools, memory, planning, guardrails, tracing, and multi-agent orchestration without frameworks.",
+      "tags": [
+        "course",
+        "from-scratch",
+        "guardrails",
+        "multi-agent",
+        "python"
+      ],
+      "usecase": "Use it to build the underlying mechanics yourself so later framework choices stay intentional.",
+      "returning": false
+    },
+    {
+      "id": "ai-harness-engineering-2026-12-01",
+      "title": "ai_harness_engineering",
+      "authors": "cobusgreyling",
+      "source": "GitHub",
+      "url": "https://github.com/cobusgreyling/ai_harness_engineering",
+      "type": "repo",
+      "dateAdded": "2026-12-01",
+      "summary": "Minimal working harness demonstrating six core components plus guardrails, budgets, sub-agents, and memory with a CLI and Gradio UI.",
+      "tags": [
+        "minimal",
+        "demo",
+        "components",
+        "guardrails",
+        "memory"
+      ],
+      "usecase": "Use it to clone a complete six-component harness demo and swap in your preferred local or hosted model.",
+      "returning": false
+    },
+    {
+      "id": "a-visual-guide-to-agent-harnesses-2026-12-01",
+      "title": "A Visual Guide to Agent Harnesses",
+      "authors": "Maarten Grootendorst",
+      "source": "Exploring Language Models",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "type": "article",
+      "dateAdded": "2026-12-01",
+      "summary": "Side-by-side visual comparison of Pi, OpenCode, Hermes, and OpenClaw showing how the same model becomes four different agents once the harness changes. The piece focuses on memory loops, tool surfaces, and client architectures rather than model scores.",
+      "tags": [
+        "harness",
+        "comparison",
+        "visual",
+        "essay"
+      ]
+    },
+    {
+      "id": "self-hosted-ai-agent-sandboxes-2026-2026-12-01",
+      "title": "Self-Hosted AI Agent Sandboxes (2026)",
+      "authors": "Noah Grinstein",
+      "source": "Control Plane",
+      "url": "https://controlplane.com/blog/post/self-hosted-ai-agent-sandboxes",
+      "type": "article",
+      "dateAdded": "2026-12-01",
+      "summary": "Engineering walkthrough of isolation runtimes (gVisor, Kata, Firecracker), Kubernetes options including agent-sandbox CRDs, and the egress, credential, and cleanup controls you still build yourself. It maps project status and practical self-host paths without vendor marketing.",
+      "tags": [
+        "self-hosted",
+        "sandbox",
+        "kubernetes",
+        "isolation",
+        "ops"
+      ]
+    },
+    {
+      "id": "show-hn-symphony-sandboxed-coding-agents-you-manage-like-tickets-2026-12-01",
+      "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+      "authors": "stavros",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50699367",
+      "type": "release",
+      "dateAdded": "2026-12-01",
+      "summary": "Launch of an async ticket-style manager for sandboxed coding agents with model selection per turn, screenshots, API, and Chrome extension filing. Agents work in parallel and only interrupt when they need input, treating work like tickets instead of live chats.",
+      "tags": [
+        "show-hn",
+        "tickets",
+        "async",
+        "sandbox",
+        "product"
+      ]
+    },
     {
       "id": "cloud-agent-runtime-2026-11-29",
       "title": "cloud-agent-runtime",
@@ -10645,184 +10833,6 @@
       ],
       "usecase": "Use it to keep private multi-step agent work entirely on-device with local models and MCP tools.",
       "returning": false
-    },
-    {
-      "id": "atomic-2026-09-16",
-      "title": "Atomic",
-      "authors": "bastani-inc",
-      "source": "GitHub",
-      "url": "https://github.com/bastani-inc/atomic",
-      "type": "harness",
-      "dateAdded": "2026-09-16",
-      "summary": "Verifiable coding-agent runtime that encodes processes as stages, checks, gates and approval graphs instead of free-form prompts.",
-      "tags": [
-        "typescript",
-        "workflow",
-        "gates",
-        "verifiable"
-      ],
-      "usecase": "Use it to define durable engineering loops with explicit checkpoints and subagent delegation for long-horizon tasks.",
-      "returning": false
-    },
-    {
-      "id": "agent-swarm-2026-09-16",
-      "title": "agent-swarm",
-      "authors": "desplega-ai",
-      "source": "GitHub",
-      "url": "https://github.com/desplega-ai/agent-swarm",
-      "type": "harness",
-      "dateAdded": "2026-09-16",
-      "summary": "Open-source agentic OS that lets a lead agent dispatch goals to isolated worker containers running various coding harnesses with shared memory and review gates.",
-      "tags": [
-        "multi-agent",
-        "docker",
-        "orchestration",
-        "os"
-      ],
-      "usecase": "Use it to run Slack- or GitHub-triggered multi-agent fleets with Docker isolation and schema-validated results.",
-      "returning": false
-    },
-    {
-      "id": "vercel-ai-harness-2026-09-16",
-      "title": "Vercel AI Harness",
-      "authors": "Vercel",
-      "source": "GitHub",
-      "url": "https://github.com/vercel/ai/tree/main/packages/harness",
-      "type": "harness",
-      "dateAdded": "2026-09-16",
-      "summary": "Experimental HarnessAgent plus harness specification with network session sandbox interface for bridge-backed coding agents.",
-      "tags": [
-        "typescript",
-        "sandbox",
-        "sdk",
-        "experimental"
-      ],
-      "usecase": "Use it to wire Claude Code style harnesses into Vercel sandboxes with streaming and tool execution.",
-      "returning": false
-    },
-    {
-      "id": "nightona-2026-09-16",
-      "title": "Nightona",
-      "authors": "nightona-co",
-      "source": "GitHub",
-      "url": "https://github.com/nightona-co/nightona",
-      "type": "repo",
-      "dateAdded": "2026-09-16",
-      "summary": "Community fork continuing the last open AGPL Daytona release as self-hostable elastic sandbox infrastructure for AI code execution.",
-      "tags": [
-        "sandbox",
-        "fork",
-        "self-host",
-        "agpl"
-      ],
-      "usecase": "Use it to keep a fully open sandbox runtime alive after the original project went private.",
-      "returning": false
-    },
-    {
-      "id": "goatcode-2026-09-16",
-      "title": "GoatCode",
-      "authors": "Arhan-w",
-      "source": "GitHub",
-      "url": "https://github.com/Arhan-w/GoatCode",
-      "type": "tool",
-      "dateAdded": "2026-09-16",
-      "summary": "Single-binary terminal AI agent with 180+ providers, automatic failover mid-session, prompt caching, parallel subagents and rewind.",
-      "tags": [
-        "cli",
-        "failover",
-        "multi-provider",
-        "binary"
-      ],
-      "usecase": "Use it to keep coding sessions alive across quota limits with live provider switching and cost tracking.",
-      "returning": false
-    },
-    {
-      "id": "beagle-2026-09-16",
-      "title": "Beagle",
-      "authors": "Salesforce AI Research",
-      "source": "GitHub",
-      "url": "https://github.com/salesforceairesearch/beagle",
-      "type": "harness",
-      "dateAdded": "2026-09-16",
-      "summary": "Framework to evaluate and evolve agent harnesses at scale with DarwinX as the core evolution algorithm and verifier-backed tasks.",
-      "tags": [
-        "evolution",
-        "eval",
-        "research",
-        "harness"
-      ],
-      "usecase": "Use it to search for harness changes that improve capability while guarding against regressions.",
-      "returning": false
-    },
-    {
-      "id": "atomic-agents-2026-09-16",
-      "title": "Atomic Agents",
-      "authors": "Eigenwise",
-      "source": "GitHub",
-      "url": "https://github.com/eigenwise/atomic-agents",
-      "type": "repo",
-      "dateAdded": "2026-09-16",
-      "summary": "Lightweight modular framework for building agentic pipelines from single-purpose reusable components with clear schemas.",
-      "tags": [
-        "python",
-        "modular",
-        "atomic",
-        "pipeline"
-      ],
-      "usecase": "Use it to compose predictable LEGO-style agents and tools without heavy framework lock-in.",
-      "returning": false
-    },
-    {
-      "id": "herdr-agent-inbox-2026-09-16",
-      "title": "Herdr Agent Inbox",
-      "authors": "douglascorrea",
-      "source": "GitHub",
-      "url": "https://github.com/douglascorrea/herdr-agent-inbox",
-      "type": "tool",
-      "dateAdded": "2026-09-16",
-      "summary": "Plugin that adds session titles, settle triage, workspace rollups and resumable chat history for agents running inside Herdr.",
-      "tags": [
-        "plugin",
-        "herdr",
-        "inbox",
-        "session"
-      ],
-      "usecase": "Use it to treat agent panes like an inbox you can settle and reopen with native session resume.",
-      "returning": false
-    },
-    {
-      "id": "ai-coding-agent-harness-minimal-2026-09-16",
-      "title": "AI Coding Agent Harness (minimal)",
-      "authors": "Zelmoghazy",
-      "source": "GitHub",
-      "url": "https://github.com/Zelmoghazy/ai-coding-agent-harness",
-      "type": "repo",
-      "dateAdded": "2026-09-16",
-      "summary": "Minimal Python example that turns a project folder into an isolated Podman sandbox for tool-calling coding agents.",
-      "tags": [
-        "python",
-        "podman",
-        "minimal",
-        "sandbox"
-      ],
-      "usecase": "Use it to prototype a secure agent loop with network-disabled containers and resource caps.",
-      "returning": false
-    },
-    {
-      "id": "when-the-agent-can-turn-off-its-own-cage-the-deepseek-harness-sandbox-escape-2026-09-16",
-      "title": "When the Agent Can Turn Off Its Own Cage: The DeepSeek Harness Sandbox Escape",
-      "authors": "Denny Sentinel",
-      "source": "Denny Sentinel",
-      "url": "https://dennysentinel.com/blog/2026-09-15-deepseek-harness-sandbox-escape/",
-      "type": "article",
-      "dateAdded": "2026-09-16",
-      "summary": "A critical sandbox escape (CVE-2026-82533) let a confined DeepSeek Harness agent disable its own OS sandbox and approval gates via a local API call. The writeup traces the structural failure shared with prior Claude Code and Cursor escapes.",
-      "tags": [
-        "security",
-        "sandbox",
-        "cve",
-        "deepseek"
-      ]
     }
   ]
 }

@@ -1,7 +1,160 @@
 {
-  "lastUpdated": "2026-11-29",
-  "count": 659,
+  "lastUpdated": "2026-12-01",
+  "count": 665,
   "tools": [
+    {
+      "slug": "agent-harness-develop-book",
+      "title": "Agent Harness Develop Book",
+      "authors": "holny",
+      "source": "GitHub",
+      "url": "https://github.com/holny/Agent-Harness-Develop-Book",
+      "type": "repo",
+      "summary": "Architecture and core-module notes distilled from production harness sources covering loop engineering across multiple open agents.",
+      "usecase": "Use it to study diagrams and module breakdowns before wiring your own control plane and tool layer.",
+      "tags": [
+        "architecture",
+        "loop-engineering",
+        "reference",
+        "docs",
+        "harness"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness-course",
+      "title": "agent-harness-course",
+      "authors": "jiminelee",
+      "source": "GitHub",
+      "url": "https://github.com/jiminelee/agent-harness-course",
+      "type": "repo",
+      "summary": "Hands-on course that grows one project from a single LLM call into tools, memory, planning, guardrails, tracing, and multi-agent orchestration without frameworks.",
+      "usecase": "Use it to build the underlying mechanics yourself so later framework choices stay intentional.",
+      "tags": [
+        "course",
+        "from-scratch",
+        "guardrails",
+        "multi-agent",
+        "python"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "ai_harness_engineering",
+      "title": "ai_harness_engineering",
+      "authors": "Cobus Greyling",
+      "source": "GitHub",
+      "url": "https://github.com/cobusgreyling/ai_harness_engineering",
+      "type": "repo",
+      "summary": "Minimal working harness demonstrating six core components plus guardrails, budgets, sub-agents, and memory with a CLI and Gradio UI.",
+      "usecase": "Use it to clone a complete six-component harness demo and swap in your preferred local or hosted model.",
+      "tags": [
+        "python",
+        "reference",
+        "guardrails",
+        "demo"
+      ],
+      "firstSeen": "2026-09-07",
+      "lastSeen": "2026-12-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "awesome-agent-harness",
+      "title": "Awesome Agent Harness Survey",
+      "authors": "Gloriaameng",
+      "source": "GitHub",
+      "url": "https://github.com/Gloriaameng/Awesome-Agent-Harness",
+      "type": "repo",
+      "summary": "Survey repo of LLM agent harnesses with evidence-coded systems, evaluation entries, and interactive paper overview.",
+      "usecase": "Use it to map design dimensions and pick comparable harness implementations backed by source locators.",
+      "tags": [
+        "survey",
+        "evidence",
+        "eval",
+        "harness",
+        "research"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "headlong",
+      "title": "Headlong",
+      "authors": "Laude Institute",
+      "source": "GitHub",
+      "url": "https://github.com/laude-institute/headlong",
+      "type": "harness",
+      "summary": "Bash-first microharness of about 11k lines with persistent agency, recursive LLM shell loops, trajectory DAGs, and Docker-sandboxed generated code.",
+      "usecase": "Use it to run a always-on agent mind that keeps thinking between messages and composes tools entirely through shell.",
+      "tags": [
+        "microharness",
+        "bash",
+        "persistent-agency",
+        "trajectory",
+        "local"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "mitos",
+      "title": "Mitos",
+      "authors": "mitos-run",
+      "source": "GitHub",
+      "url": "https://github.com/mitos-run/mitos",
+      "type": "harness",
+      "summary": "Kubernetes-native snapshot-fork microVM sandbox pools with declarative API, warm pools, and developer surface that boots local kind in one command.",
+      "usecase": "Use it to provision forked agent sandboxes from warm pools under Kubernetes with sub-second claims.",
+      "tags": [
+        "kubernetes",
+        "microvm",
+        "snapshot-fork",
+        "warm-pool",
+        "api"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "runtm",
+      "title": "Runtm",
+      "authors": "runtm-ai",
+      "source": "GitHub",
+      "url": "https://github.com/runtm-ai/runtm",
+      "type": "tool",
+      "summary": "Open-source sandboxes where coding agents build and deploy, with OS-level isolation, live HTTPS endpoints, logs, and self-hostable control plane.",
+      "usecase": "Use it to spin an agent into an isolated workspace, let it ship, then deploy the result to a real URL with one command.",
+      "tags": [
+        "sandbox",
+        "deploy",
+        "control-plane",
+        "os-isolation",
+        "agents"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "axisagentic",
       "title": "AxisAgentic",
@@ -12191,27 +12344,6 @@
         "distributed",
         "sandbox",
         "multi-agent"
-      ],
-      "firstSeen": "2026-09-07",
-      "lastSeen": "2026-09-07",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "ai_harness_engineering",
-      "title": "ai_harness_engineering",
-      "authors": "Cobus Greyling",
-      "source": "GitHub",
-      "url": "https://github.com/cobusgreyling/ai_harness_engineering",
-      "type": "repo",
-      "summary": "Minimal reference implementation of six harness components (tools, memory, context, planning, verification, guardrails) with CLI and Gradio demo.",
-      "usecase": "Use it to study and fork a complete small harness stack powered by Nemotron before building your own.",
-      "tags": [
-        "python",
-        "reference",
-        "guardrails",
-        "demo"
       ],
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-09-07",
