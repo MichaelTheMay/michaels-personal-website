@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "issues": [
+    {
+      "date": "2026-12-02",
+      "title": "Hardware isolation and git-native control planes for agent loops",
+      "blurb": "Today's picks center on microVM sandboxes, Kubernetes sandbox CRDs, and harnesses that treat state, memory, and credentials as first-class systems rather than chat wrappers. Power users get clone-and-run runtimes they can wire into evals, RL loops, and long-horizon coding without depending on closed IDEs."
+    },
     {
       "date": "2026-12-01",
       "title": "MicroVM isolation and cloneable harness loops take the center",
@@ -350,14 +355,237 @@
       "date": "2026-09-17",
       "title": "Local microVMs and harness SDKs that contain agent blast radius",
       "blurb": "Today's list favors clone-and-run isolation, process-local harness SDKs, and self-hosted control planes. Power users get durable sessions, warm pools, and eval loops without closed IDEs or host-wide risk."
-    },
-    {
-      "date": "2026-09-16",
-      "title": "Cloneable control planes and sandboxes that let power users own the agent loop",
-      "blurb": "Today's picks emphasize systems-language runtimes, detachable terminal multiplexers, harness optimizers, and isolation layers a power user can wire into long-running coding loops without renting a closed IDE. Fresh repos and rising infra beat brand recognition."
     }
   ],
   "items": [
+    {
+      "id": "git-harness-2026-12-02",
+      "title": "git-harness",
+      "authors": "HJSang",
+      "source": "GitHub",
+      "url": "https://github.com/HJSang/git-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-02",
+      "summary": "Zero-dependency Node coding harness that stores sessions, snapshots, subagents, compaction, and memory as Git objects for atomic rewind and portable bundles.",
+      "tags": [
+        "git-native",
+        "coding-agent",
+        "research-origin",
+        "rewind"
+      ],
+      "usecase": "Use it to run a coding loop where every turn is a commit so you can rewind conversation and workspace together and ship forensic session bundles.",
+      "returning": false
+    },
+    {
+      "id": "swe-rex-2026-12-02",
+      "title": "SWE-ReX",
+      "authors": "SWE-agent",
+      "source": "GitHub",
+      "url": "https://github.com/SWE-agent/SWE-ReX",
+      "type": "harness",
+      "dateAdded": "2026-12-02",
+      "summary": "Massively parallel sandboxed shell runtime for agents across Docker, Modal, Fargate, and local backends with interactive sessions and stable agent APIs.",
+      "tags": [
+        "sandbox",
+        "parallel",
+        "eval",
+        "swe-agent"
+      ],
+      "usecase": "Use it to disconnect agent logic from infra so one codebase drives hundreds of parallel SWE-bench or custom eval sandboxes.",
+      "returning": false
+    },
+    {
+      "id": "agent-s-2026-12-02",
+      "title": "Agent S",
+      "authors": "simular-ai",
+      "source": "GitHub",
+      "url": "https://github.com/simular-ai/Agent-S",
+      "type": "tool",
+      "dateAdded": "2026-12-02",
+      "summary": "Open computer-use agent framework with local sandbox and on-device options that clicks, types, and scrolls real desktop and web apps from plain English.",
+      "tags": [
+        "computer-use",
+        "gui-agent",
+        "sandbox",
+        "desktop"
+      ],
+      "usecase": "Use it to automate multi-app desktop workflows in an isolated sandbox while keeping inference local or routed through your provider.",
+      "returning": false
+    },
+    {
+      "id": "revfactory-harness-2026-12-02",
+      "title": "revfactory harness",
+      "authors": "revfactory",
+      "source": "GitHub",
+      "url": "https://github.com/revfactory/harness",
+      "type": "harness",
+      "dateAdded": "2026-12-02",
+      "summary": "Meta-skill factory that turns a domain description into Claude Code agent teams, skills, orchestration modes, and an evolve loop for harness improvement.",
+      "tags": [
+        "meta-harness",
+        "skills",
+        "multi-agent",
+        "claude-plugin"
+      ],
+      "usecase": "Use it to generate and evolve a multi-agent project harness with workflow, persistent, or sub-agent modes from one design prompt.",
+      "returning": false
+    },
+    {
+      "id": "declarative-harness-2026-12-02",
+      "title": "declarative harness",
+      "authors": "LanNguyenSi",
+      "source": "GitHub",
+      "url": "https://github.com/LanNguyenSi/harness",
+      "type": "harness",
+      "dateAdded": "2026-12-02",
+      "summary": "YAML control plane that unifies grounding, tools, memory, hooks, and fail-closed policy packs, then applies them to coding agent runtimes.",
+      "tags": [
+        "policy",
+        "manifest",
+        "control-plane",
+        "safety"
+      ],
+      "usecase": "Use it to validate, diff, and enforce one manifest of what an agent may do across Claude Code, Codex, and related clients.",
+      "returning": false
+    },
+    {
+      "id": "kitesurf-2026-12-02",
+      "title": "Kitesurf",
+      "authors": "cloudflare",
+      "source": "GitHub",
+      "url": "https://github.com/cloudflare/kitesurf",
+      "type": "tool",
+      "dateAdded": "2026-12-02",
+      "summary": "Experimental Apache-2.0 browser engine for agents that runs on Workers, speaks CDP, and avoids Chromium containers for HTML, CSS, JS, and screenshots.",
+      "tags": [
+        "browser",
+        "cdp",
+        "workers",
+        "agent-browser"
+      ],
+      "usecase": "Use it to give agents a lightweight CDP browser you can run locally with Wrangler or deploy behind Access on Workers.",
+      "returning": false
+    },
+    {
+      "id": "cloudflare-sandbox-sdk-2026-12-02",
+      "title": "Cloudflare Sandbox SDK",
+      "authors": "cloudflare",
+      "source": "GitHub",
+      "url": "https://github.com/cloudflare/sandbox-sdk",
+      "type": "tool",
+      "dateAdded": "2026-12-02",
+      "summary": "SDK for durable, isolated Linux sandboxes on Cloudflare Containers with file streams, outbound controls, and coding-agent templates.",
+      "tags": [
+        "edge",
+        "sandbox",
+        "sdk",
+        "containers"
+      ],
+      "usecase": "Use it to give each agent session its own edge sandbox with host allowlists and credentials kept out of the guest.",
+      "returning": false
+    },
+    {
+      "id": "metaharness-2026-12-02",
+      "title": "metaharness",
+      "authors": "SuperagenticAI",
+      "source": "GitHub",
+      "url": "https://github.com/SuperagenticAI/metaharness",
+      "type": "harness",
+      "dateAdded": "2026-12-02",
+      "summary": "Open Python library that runs an outer optimization loop over harness files, prompts, validators, and scripts with stored evidence per proposal.",
+      "tags": [
+        "meta-harness",
+        "optimization",
+        "eval",
+        "coding"
+      ],
+      "usecase": "Use it to evolve the executable scaffolding around a coding agent with measurable keep-or-discard candidates instead of ad hoc prompt edits.",
+      "returning": false
+    },
+    {
+      "id": "vocanicz-harness-2026-12-02",
+      "title": "VocanicZ Harness",
+      "authors": "VocanicZ",
+      "source": "GitHub",
+      "url": "https://github.com/VocanicZ/Harness",
+      "type": "harness",
+      "dateAdded": "2026-12-02",
+      "summary": "GitHub-issues-native agent fleet that claims dependency-ready issues, implements, audits, tests, and merges with all durable state in GitHub.",
+      "tags": [
+        "fleet",
+        "github-issues",
+        "orchestration",
+        "unattended"
+      ],
+      "usecase": "Use it to run an unattended multi-worker engineering factory against one repo board with resume-from-any-host semantics.",
+      "returning": false
+    },
+    {
+      "id": "harnessharness-2026-12-02",
+      "title": "HarnessHarness",
+      "authors": "SteveVitali",
+      "source": "GitHub",
+      "url": "https://github.com/SteveVitali/HarnessHarness",
+      "type": "harness",
+      "dateAdded": "2026-12-02",
+      "summary": "Rust research runtime that treats the harness itself as the experimental variable, with budgets, permissions, provenance, and a laboratory for comparisons.",
+      "tags": [
+        "rust",
+        "research",
+        "observability",
+        "lab"
+      ],
+      "usecase": "Use it to A/B harness components under a durable event ledger when you need comparable runs rather than another chat CLI.",
+      "returning": false
+    },
+    {
+      "id": "cloudflare-open-sources-kitesurf-browser-engine-for-agents-2026-12-02",
+      "title": "Cloudflare open-sources Kitesurf browser engine for agents",
+      "authors": "Steef-Jan Wiggers",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/",
+      "type": "release",
+      "dateAdded": "2026-12-02",
+      "summary": "Kitesurf is now Apache-2.0 on GitHub: a Workers-native browser engine that speaks CDP without a Chromium container. You can build it locally with Wrangler and deploy behind Access, with the usual experimental caveats on fidelity and auth.",
+      "tags": [
+        "browser",
+        "release",
+        "cloudflare",
+        "cdp"
+      ]
+    },
+    {
+      "id": "hugging-face-ships-harness-adapters-for-open-coding-models-2026-12-02",
+      "title": "Hugging Face ships harness adapters for open coding models",
+      "authors": "Daniel Dominguez",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/",
+      "type": "release",
+      "dateAdded": "2026-12-02",
+      "summary": "Hugging Face released LoRA harness adapters trained with RL inside Pi, OpenCode, and Hermes while freezing the base model, plus a merged super-adapter and GGUF builds. Reported Terminal-Bench and SWE-bench Pro lifts show the same weights scoring far better once specialized to a concrete runtime.",
+      "tags": [
+        "adapters",
+        "harness",
+        "huggingface",
+        "models"
+      ]
+    },
+    {
+      "id": "aws-strands-open-sources-factory-agents-for-autonomous-engineering-2026-12-02",
+      "title": "AWS Strands open-sources Factory agents for autonomous engineering",
+      "authors": "Robert Krzaczyński",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/",
+      "type": "article",
+      "dateAdded": "2026-12-02",
+      "summary": "Strands Factory is a reference software factory on the Strands Harness and Harness SDK, deploying into a customer account on AgentCore Runtime. It triages issues, reproduces bugs, opens fork PRs, and runs hygiene jobs from GitHub, Slack, CLI, and editors with mandatory sandboxes.",
+      "tags": [
+        "aws",
+        "strands",
+        "factory",
+        "release"
+      ]
+    },
     {
       "id": "headlong-2026-12-01",
       "title": "Headlong",
@@ -10604,234 +10832,6 @@
         "compliance"
       ],
       "usecase": "Use it to prove every LLM call, tool call, and approval in a chain that fails verification if any record is altered.",
-      "returning": false
-    },
-    {
-      "id": "reef-eval-2026-09-17",
-      "title": "reef-eval",
-      "authors": "Human-Agent-Society",
-      "source": "GitHub",
-      "url": "https://github.com/Human-Agent-Society/reef-eval",
-      "type": "harness",
-      "dateAdded": "2026-09-17",
-      "summary": "Evaluation infrastructure for self-evolving agents on the Harbor task standard, measuring whether memory, skills, or harness changes improve scores.",
-      "tags": [
-        "eval",
-        "self-evolving",
-        "harbor",
-        "benchmark"
-      ],
-      "usecase": "Use it to score autoresearch and containerized tasks before and after an agent persists learned state.",
-      "returning": false
-    },
-    {
-      "id": "harness-rl-2026-09-17",
-      "title": "Harness-RL",
-      "authors": "jiangxinke",
-      "source": "GitHub",
-      "url": "https://github.com/jiangxinke/Harness-RL",
-      "type": "repo",
-      "dateAdded": "2026-09-17",
-      "summary": "Black-box RL stack for training language agents inside multi-agent harnesses with action-args decoupling and conflict-aware policy optimization.",
-      "tags": [
-        "rl",
-        "multi-agent",
-        "training",
-        "capo"
-      ],
-      "usecase": "Use it to train central or joint multi-agent policies without flattening whole trajectories into one token sequence.",
-      "returning": false
-    },
-    {
-      "id": "agentmemory-2026-09-17",
-      "title": "agentmemory",
-      "authors": "JordanMcCann",
-      "source": "GitHub",
-      "url": "https://github.com/JordanMcCann/agentmemory",
-      "type": "repo",
-      "dateAdded": "2026-09-17",
-      "summary": "Memory operating system for agents with knowledge graph, consolidation pipeline, and leading LongMemEval retrieval scores.",
-      "tags": [
-        "memory",
-        "graph",
-        "longmemeval",
-        "retrieval"
-      ],
-      "usecase": "Use it to give long-horizon agents durable multi-session recall, updates, and preference tracking under real retrieval.",
-      "returning": false
-    },
-    {
-      "id": "tsilva-agentbox-2026-09-17",
-      "title": "tsilva agentbox",
-      "authors": "tsilva",
-      "source": "GitHub",
-      "url": "https://github.com/tsilva/agentbox",
-      "type": "tool",
-      "dateAdded": "2026-09-17",
-      "summary": "CLI that launches Claude Code or Codex with full autonomy inside an isolated Docker container while host credentials and sensitive paths stay outside.",
-      "tags": [
-        "docker",
-        "sandbox",
-        "cli",
-        "isolation"
-      ],
-      "usecase": "Use it to run yolo-mode agent sessions on a trusted project without permission prompts or host leakage.",
-      "returning": false
-    },
-    {
-      "id": "mattolson-agent-sandbox-2026-09-17",
-      "title": "mattolson agent-sandbox",
-      "authors": "mattolson",
-      "source": "GitHub",
-      "url": "https://github.com/mattolson/agent-sandbox",
-      "type": "tool",
-      "dateAdded": "2026-09-17",
-      "summary": "Local locked-down sandbox with minimal filesystem access, sidecar egress proxy for hostname policies, and secret injection so the agent never sees raw keys.",
-      "tags": [
-        "proxy",
-        "secrets",
-        "devcontainer",
-        "egress"
-      ],
-      "usecase": "Use it to run coding agents under network allowlists and secret proxies from CLI or devcontainers.",
-      "returning": false
-    },
-    {
-      "id": "siyad01-agentbox-2026-09-17",
-      "title": "siyad01 agentbox",
-      "authors": "siyad01",
-      "source": "GitHub",
-      "url": "https://github.com/siyad01/agentbox",
-      "type": "harness",
-      "dateAdded": "2026-09-17",
-      "summary": "Go sandboxed runtime with zero-trust permission manifests, gVisor isolation, credential vault, immutable audit log, and kill switch.",
-      "tags": [
-        "gvisor",
-        "zero-trust",
-        "go",
-        "audit"
-      ],
-      "usecase": "Use it to declare exactly what an agent may touch and auto-kill on limit breach for untrusted code.",
-      "returning": false
-    },
-    {
-      "id": "0xferrous-agent-box-2026-09-17",
-      "title": "0xferrous agent-box",
-      "authors": "0xferrous",
-      "source": "GitHub",
-      "url": "https://github.com/0xferrous/agent-box",
-      "type": "repo",
-      "dateAdded": "2026-09-17",
-      "summary": "Sandboxed containers for coding agents with disposable Git or Jujutsu workspaces and optional Portal host capability mediation.",
-      "tags": [
-        "nix",
-        "workspace",
-        "git",
-        "sandbox"
-      ],
-      "usecase": "Use it to spin Nix-reproducible agent images that discard worktrees after a run.",
-      "returning": false
-    },
-    {
-      "id": "picoclaw-2026-09-17",
-      "title": "PicoClaw",
-      "authors": "breakcafe",
-      "source": "GitHub",
-      "url": "https://github.com/breakcafe/picoclaw",
-      "type": "repo",
-      "dateAdded": "2026-09-17",
-      "summary": "Serverless-first Claude agent runtime forked for request-driven HTTP with persistent memory, scheduled tasks, and MCP on Lambda-style platforms.",
-      "tags": [
-        "serverless",
-        "lambda",
-        "mcp",
-        "memory"
-      ],
-      "usecase": "Use it to host stateful agent conversations and skills as per-request containers without an always-on orchestrator.",
-      "returning": false
-    },
-    {
-      "id": "brig-is-open-source-the-microvm-sandbox-for-ai-coding-agents-2026-09-17",
-      "title": "Brig is Open-Source: the microVM Sandbox for AI Coding Agents",
-      "authors": "NOFire AI",
-      "source": "NOFire newsroom",
-      "url": "https://www.nofire.ai/newsroom/brig-open-source-launch",
-      "type": "release",
-      "dateAdded": "2026-09-17",
-      "summary": "NOFire released Brig under Apache 2.0 so coding agents run inside low-overhead microVMs on Mac or Linux with hardware isolation and curated agent profiles. The launch emphasizes auditability of a small microVMM surface and install paths via brew or curl.",
-      "tags": [
-        "sandbox",
-        "microvm",
-        "release",
-        "open-source"
-      ]
-    },
-    {
-      "id": "strands-agents-harness-sdk-typescript-v1-18-0-and-python-v1-56-0-2026-09-17",
-      "title": "Strands Agents harness-sdk typescript/v1.18.0 and python/v1.56.0",
-      "authors": "strands-agents",
-      "source": "GitHub Releases",
-      "url": "https://github.com/strands-agents/harness-sdk/releases",
-      "type": "release",
-      "dateAdded": "2026-09-17",
-      "summary": "Recent monorepo tags add BM25 storage search, partial shell timeout output, notebook tool ports, and background result delivery through management tools. The dual SDK continues shipping lifecycle, MCP, and eval improvements for process-local harnesses.",
-      "tags": [
-        "sdk",
-        "release",
-        "python",
-        "typescript"
-      ]
-    },
-    {
-      "id": "google-agent-runtime-overview-in-harness-cd-2026-09-17",
-      "title": "Google Agent Runtime overview in Harness CD",
-      "authors": "Harness",
-      "source": "Harness Developer Hub",
-      "url": "https://developer.harness.io/continuous-delivery/use-continuous-delivery/ai-agents-deployment/google-agent-runtime/overview",
-      "type": "article",
-      "dateAdded": "2026-09-17",
-      "summary": "Harness documents first-class deployment of agents to Google Vertex Agent Runtime using the same service, environment, and pipeline model as other CD targets. The writeup covers canary traffic shifts, rollback, RBAC, and secrets so agent images inherit enterprise delivery controls instead of one-off scripts.",
-      "tags": [
-        "cd",
-        "vertex",
-        "deployment",
-        "article"
-      ]
-    },
-    {
-      "id": "agent-harness-optimizer-2026-09-16",
-      "title": "Agent Harness Optimizer",
-      "authors": "Airbnb",
-      "source": "GitHub",
-      "url": "https://github.com/airbnb/agent-harness-optimizer",
-      "type": "harness",
-      "dateAdded": "2026-09-16",
-      "summary": "Benchmark-agnostic framework that evolves system prompts and tool-call middleware via eval feedback using genetic or linear optimizers.",
-      "tags": [
-        "optimizer",
-        "python",
-        "eval",
-        "middleware"
-      ],
-      "usecase": "Use it to automatically lift pass rates on coding or tool-use benchmarks by editing only the harness surfaces.",
-      "returning": false
-    },
-    {
-      "id": "atomic-agent-2026-09-16",
-      "title": "Atomic Agent",
-      "authors": "AtomicBot-ai",
-      "source": "GitHub",
-      "url": "https://github.com/AtomicBot-ai/atomic-agent",
-      "type": "tool",
-      "dateAdded": "2026-09-16",
-      "summary": "Local-first AI agent that runs open-weight models via llama.cpp, drives browser and shell with approvals, and persists memory across sessions.",
-      "tags": [
-        "local-first",
-        "llama.cpp",
-        "tui",
-        "memory"
-      ],
-      "usecase": "Use it to keep private multi-step agent work entirely on-device with local models and MCP tools.",
       "returning": false
     }
   ]

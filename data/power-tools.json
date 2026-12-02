@@ -1,7 +1,217 @@
 {
-  "lastUpdated": "2026-12-01",
-  "count": 665,
+  "lastUpdated": "2026-12-02",
+  "count": 674,
   "tools": [
+    {
+      "slug": "agent-s",
+      "title": "Agent S",
+      "authors": "simular-ai",
+      "source": "GitHub",
+      "url": "https://github.com/simular-ai/Agent-S",
+      "type": "tool",
+      "summary": "Open computer-use agent framework with local sandbox and on-device options that clicks, types, and scrolls real desktop and web apps from plain English.",
+      "usecase": "Use it to automate multi-app desktop workflows in an isolated sandbox while keeping inference local or routed through your provider.",
+      "tags": [
+        "computer-use",
+        "gui-agent",
+        "sandbox",
+        "desktop"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "sandbox-sdk",
+      "title": "Cloudflare Sandbox SDK",
+      "authors": "cloudflare",
+      "source": "GitHub",
+      "url": "https://github.com/cloudflare/sandbox-sdk",
+      "type": "tool",
+      "summary": "SDK for durable, isolated Linux sandboxes on Cloudflare Containers with file streams, outbound controls, and coding-agent templates.",
+      "usecase": "Use it to give each agent session its own edge sandbox with host allowlists and credentials kept out of the guest.",
+      "tags": [
+        "edge",
+        "sandbox",
+        "sdk",
+        "containers"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harness",
+      "title": "declarative harness",
+      "authors": "LanNguyenSi",
+      "source": "GitHub",
+      "url": "https://github.com/LanNguyenSi/harness",
+      "type": "harness",
+      "summary": "YAML control plane that unifies grounding, tools, memory, hooks, and fail-closed policy packs, then applies them to coding agent runtimes.",
+      "usecase": "Use it to validate, diff, and enforce one manifest of what an agent may do across Claude Code, Codex, and related clients.",
+      "tags": [
+        "policy",
+        "manifest",
+        "control-plane",
+        "safety"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "git-harness",
+      "title": "git-harness",
+      "authors": "HJSang",
+      "source": "GitHub",
+      "url": "https://github.com/HJSang/git-harness",
+      "type": "harness",
+      "summary": "Zero-dependency Node coding harness that stores sessions, snapshots, subagents, compaction, and memory as Git objects for atomic rewind and portable bundles.",
+      "usecase": "Use it to run a coding loop where every turn is a commit so you can rewind conversation and workspace together and ship forensic session bundles.",
+      "tags": [
+        "git-native",
+        "coding-agent",
+        "research-origin",
+        "rewind"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harnessharness",
+      "title": "HarnessHarness",
+      "authors": "SteveVitali",
+      "source": "GitHub",
+      "url": "https://github.com/SteveVitali/HarnessHarness",
+      "type": "harness",
+      "summary": "Rust research runtime that treats the harness itself as the experimental variable, with budgets, permissions, provenance, and a laboratory for comparisons.",
+      "usecase": "Use it to A/B harness components under a durable event ledger when you need comparable runs rather than another chat CLI.",
+      "tags": [
+        "rust",
+        "research",
+        "observability",
+        "lab"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "kitesurf",
+      "title": "Kitesurf",
+      "authors": "cloudflare",
+      "source": "GitHub",
+      "url": "https://github.com/cloudflare/kitesurf",
+      "type": "tool",
+      "summary": "Experimental Apache-2.0 browser engine for agents that runs on Workers, speaks CDP, and avoids Chromium containers for HTML, CSS, JS, and screenshots.",
+      "usecase": "Use it to give agents a lightweight CDP browser you can run locally with Wrangler or deploy behind Access on Workers.",
+      "tags": [
+        "browser",
+        "cdp",
+        "workers",
+        "agent-browser"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "metaharness",
+      "title": "metaharness",
+      "authors": "SuperagenticAI",
+      "source": "GitHub",
+      "url": "https://github.com/SuperagenticAI/metaharness",
+      "type": "harness",
+      "summary": "Open Python library that runs an outer optimization loop over harness files, prompts, validators, and scripts with stored evidence per proposal.",
+      "usecase": "Use it to evolve the executable scaffolding around a coding agent with measurable keep-or-discard candidates instead of ad hoc prompt edits.",
+      "tags": [
+        "meta-harness",
+        "optimization",
+        "eval",
+        "coding"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harness",
+      "title": "revfactory harness",
+      "authors": "revfactory",
+      "source": "GitHub",
+      "url": "https://github.com/revfactory/harness",
+      "type": "harness",
+      "summary": "Meta-skill factory that turns a domain description into Claude Code agent teams, skills, orchestration modes, and an evolve loop for harness improvement.",
+      "usecase": "Use it to generate and evolve a multi-agent project harness with workflow, persistent, or sub-agent modes from one design prompt.",
+      "tags": [
+        "meta-harness",
+        "skills",
+        "multi-agent",
+        "claude-plugin"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "swe-rex",
+      "title": "SWE-ReX",
+      "authors": "SWE-agent team",
+      "source": "GitHub",
+      "url": "https://github.com/SWE-agent/SWE-ReX",
+      "type": "repo",
+      "summary": "Massively parallel sandboxed shell runtime for agents across Docker, Modal, Fargate, and local backends with interactive sessions and stable agent APIs.",
+      "usecase": "Use it to disconnect agent logic from infra so one codebase drives hundreds of parallel SWE-bench or custom eval sandboxes.",
+      "tags": [
+        "sandbox",
+        "parallel",
+        "swe-bench",
+        "python"
+      ],
+      "firstSeen": "2026-09-07",
+      "lastSeen": "2026-12-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harness",
+      "title": "VocanicZ Harness",
+      "authors": "VocanicZ",
+      "source": "GitHub",
+      "url": "https://github.com/VocanicZ/Harness",
+      "type": "harness",
+      "summary": "GitHub-issues-native agent fleet that claims dependency-ready issues, implements, audits, tests, and merges with all durable state in GitHub.",
+      "usecase": "Use it to run an unattended multi-worker engineering factory against one repo board with resume-from-any-host semantics.",
+      "tags": [
+        "fleet",
+        "github-issues",
+        "orchestration",
+        "unattended"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-harness-develop-book",
       "title": "Agent Harness Develop Book",
@@ -12512,27 +12722,6 @@
         "swe",
         "python",
         "eval"
-      ],
-      "firstSeen": "2026-09-07",
-      "lastSeen": "2026-09-07",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "swe-rex",
-      "title": "SWE-ReX",
-      "authors": "SWE-agent team",
-      "source": "GitHub",
-      "url": "https://github.com/SWE-agent/SWE-ReX",
-      "type": "repo",
-      "summary": "Sandboxed remote execution layer for AI agents that keeps the same API across local shells, Docker, Modal, Fargate and parallel sessions.",
-      "usecase": "Use it to run hundreds of coding-agent trajectories in parallel without rewriting agent logic for each backend.",
-      "tags": [
-        "sandbox",
-        "parallel",
-        "swe-bench",
-        "python"
       ],
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-09-07",
