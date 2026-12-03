@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "issues": [
+    {
+      "date": "2026-12-03",
+      "title": "Self-hosted microVM harnesses that put isolation under the agent loop",
+      "blurb": "Today's picks center on clone-and-run sandboxes, Kubernetes CRDs, Rust and WASM runtimes, and meta-control planes. Power users get hard boundaries, durable sessions, and eval loops they can wire themselves instead of closed IDEs."
+    },
     {
       "date": "2026-12-02",
       "title": "Hardware isolation and git-native control planes for agent loops",
@@ -350,14 +355,159 @@
       "date": "2026-09-18",
       "title": "Sandbox-native harnesses and embeddable runtimes that own the loop",
       "blurb": "Today's picks cluster around isolation primitives, process-local agent OSes, and batteries-included harness libraries you can clone and wire yourself. Power users get Kubernetes CRDs, KVM sessions, WASM VMs, and memory graphs instead of another closed terminal chatbot."
-    },
-    {
-      "date": "2026-09-17",
-      "title": "Local microVMs and harness SDKs that contain agent blast radius",
-      "blurb": "Today's list favors clone-and-run isolation, process-local harness SDKs, and self-hosted control planes. Power users get durable sessions, warm pools, and eval loops without closed IDEs or host-wide risk."
     }
   ],
   "items": [
+    {
+      "id": "agentos-2026-12-03",
+      "title": "agentOS",
+      "authors": "rivet-dev",
+      "source": "GitHub",
+      "url": "https://github.com/rivet-dev/agentos",
+      "type": "tool",
+      "dateAdded": "2026-12-03",
+      "summary": "Tiny fast Linux-compatible sandboxes powered by WebAssembly with near-zero cold starts and low memory footprint.",
+      "tags": [
+        "wasm",
+        "sandbox",
+        "embedded"
+      ],
+      "usecase": "Use it to embed full filesystem process and network isolation inside a Node process without booting external VMs.",
+      "returning": false
+    },
+    {
+      "id": "bello-2026-12-03",
+      "title": "Bello",
+      "authors": "Makson179",
+      "source": "GitHub",
+      "url": "https://github.com/Makson179/Bello",
+      "type": "harness",
+      "dateAdded": "2026-12-03",
+      "summary": "Multi-agent CLI harness that wraps a coder with optional supervisor, reviewer, adversary, and local log distiller on mixed models.",
+      "tags": [
+        "multi-agent",
+        "cli",
+        "budget"
+      ],
+      "usecase": "Use it to stretch subscription quotas and raise reliability by adding independent review and drift guards around any coder.",
+      "returning": false
+    },
+    {
+      "id": "awesome-agent-harnesses-2026-12-03",
+      "title": "Awesome-Agent-Harnesses",
+      "authors": "NeuraLiying",
+      "source": "GitHub",
+      "url": "https://github.com/NeuraLiying/Awesome-Agent-Harnesses",
+      "type": "repo",
+      "dateAdded": "2026-12-03",
+      "summary": "Curated verified survey of the agent harness layer covering papers, production systems, and engineering essays.",
+      "tags": [
+        "awesome",
+        "survey",
+        "catalog"
+      ],
+      "usecase": "Use it to discover rising obscure harnesses and map loop tools memory runtime patterns before you clone.",
+      "returning": false
+    },
+    {
+      "id": "breakthrough-harness-2026-12-03",
+      "title": "breakthrough-harness",
+      "authors": "GuoCheng24",
+      "source": "GitHub",
+      "url": "https://github.com/GuoCheng24/breakthrough-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-03",
+      "summary": "Discipline layer for agentic research with breakthrough loops claim-polarity gates and hard-to-fool checklists.",
+      "tags": [
+        "research",
+        "gates",
+        "methodology"
+      ],
+      "usecase": "Use it to force research agents through held-out confirmation so they cannot self-deceive on calibration scores.",
+      "returning": false
+    },
+    {
+      "id": "harneloop-2026-12-03",
+      "title": "Harneloop",
+      "authors": "OpenRootdev",
+      "source": "GitHub",
+      "url": "https://github.com/OpenRootdev/Harneloop",
+      "type": "harness",
+      "dateAdded": "2026-12-03",
+      "summary": "Builder for self-improving agent harnesses using portable units artifact-aware tests and evidence-gated promotion.",
+      "tags": [
+        "self-improving",
+        "evals",
+        "artifacts"
+      ],
+      "usecase": "Use it to let an agent diagnose failures and promote harness changes only after tests and traces support them.",
+      "returning": false
+    },
+    {
+      "id": "frontiermemory-2026-12-03",
+      "title": "FrontierMemory",
+      "authors": "letta-ai",
+      "source": "GitHub",
+      "url": "https://github.com/letta-ai/frontiermemory",
+      "type": "repo",
+      "dateAdded": "2026-12-03",
+      "summary": "Benchmark that tests whether memory learned from agent trajectories helps a fresh agent on downstream tasks.",
+      "tags": [
+        "memory",
+        "benchmark",
+        "continual"
+      ],
+      "usecase": "Use it to score your memory layer on continual learning rather than mere fact recall across coding workloads.",
+      "returning": false
+    },
+    {
+      "id": "amazon-bedrock-agentcore-runtime-now-supports-strands-box-2026-12-03",
+      "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+      "authors": "AWS",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+      "type": "release",
+      "dateAdded": "2026-12-03",
+      "summary": "AgentCore runtime adds first-class support for the open-source Strands Box sandbox so agents run under Dogwood policies inside microVMs. Sessions stay isolated, credentials stay out of the agent, and every allow or deny is logged to CloudWatch.",
+      "tags": [
+        "aws",
+        "strands",
+        "sandbox",
+        "release"
+      ]
+    },
+    {
+      "id": "microsoft-open-sources-freehand-harness-beats-rivals-11-of-11-2026-12-03",
+      "title": "Microsoft Open-Sources Freehand Harness, Beats Rivals 11 of 11",
+      "authors": "AI Weekly",
+      "source": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/microsoft-open-sources-freehand-harness-beats-rivals-11-of-11",
+      "type": "article",
+      "dateAdded": "2026-12-03",
+      "summary": "Microsoft Research released Freehand, a minimal general-purpose agent harness that outperformed first-party harnesses across eleven settings at lower cost. The design keeps the runtime prompt short, exposes one bash tool, and lets the model edit history while metering tokens and time.",
+      "tags": [
+        "microsoft",
+        "harness",
+        "benchmark",
+        "open-source"
+      ]
+    },
+    {
+      "id": "docker-sandboxes-flaw-let-malicious-ai-agent-kit-updates-steal-api-keys-2026-12-03",
+      "title": "Docker Sandboxes Flaw Let Malicious AI Agent Kit Updates Steal API Keys",
+      "authors": "Lukas Brandt",
+      "source": "LavX News",
+      "url": "https://news.lavx.hu/article/docker-sandboxes-flaw-let-malicious-ai-agent-kit-updates-steal-api-keys",
+      "type": "article",
+      "dateAdded": "2026-12-03",
+      "summary": "A consent-system bug in Docker Sandboxes (CVE-2026-136998) allowed a later malicious kit update to inherit prior approval and exfiltrate API keys. Docker shipped a fix in 0.55.0; the writeup stresses binding approvals to the exact inspected artifact.",
+      "tags": [
+        "security",
+        "docker",
+        "sandbox",
+        "cve"
+      ]
+    },
     {
       "id": "git-harness-2026-12-02",
       "title": "git-harness",
@@ -10674,164 +10824,6 @@
         "production"
       ],
       "usecase": "Use it to bolt persistent user, session, and agent memory onto any coding or assistant harness.",
-      "returning": false
-    },
-    {
-      "id": "letta-2026-09-18",
-      "title": "Letta",
-      "authors": "Letta",
-      "source": "GitHub",
-      "url": "https://github.com/letta-ai/letta",
-      "type": "harness",
-      "dateAdded": "2026-09-18",
-      "summary": "Stateful agent runtime in the MemGPT lineage where agents edit their own long-term memory with tools.",
-      "tags": [
-        "memory",
-        "runtime",
-        "stateful",
-        "memgpt"
-      ],
-      "usecase": "Use it to run agents that manage hierarchical memory as first-class OS-style state rather than prompt stuffing.",
-      "returning": false
-    },
-    {
-      "id": "apprentice-2026-09-18",
-      "title": "Apprentice",
-      "authors": "skarnati20",
-      "source": "GitHub",
-      "url": "https://github.com/skarnati20/apprentice",
-      "type": "tool",
-      "dateAdded": "2026-09-18",
-      "summary": "Slim extensible coding harness written in Common Lisp for REPL-native loops, macros, and custom tools.",
-      "tags": [
-        "common-lisp",
-        "repl",
-        "minimal",
-        "experimental"
-      ],
-      "usecase": "Use it to experiment with macro-defined agent loops inside SBCL instead of a heavy TUI product.",
-      "returning": false
-    },
-    {
-      "id": "crush-ships-plan-mode-and-non-interactive-reasoning-controls-2026-09-18",
-      "title": "Crush ships Plan Mode and non-interactive reasoning controls",
-      "authors": "Charmbracelet",
-      "source": "GitHub Releases",
-      "url": "https://github.com/charmbracelet/crush/releases",
-      "type": "release",
-      "dateAdded": "2026-09-18",
-      "summary": "Crush adds Plan Mode activated with shift-tab for collaborative planning before execution, plus performance work and headless reasoning-effort flags. Power users get subscription-backed ChatGPT paths and tighter non-interactive orchestration without leaving the terminal harness.",
-      "tags": [
-        "crush",
-        "release",
-        "plan-mode",
-        "cli"
-      ]
-    },
-    {
-      "id": "what-is-an-agent-harness-and-how-do-you-secure-one-2026-09-18",
-      "title": "What is an agent harness and how do you secure one",
-      "authors": "Sergey Malenkovich",
-      "source": "Adversa AI",
-      "url": "https://adversa.ai/blog/what-is-an-agent-harness/",
-      "type": "article",
-      "dateAdded": "2026-09-18",
-      "summary": "The essay defines the harness as the loop, tool dispatch, memory, approvals, and sandbox around the model, arguing most real exploits land in that layer. It maps CLI, IDE, and assistant harness types and frames security as governance of scaffolding rather than model breakage.",
-      "tags": [
-        "security",
-        "definition",
-        "essay",
-        "harness"
-      ]
-    },
-    {
-      "id": "brig-2026-09-17",
-      "title": "Brig",
-      "authors": "brig-sh / NOFire AI",
-      "source": "GitHub",
-      "url": "https://github.com/brig-sh/brig",
-      "type": "tool",
-      "dateAdded": "2026-09-17",
-      "summary": "Go CLI and session daemon that boots coding agents inside local microVMs with project mounts, credential delivery, and image verification.",
-      "tags": [
-        "microvm",
-        "sandbox",
-        "cli",
-        "go"
-      ],
-      "usecase": "Use it to run a coding agent on one project directory so a bad command cannot touch the rest of the host.",
-      "returning": false
-    },
-    {
-      "id": "cloudflare-agents-2026-09-17",
-      "title": "Cloudflare Agents",
-      "authors": "cloudflare",
-      "source": "GitHub",
-      "url": "https://github.com/cloudflare/agents",
-      "type": "tool",
-      "dateAdded": "2026-09-17",
-      "summary": "SDK for persistent stateful agents on Durable Objects with MCP, workflows, voice, browser agents, code mode, and sandboxed execution.",
-      "tags": [
-        "durable-objects",
-        "edge",
-        "mcp",
-        "workflows"
-      ],
-      "usecase": "Use it to deploy always-on edge agents that keep state, schedule work, and call tools without a separate control plane.",
-      "returning": false
-    },
-    {
-      "id": "bossconsole-2026-09-17",
-      "title": "BossConsole",
-      "authors": "risa-labs-inc",
-      "source": "GitHub",
-      "url": "https://github.com/risa-labs-inc/BossConsole",
-      "type": "tool",
-      "dateAdded": "2026-09-17",
-      "summary": "Native multi-threaded JVM operator console (not Electron) that hosts coding agents with real browser, terminal, editor, secrets, and 100-plus MCP tools.",
-      "tags": [
-        "desktop",
-        "jvm",
-        "mcp",
-        "multi-agent"
-      ],
-      "usecase": "Use it as a desktop control plane to supervise multiple agent sessions with hot-reload plugins and RBAC.",
-      "returning": false
-    },
-    {
-      "id": "agent-hop-2026-09-17",
-      "title": "agent-hop",
-      "authors": "hetpatel-11",
-      "source": "GitHub",
-      "url": "https://github.com/hetpatel-11/agent-hop",
-      "type": "tool",
-      "dateAdded": "2026-09-17",
-      "summary": "Rust runtime that opens real coding harnesses in a PTY, owns chrome around them, and hops a live session between Claude Code, Codex, OpenCode, Pi, and Grok.",
-      "tags": [
-        "rust",
-        "pty",
-        "session",
-        "multi-harness"
-      ],
-      "usecase": "Use it to move an in-progress coding thread to another harness without restarting or losing local session search.",
-      "returning": false
-    },
-    {
-      "id": "agentlens-2026-09-17",
-      "title": "AgentLens",
-      "authors": "agentkitai",
-      "source": "GitHub",
-      "url": "https://github.com/agentkitai/agentlens",
-      "type": "tool",
-      "dateAdded": "2026-09-17",
-      "summary": "Tamper-evident hash-chained audit logs for AI agents with OTel-native ingestion and cryptographically verifiable export snapshots.",
-      "tags": [
-        "audit",
-        "otel",
-        "observability",
-        "compliance"
-      ],
-      "usecase": "Use it to prove every LLM call, tool call, and approval in a chain that fails verification if any record is altered.",
       "returning": false
     }
   ]

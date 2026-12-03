@@ -1,7 +1,129 @@
 {
-  "lastUpdated": "2026-12-02",
-  "count": 674,
+  "lastUpdated": "2026-12-03",
+  "count": 678,
   "tools": [
+    {
+      "slug": "agentos",
+      "title": "agentOS",
+      "authors": "rivet-dev",
+      "source": "GitHub",
+      "url": "https://github.com/rivet-dev/agentos",
+      "type": "harness",
+      "summary": "Tiny fast Linux-compatible sandboxes powered by WebAssembly with near-zero cold starts and low memory footprint.",
+      "usecase": "Use it to embed full filesystem process and network isolation inside a Node process without booting external VMs.",
+      "tags": [
+        "wasm",
+        "sandbox",
+        "runtime",
+        "acp"
+      ],
+      "firstSeen": "2026-09-04",
+      "lastSeen": "2026-12-03",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "awesome-agent-harnesses",
+      "title": "Awesome-Agent-Harnesses",
+      "authors": "NeuraLiying",
+      "source": "GitHub",
+      "url": "https://github.com/NeuraLiying/Awesome-Agent-Harnesses",
+      "type": "repo",
+      "summary": "Curated verified survey of the agent harness layer covering papers, production systems, and engineering essays.",
+      "usecase": "Use it to discover rising obscure harnesses and map loop tools memory runtime patterns before you clone.",
+      "tags": [
+        "awesome",
+        "survey",
+        "catalog"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "bello",
+      "title": "Bello",
+      "authors": "Makson179",
+      "source": "GitHub",
+      "url": "https://github.com/Makson179/Bello",
+      "type": "harness",
+      "summary": "Multi-agent CLI harness that wraps a coder with optional supervisor, reviewer, adversary, and local log distiller on mixed models.",
+      "usecase": "Use it to stretch subscription quotas and raise reliability by adding independent review and drift guards around any coder.",
+      "tags": [
+        "supervision",
+        "review",
+        "cost",
+        "pipeline"
+      ],
+      "firstSeen": "2026-09-08",
+      "lastSeen": "2026-12-03",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "breakthrough-harness",
+      "title": "breakthrough-harness",
+      "authors": "GuoCheng24",
+      "source": "GitHub",
+      "url": "https://github.com/GuoCheng24/breakthrough-harness",
+      "type": "harness",
+      "summary": "Discipline layer for agentic research with breakthrough loops claim-polarity gates and hard-to-fool checklists.",
+      "usecase": "Use it to force research agents through held-out confirmation so they cannot self-deceive on calibration scores.",
+      "tags": [
+        "research",
+        "gates",
+        "methodology"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "frontiermemory",
+      "title": "FrontierMemory",
+      "authors": "letta-ai",
+      "source": "GitHub",
+      "url": "https://github.com/letta-ai/frontiermemory",
+      "type": "repo",
+      "summary": "Benchmark that tests whether memory learned from agent trajectories helps a fresh agent on downstream tasks.",
+      "usecase": "Use it to score your memory layer on continual learning rather than mere fact recall across coding workloads.",
+      "tags": [
+        "memory",
+        "benchmark",
+        "continual"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harneloop",
+      "title": "Harneloop",
+      "authors": "OpenRootdev",
+      "source": "GitHub",
+      "url": "https://github.com/OpenRootdev/Harneloop",
+      "type": "harness",
+      "summary": "Builder for self-improving agent harnesses using portable units artifact-aware tests and evidence-gated promotion.",
+      "usecase": "Use it to let an agent diagnose failures and promote harness changes only after tests and traces support them.",
+      "tags": [
+        "self-improving",
+        "evals",
+        "artifacts"
+      ],
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-s",
       "title": "Agent S",
@@ -12269,27 +12391,6 @@
       ]
     },
     {
-      "slug": "bello",
-      "title": "Bello",
-      "authors": "Makson179",
-      "source": "GitHub",
-      "url": "https://github.com/Makson179/Bello",
-      "type": "harness",
-      "summary": "Supervised pipeline that keeps long-horizon coding runs on track with independent review, guards, and cost-aware model assignment.",
-      "usecase": "Use it to reduce drift and token spend on multi-step coding tasks under a fixed budget.",
-      "tags": [
-        "supervision",
-        "review",
-        "cost",
-        "pipeline"
-      ],
-      "firstSeen": "2026-09-08",
-      "lastSeen": "2026-09-08",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "bestie",
       "title": "Bestie",
       "authors": "jolexxa",
@@ -13382,27 +13483,6 @@
         "contracts",
         "reliability",
         "skills"
-      ],
-      "firstSeen": "2026-09-04",
-      "lastSeen": "2026-09-04",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agentos",
-      "title": "agentOS",
-      "authors": "rivet-dev",
-      "source": "GitHub",
-      "url": "https://github.com/rivet-dev/agentos",
-      "type": "harness",
-      "summary": "Lightweight WASM and V8 isolate OS library that runs agents inside your process with millisecond cold starts and direct host bindings.",
-      "usecase": "Use it to embed Pi or other ACP agents as in-process VMs with granular permissions instead of spinning full sandboxes.",
-      "tags": [
-        "wasm",
-        "sandbox",
-        "runtime",
-        "acp"
       ],
       "firstSeen": "2026-09-04",
       "lastSeen": "2026-09-04",
