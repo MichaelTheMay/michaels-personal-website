@@ -1,7 +1,258 @@
 {
-  "lastUpdated": "2026-12-03",
-  "count": 678,
+  "lastUpdated": "2026-12-04",
+  "count": 690,
   "tools": [
+    {
+      "slug": "agentlife",
+      "title": "Agent Life benchmark",
+      "authors": "Quaid-Labs",
+      "source": "GitHub",
+      "url": "https://github.com/quaid-labs/agentlife",
+      "type": "repo",
+      "summary": "Full-lifecycle open benchmark for agent memory systems spanning days and months of evolving user context and projects.",
+      "usecase": "Use it to stress-test long-horizon memory graphs and harnesses against changing personal and project facts over time.",
+      "tags": [
+        "memory",
+        "benchmark",
+        "long-horizon"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-memory-bench",
+      "title": "agent-memory-bench",
+      "authors": "zhang-liz",
+      "source": "GitHub",
+      "url": "https://github.com/zhang-liz/agent-memory-bench",
+      "type": "repo",
+      "summary": "Harness comparing graph vs vector vs full-history memory on token cost and accuracy with multi-backend graph stores.",
+      "usecase": "Use it to decide whether external graph memory cuts tokens without losing score on your long-horizon agent tasks.",
+      "tags": [
+        "memory",
+        "graph",
+        "eval",
+        "tokens"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentbus",
+      "title": "AgentBus",
+      "authors": "StaysUp",
+      "source": "GitHub",
+      "url": "https://github.com/staysup/agentbus",
+      "type": "harness",
+      "summary": "Distributed runtime and control plane for agents with Go core, leases, queues, and a TypeScript cockpit for multi-agent coordination.",
+      "usecase": "Use it to run fleets of coding agents with fencing, durable handoffs, and a shared control plane across machines.",
+      "tags": [
+        "distributed",
+        "control-plane",
+        "go",
+        "multi-agent"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "whitepaper",
+      "title": "Castor microkernel",
+      "authors": "Substratum Labs / community",
+      "source": "Docs / GitHub refs",
+      "url": "https://substratum-labs.github.io/castor-docs/docs/whitepaper/",
+      "type": "harness",
+      "summary": "Microkernel that turns every tool call into a capability-budgeted syscall with checkpoint/replay and preemptive scheduling for agents.",
+      "usecase": "Use it to bound agent side effects with depletable budgets and recover long runs without restarting from step one.",
+      "tags": [
+        "microkernel",
+        "capabilities",
+        "budget",
+        "security"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harness",
+      "title": "den harness",
+      "authors": "den-agent",
+      "source": "Go packages / GitHub",
+      "url": "https://pkg.go.dev/github.com/den-agent/harness",
+      "type": "harness",
+      "summary": "Go service that runs an LLM agent in a Linux sandbox with shell and workspace, exposing APIs as pipeable commands and S3-backed conversation files.",
+      "usecase": "Use it to expose support or ops tools as shell commands an agent can pipe while keeping turn state on object storage.",
+      "tags": [
+        "go",
+        "sandbox",
+        "cli",
+        "bedrock-compatible"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "introducing-the-dogwood-local-engine-temporal-governance-for-agent-actions",
+      "title": "Dogwood Local Engine",
+      "authors": "AWS Open Source",
+      "source": "GitHub / Blog",
+      "url": "https://aws.amazon.com/blogs/opensource/introducing-the-dogwood-local-engine-temporal-governance-for-agent-actions/",
+      "type": "repo",
+      "summary": "Embeddable engine that evaluates Dogwood temporal policies against an agent's action history for allow/deny decisions.",
+      "usecase": "Use it to gate tool calls with rules that depend on order, timing, and outcomes of earlier steps in the same session.",
+      "tags": [
+        "policy",
+        "temporal",
+        "dogwood",
+        "governance"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harnesses-need-their-ebpf",
+      "title": "ext (eBPF-style harness)",
+      "authors": "UT Austin InfraAI",
+      "source": "Blog / Research",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "type": "harness",
+      "summary": "Research harness extension that lets agents write compaction and tool policies verified by Z3 before load, attaching to existing harness hooks.",
+      "usecase": "Use it to add provably safe self-improving policies for context compaction and budgets without forking Claude Code.",
+      "tags": [
+        "ebpf",
+        "z3",
+        "verifier",
+        "research"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "awesome-agent-loop-papers",
+      "title": "Harbor eval harness",
+      "authors": "Harbor community",
+      "source": "GitHub references",
+      "url": "https://github.com/js-lee-AI/awesome-agent-loop-papers",
+      "type": "harness",
+      "summary": "Evaluation harness that runs multiple coding agents across thousands of sandboxed environments and produces RL rollouts.",
+      "usecase": "Use it to benchmark harness-model pairs on SWE-style tasks with per-task isolation and trajectory collection.",
+      "tags": [
+        "eval",
+        "rl",
+        "sandbox",
+        "benchmark"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "openshell",
+      "title": "OpenShell",
+      "authors": "NVIDIA / CNCF ai-openshell",
+      "source": "GitHub",
+      "url": "https://github.com/ai-openshell/openshell",
+      "type": "tool",
+      "summary": "CNCF Sandbox runtime that enforces declarative filesystem, network, process, and inference policies outside the agent process with kernel instrumentation.",
+      "usecase": "Use it to wrap any existing coding agent in deny-by-default sandboxes so credentials and egress stay under operator control.",
+      "tags": [
+        "policy",
+        "cncf",
+        "sandbox",
+        "runtime"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harness",
+      "title": "Restate Harness",
+      "authors": "Restate",
+      "source": "GitHub",
+      "url": "https://github.com/restatedev/harness",
+      "type": "harness",
+      "summary": "TypeScript agent harness built natively on Restate durable execution so every model call, tool, and guardrail is journaled with low-millisecond overhead.",
+      "usecase": "Use it to run always-on reactive agents that survive crashes, wait for human approval for days, and share one runtime with workflows.",
+      "tags": [
+        "durable-execution",
+        "typescript",
+        "reactive",
+        "restate"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "introducing-strands-factory",
+      "title": "Strands Factory",
+      "authors": "Strands Agents",
+      "source": "GitHub / Blog",
+      "url": "https://strandsagents.com/blog/introducing-strands-factory/",
+      "type": "harness",
+      "summary": "Open reference software factory on Strands Harness that triages issues, reproduces bugs, opens tested PRs, and runs hygiene on a schedule.",
+      "usecase": "Use it to deploy an autonomous engineering agent fleet into your AWS account that works issues end-to-end under sandbox policy.",
+      "tags": [
+        "factory",
+        "strands",
+        "autonomous",
+        "aws"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "symphony-agent",
+      "title": "Symphony",
+      "authors": "stavros",
+      "source": "PyPI / HN",
+      "url": "https://pypi.org/project/symphony-agent/",
+      "type": "tool",
+      "summary": "Self-hosted web UI that runs coding agents on tickets inside bubblewrap sandboxes with multi-ticket concurrency and session resume.",
+      "usecase": "Use it to treat agent work like tickets: write a task, walk away, and reply later while several sandboxed agents run in parallel.",
+      "tags": [
+        "tickets",
+        "bubblewrap",
+        "self-hosted",
+        "ui"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agentos",
       "title": "agentOS",
