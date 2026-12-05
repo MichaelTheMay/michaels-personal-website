@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "issues": [
+    {
+      "date": "2026-12-05",
+      "title": "MicroVM sandboxes and Rust harnesses reclaim the agent execution plane",
+      "blurb": "Power users are dropping household CLIs for cloneable isolation layers and systems-language control planes. Today's picks emphasize hardware-isolated microVMs, WASM embeddables, K8s CRDs, and typed Rust loops you can wire into your own durable sessions without vendor lock-in."
+    },
     {
       "date": "2026-12-04",
       "title": "MicroVM sandboxes and durable control planes that own the agent loop",
@@ -345,14 +350,223 @@
       "date": "2026-09-21",
       "title": "Sandbox-first harnesses that fence the agent, not the IDE",
       "blurb": "Today’s clone-and-run stack is isolation and control planes under the model: WASM cells, OS seatbelts, KVM/K8s sandboxes, and Rust fleet orchestrators. Power users wire these into loops instead of betting on another chat shell."
-    },
-    {
-      "date": "2026-09-20",
-      "title": "Sandboxes and control planes that put the harness under your keys",
-      "blurb": "Today's digests favor clone-and-run isolation layers, meta-orchestrators, and minimal high-leverage loops. Power users get Kubernetes primitives, all-in-one containers, fleet governors, and code-as-action cores they can own end to end."
     }
   ],
   "items": [
+    {
+      "id": "agentcage-2026-12-05",
+      "title": "agentcage",
+      "authors": "agentcage",
+      "source": "GitHub",
+      "url": "https://github.com/agentcage/agentcage",
+      "type": "harness",
+      "dateAdded": "2026-12-05",
+      "summary": "Defense-in-depth proxy sandbox that places coding agents behind default-deny egress, TLS inspection, zero-leak secret injection, and multi-backend isolation (Podman, Apple Container, Lima).",
+      "tags": [
+        "sandbox",
+        "egress",
+        "security",
+        "proxy"
+      ],
+      "usecase": "Use it to run untrusted agent sessions where real API keys never enter the workload and every outbound request is inspected and audited.",
+      "returning": false
+    },
+    {
+      "id": "agent-sandbox-wasm-2026-12-05",
+      "title": "agent-sandbox (WASM)",
+      "authors": "Parassharmaa",
+      "source": "GitHub",
+      "url": "https://github.com/Parassharmaa/agent-sandbox",
+      "type": "repo",
+      "dateAdded": "2026-12-05",
+      "summary": "Embeddable WASM sandbox with 80+ CLI tools, full shell interpreter, Boa JS runtime, SSRF-protected fetch, and sub-13 ms cold starts with no Docker or VM required.",
+      "tags": [
+        "wasm",
+        "sandbox",
+        "embeddable",
+        "rust"
+      ],
+      "usecase": "Use it to run agent file and shell pipelines inside process-isolated WASM with path traversal guards and domain policies.",
+      "returning": false
+    },
+    {
+      "id": "tinyagents-2026-12-05",
+      "title": "TinyAgents",
+      "authors": "tinyhumansai",
+      "source": "GitHub",
+      "url": "https://github.com/tinyhumansai/tinyagents",
+      "type": "harness",
+      "dateAdded": "2026-12-05",
+      "summary": "Provider-neutral Rust agent harness with typed tools, middleware, structured output, session lineage, subagent orchestration, and detachable task machinery.",
+      "tags": [
+        "rust",
+        "harness",
+        "typed",
+        "orchestration"
+      ],
+      "usecase": "Use it to embed resumable, inspectable model-tool loops inside Rust services without pulling a Python runtime or framework DSL.",
+      "returning": false
+    },
+    {
+      "id": "rig-2026-12-05",
+      "title": "Rig",
+      "authors": "0xPlaygrounds",
+      "source": "GitHub",
+      "url": "https://github.com/0xPlaygrounds/rig",
+      "type": "tool",
+      "dateAdded": "2026-12-05",
+      "summary": "Rust library and take-apart coding agent whose tools, sessions, and TUI are Bevy plugins you can disable or replace live, plus multi-provider completion and embedding interfaces.",
+      "tags": [
+        "rust",
+        "coding-agent",
+        "plugins",
+        "library"
+      ],
+      "usecase": "Use it to ship a native coding agent binary whose plugins and model providers you control, or embed the same loop in services.",
+      "returning": false
+    },
+    {
+      "id": "agentbox-siyad01-2026-12-05",
+      "title": "AgentBox (siyad01)",
+      "authors": "siyad01",
+      "source": "GitHub",
+      "url": "https://github.com/siyad01/agentbox",
+      "type": "repo",
+      "dateAdded": "2026-12-05",
+      "summary": "Go sandboxed runtime with gVisor or Docker isolation, zero-trust permission manifests, AES credential vault, and immutable audit logs built after early agent CVEs.",
+      "tags": [
+        "sandbox",
+        "gvisor",
+        "go",
+        "security"
+      ],
+      "usecase": "Use it to declare exact agent scopes so nothing outside the manifest is reachable and secrets stay vaulted.",
+      "returning": false
+    },
+    {
+      "id": "agentbox-fair-2026-12-05",
+      "title": "AgentBox (FAIR)",
+      "authors": "facebookresearch",
+      "source": "GitHub",
+      "url": "https://github.com/facebookresearch/agentbox",
+      "type": "repo",
+      "dateAdded": "2026-12-05",
+      "summary": "Distributed container orchestrator for multi-agent research on HPC and Slurm using Apptainer isolation and Monarch coordination without root.",
+      "tags": [
+        "research",
+        "hpc",
+        "multi-agent",
+        "apptainer"
+      ],
+      "usecase": "Use it to run large multi-agent experiments on shared clusters while isolating agents from privileged test sets.",
+      "returning": false
+    },
+    {
+      "id": "mem-graph-2026-12-05",
+      "title": "mem-graph",
+      "authors": "GoVanAI",
+      "source": "GitHub",
+      "url": "https://github.com/GoVanAI/mem-graph",
+      "type": "tool",
+      "dateAdded": "2026-12-05",
+      "summary": "Local-first MCP server giving agents durable graph-relational memory with layered storage, wikilinks, BM25 auto-edges, and spreading-activation retrieval.",
+      "tags": [
+        "memory",
+        "graph",
+        "mcp",
+        "local-first"
+      ],
+      "usecase": "Use it to attach inspectable, evidence-governed graph memory to any MCP client so agents retain procedural and episodic state across sessions.",
+      "returning": false
+    },
+    {
+      "id": "agentbox-madarco-2026-12-05",
+      "title": "AgentBox (madarco)",
+      "authors": "madarco",
+      "source": "GitHub",
+      "url": "https://github.com/madarco/agentbox",
+      "type": "tool",
+      "dateAdded": "2026-12-05",
+      "summary": "CLI that launches multiple coding agents in parallel sandboxed VMs (local Docker or cloud) with project teleport, shared skills, and tmux/cmux integration.",
+      "tags": [
+        "cli",
+        "parallel",
+        "sandbox",
+        "vm"
+      ],
+      "usecase": "Use it to spin one-command parallel agent boxes for Claude, Codex, or OpenCode while keeping git credentials on the host.",
+      "returning": false
+    },
+    {
+      "id": "sic-agent-sandbox-2026-12-05",
+      "title": "sic-agent-sandbox",
+      "authors": "superintelligenceco",
+      "source": "GitHub",
+      "url": "https://github.com/superintelligenceco/agent-sandbox",
+      "type": "tool",
+      "dateAdded": "2026-12-05",
+      "summary": "Self-hostable disposable sandboxes with snapshot, rollback, fork, TTL reaper, REST/SDK/MCP interfaces for agent code execution.",
+      "tags": [
+        "sandbox",
+        "snapshot",
+        "fork",
+        "self-hosted"
+      ],
+      "usecase": "Use it to let agents checkpoint before risky steps, roll back failures, or fork three ideas in parallel under automatic cleanup.",
+      "returning": false
+    },
+    {
+      "id": "openrig-2026-12-05",
+      "title": "OpenRig",
+      "authors": "mvschwarz",
+      "source": "GitHub",
+      "url": "https://github.com/mvschwarz/openrig",
+      "type": "harness",
+      "dateAdded": "2026-12-05",
+      "summary": "YAML-defined persistent agent teams with lead delegation, owned work queues, snapshots, and restore for multi-agent coding workflows.",
+      "tags": [
+        "teams",
+        "yaml",
+        "durable",
+        "orchestration"
+      ],
+      "usecase": "Use it to define durable role-based agent teams that survive restarts and keep ownership of tasks.",
+      "returning": false
+    },
+    {
+      "id": "rig-harness-within-rig-2026-12-05",
+      "title": "rig-harness (within Rig)",
+      "authors": "0xPlaygrounds",
+      "source": "GitHub",
+      "url": "https://github.com/0xPlaygrounds/rig/tree/main/crates/rig-harness",
+      "type": "repo",
+      "dateAdded": "2026-12-05",
+      "summary": "Plugin-based coding-agent harness crate inside Rig that exposes tools, sessions, and TUI as replaceable Bevy plugins with live /reload.",
+      "tags": [
+        "rust",
+        "plugins",
+        "harness",
+        "coding-agent"
+      ],
+      "usecase": "Use it to fork only the harness layer of a native agent and swap individual plugins without rewriting the whole binary.",
+      "returning": false
+    },
+    {
+      "id": "smolvm-v1-37-series-branchable-local-microvms-keep-shipping-2026-12-05",
+      "title": "smolvm v1.37 series: branchable local microVMs keep shipping",
+      "authors": "smol-machines",
+      "source": "GitHub Releases",
+      "url": "https://github.com/smol-machines/smolvm/tags",
+      "type": "release",
+      "dateAdded": "2026-12-05",
+      "summary": "Late-November 2026 tags (v1.37.4 through v1.37.7) continue rapid iteration on the embeddable microVM runtime with checkpoint, pack, and credential features. The cadence signals that local hardware-isolated agent sandboxes are now a daily-driver primitive rather than a research prototype.",
+      "tags": [
+        "microvm",
+        "release",
+        "local",
+        "smolvm"
+      ]
+    },
     {
       "id": "restate-harness-2026-12-04",
       "title": "Restate Harness",
@@ -10615,214 +10829,6 @@
       ],
       "usecase": "Use it to study or fork a production-shaped sandboxed agent loop for crash-finding with bin/vp-sandboxed entrypoints.",
       "returning": false
-    },
-    {
-      "id": "ahe-agentic-harness-engineering-2026-09-21",
-      "title": "AHE (Agentic Harness Engineering)",
-      "authors": "china-qijizhifeng",
-      "source": "GitHub",
-      "url": "https://github.com/china-qijizhifeng/agentic-Harness-engineering",
-      "type": "repo",
-      "dateAdded": "2026-09-21",
-      "summary": "Observability-driven automatic evolution of coding-agent harnesses with evaluate-analyze-improve loops and reported Terminal-Bench lifts.",
-      "tags": [
-        "evolution",
-        "eval",
-        "e2b",
-        "research-origin"
-      ],
-      "usecase": "Use it to evolve harness components over iterations inside E2B sandboxes and freeze a transferable harness.",
-      "returning": false
-    },
-    {
-      "id": "google-open-sources-envharness-for-adaptive-agent-training-worlds-2026-09-21",
-      "title": "Google open-sources EnvHarness for adaptive agent training worlds",
-      "authors": "VentureBeat",
-      "source": "VentureBeat",
-      "url": "https://venturebeat.com/orchestration/googles-open-source-envharness-lets-ai-agents-train-against-environments-that-evolve-with-them",
-      "type": "release",
-      "dateAdded": "2026-09-21",
-      "summary": "Google Cloud AI Research released Apache-2.0 EnvHarness code that wraps static benchmarks with plugins so environments adapt to agent weaknesses. Reported gains reach about 9 points on held-out tasks with fewer steps across SWE-bench Verified and related suites.",
-      "tags": [
-        "envharness",
-        "google",
-        "training",
-        "open-source"
-      ]
-    },
-    {
-      "id": "google-ships-managed-agent-harness-credentials-that-never-enter-the-sandbox-2026-09-21",
-      "title": "Google ships managed agent harness credentials that never enter the sandbox",
-      "authors": "Blair Hayes",
-      "source": "Forkast",
-      "url": "https://forkast.news/google-ships-a-managed-agent-harness-with-credentials-that-never-touch-the-sandbox/",
-      "type": "article",
-      "dateAdded": "2026-09-21",
-      "summary": "Google’s Managed Agents preview routes auth through an egress proxy that injects headers so secrets never sit inside the agent Linux sandbox. The piece maps this against other September credential models from Rubrik, Microsoft, and NVIDIA.",
-      "tags": [
-        "credentials",
-        "sandbox",
-        "google",
-        "security"
-      ]
-    },
-    {
-      "id": "anthropic-sandbox-runtime-v0-0-77-tightens-root-and-deny-rules-2026-09-21",
-      "title": "Anthropic Sandbox Runtime v0.0.77 tightens root and deny rules",
-      "authors": "anthropics",
-      "source": "GitHub Releases",
-      "url": "https://github.com/anthropics/sandbox-runtime/releases",
-      "type": "release",
-      "dateAdded": "2026-09-21",
-      "summary": "srt v0.0.77 (mid-September 2026) adjusts Linux write-root and macOS read-root behavior so broader allows no longer clear nested denies. The OS-level seatbelt and bubblewrap tool remains the lightweight fence many agent loops wrap around MCP and bash.",
-      "tags": [
-        "srt",
-        "anthropic",
-        "release",
-        "sandbox"
-      ]
-    },
-    {
-      "id": "rsiagent-2026-09-20",
-      "title": "RSIAgent",
-      "authors": "AetherLabsAI",
-      "source": "GitHub",
-      "url": "https://github.com/AetherLabsAI/RSIAgent",
-      "type": "repo",
-      "dateAdded": "2026-09-20",
-      "summary": "Training-free multi-agent framework for recursive self-improvement that explores environments, verifies outcomes, and stores reusable memory.",
-      "tags": [
-        "self-improvement",
-        "multi-agent",
-        "memory",
-        "research"
-      ],
-      "usecase": "Use it to let fixed-weight agents discover and retain environment knowledge through curriculum, actor, and verifier loops.",
-      "returning": false
-    },
-    {
-      "id": "steel-browser-2026-09-20",
-      "title": "Steel Browser",
-      "authors": "steel-dev",
-      "source": "GitHub",
-      "url": "https://github.com/steel-dev/steel-browser",
-      "type": "tool",
-      "dateAdded": "2026-09-20",
-      "summary": "Open-source browser API and sandbox built for AI agents, with sessions, stealth, proxies, CDP, and self-host or cloud options.",
-      "tags": [
-        "browser",
-        "sandbox",
-        "agents",
-        "cdp"
-      ],
-      "usecase": "Use it to give any agent reliable web automation without building browser infrastructure or fighting anti-bot measures.",
-      "returning": false
-    },
-    {
-      "id": "litellm-agent-control-plane-2026-09-20",
-      "title": "LiteLLM Agent Control Plane",
-      "authors": "LiteLLM-Labs",
-      "source": "GitHub",
-      "url": "https://github.com/LiteLLM-Labs/litellm-agent-control-plane",
-      "type": "harness",
-      "dateAdded": "2026-09-20",
-      "summary": "Unified control plane and API that registers, runs, schedules, and observes agents across multiple runtimes from one UI.",
-      "tags": [
-        "control-plane",
-        "gateway",
-        "multi-runtime",
-        "sessions"
-      ],
-      "usecase": "Use it to expose OpenCode, Hermes, Deep Agents, and managed runtimes behind a single gateway for your team.",
-      "returning": false
-    },
-    {
-      "id": "superhq-2026-09-20",
-      "title": "SuperHQ",
-      "authors": "superhq-ai",
-      "source": "GitHub",
-      "url": "https://github.com/superhq-ai/superhq",
-      "type": "tool",
-      "dateAdded": "2026-09-20",
-      "summary": "Sandboxed multi-agent orchestration platform that runs coding agents inside microVMs with an auth gateway that never exposes keys.",
-      "tags": [
-        "microvm",
-        "sandbox",
-        "orchestration",
-        "macos"
-      ],
-      "usecase": "Use it to launch isolated Claude Code or Codex workspaces on Apple Silicon with host-side credential injection.",
-      "returning": false
-    },
-    {
-      "id": "agent-runner-2026-09-20",
-      "title": "Agent Runner",
-      "authors": "Design-Arena",
-      "source": "GitHub",
-      "url": "https://github.com/Design-Arena/agent-runner",
-      "type": "harness",
-      "dateAdded": "2026-09-20",
-      "summary": "Model-agnostic open-source harness that runs the same prompt against parallel sandboxed coding agents for preference collection.",
-      "tags": [
-        "eval",
-        "benchmark",
-        "sandbox",
-        "coding"
-      ],
-      "usecase": "Use it to benchmark real multi-file coding behavior across providers and build preference ground truth.",
-      "returning": false
-    },
-    {
-      "id": "stanford-agent-2026-09-20",
-      "title": "Stanford Agent",
-      "authors": "StanfordAgent",
-      "source": "GitHub",
-      "url": "https://github.com/StanfordAgent/stanford-agent",
-      "type": "tool",
-      "dateAdded": "2026-09-20",
-      "summary": "Open-source terminal daemon and orchestration layer that spawns and monitors many coding agents across machines from one interface.",
-      "tags": [
-        "orchestration",
-        "daemon",
-        "multi-agent",
-        "cli"
-      ],
-      "usecase": "Use it to drive native Claude Code, Codex, Pi, and other processes with optional remote relay without wrapping their behavior.",
-      "returning": false
-    },
-    {
-      "id": "hotcell-2026-09-20",
-      "title": "hotcell",
-      "authors": "sinameraji",
-      "source": "GitHub",
-      "url": "https://github.com/sinameraji/hotcell",
-      "type": "repo",
-      "dateAdded": "2026-09-20",
-      "summary": "Local open-source sandbox manager that creates, pauses, and runs agent environments on laptop, VM, or bare metal with Docker, Apple VZ, or Firecracker.",
-      "tags": [
-        "local",
-        "sandbox",
-        "microvm",
-        "devtools"
-      ],
-      "usecase": "Use it to spin multiple isolated coding-agent workspaces with ephemeral tokens instead of injecting real API keys.",
-      "returning": false
-    },
-    {
-      "id": "google-just-shipped-guardrails-for-ai-coding-agents-2026-09-20",
-      "title": "Google Just Shipped Guardrails for AI Coding Agents",
-      "authors": "Avnit Bambah",
-      "source": "Medium",
-      "url": "https://medium.com/@avnitbambah/google-just-shipped-guardrails-for-ai-coding-agents-7cfb26e90a14",
-      "type": "article",
-      "dateAdded": "2026-09-20",
-      "summary": "Google Cloud released a portable Developer Plugin and Agent Plugins specification that bundles skills and MCP servers for any coding harness. The piece argues the guardrail layer traveling across runtimes matters more than another closed harness.",
-      "tags": [
-        "guardrails",
-        "plugins",
-        "google",
-        "security"
-      ]
     }
   ]
 }

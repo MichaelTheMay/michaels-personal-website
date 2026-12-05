@@ -1,7 +1,236 @@
 {
-  "lastUpdated": "2026-12-04",
-  "count": 690,
+  "lastUpdated": "2026-12-05",
+  "count": 695,
   "tools": [
+    {
+      "slug": "agent-sandbox",
+      "title": "agent-sandbox (WASM)",
+      "authors": "Parassharmaa",
+      "source": "GitHub",
+      "url": "https://github.com/Parassharmaa/agent-sandbox",
+      "type": "repo",
+      "summary": "Embeddable WASM sandbox with 80+ CLI tools, full shell interpreter, Boa JS runtime, SSRF-protected fetch, and sub-13 ms cold starts with no Docker or VM required.",
+      "usecase": "Use it to run agent file and shell pipelines inside process-isolated WASM with path traversal guards and domain policies.",
+      "tags": [
+        "wasm",
+        "sandbox",
+        "cli",
+        "embeddable"
+      ],
+      "firstSeen": "2026-09-08",
+      "lastSeen": "2026-12-05",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentbox",
+      "title": "AgentBox",
+      "authors": "madarco",
+      "source": "GitHub",
+      "url": "https://github.com/madarco/agentbox",
+      "type": "tool",
+      "summary": "CLI that launches multiple coding agents in parallel sandboxed VMs (local Docker or cloud) with project teleport, shared skills, and tmux/cmux integration.",
+      "usecase": "Use it to spin one-command parallel agent boxes for Claude, Codex, or OpenCode while keeping git credentials on the host.",
+      "tags": [
+        "vm",
+        "parallel",
+        "cli",
+        "sandbox"
+      ],
+      "firstSeen": "2026-09-10",
+      "lastSeen": "2026-12-05",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentbox",
+      "title": "AgentBox (FAIR)",
+      "authors": "facebookresearch",
+      "source": "GitHub",
+      "url": "https://github.com/facebookresearch/agentbox",
+      "type": "repo",
+      "summary": "Distributed container orchestrator for multi-agent research on HPC and Slurm using Apptainer isolation and Monarch coordination without root.",
+      "usecase": "Use it to run large multi-agent experiments on shared clusters while isolating agents from privileged test sets.",
+      "tags": [
+        "research",
+        "hpc",
+        "multi-agent",
+        "apptainer"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentcage",
+      "title": "agentcage",
+      "authors": "agentcage",
+      "source": "GitHub",
+      "url": "https://github.com/agentcage/agentcage",
+      "type": "tool",
+      "summary": "Defense-in-depth proxy sandbox that places coding agents behind default-deny egress, TLS inspection, zero-leak secret injection, and multi-backend isolation (Podman, Apple Container, Lima).",
+      "usecase": "Use it to run untrusted agent sessions where real API keys never enter the workload and every outbound request is inspected and audited.",
+      "tags": [
+        "sandbox",
+        "egress",
+        "secrets",
+        "mitmproxy"
+      ],
+      "firstSeen": "2026-09-14",
+      "lastSeen": "2026-12-05",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "mem-graph",
+      "title": "mem-graph",
+      "authors": "GoVanAI",
+      "source": "GitHub",
+      "url": "https://github.com/GoVanAI/mem-graph",
+      "type": "tool",
+      "summary": "Local-first MCP server giving agents durable graph-relational memory with layered storage, wikilinks, BM25 auto-edges, and spreading-activation retrieval.",
+      "usecase": "Use it to attach inspectable, evidence-governed graph memory to any MCP client so agents retain procedural and episodic state across sessions.",
+      "tags": [
+        "memory",
+        "graph",
+        "mcp",
+        "local-first"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "openrig",
+      "title": "OpenRig",
+      "authors": "mvschwarz",
+      "source": "GitHub",
+      "url": "https://github.com/mvschwarz/openrig",
+      "type": "harness",
+      "summary": "YAML-defined persistent agent teams with lead delegation, owned work queues, snapshots, and restore for multi-agent coding workflows.",
+      "usecase": "Use it to define durable role-based agent teams that survive restarts and keep ownership of tasks.",
+      "tags": [
+        "multi-agent",
+        "yaml",
+        "orchestration"
+      ],
+      "firstSeen": "2026-09-15",
+      "lastSeen": "2026-12-05",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "rig",
+      "title": "rig",
+      "authors": "0xPlaygrounds",
+      "source": "GitHub",
+      "url": "https://github.com/0xPlaygrounds/rig",
+      "type": "repo",
+      "summary": "Rust library and take-apart coding agent whose tools, sessions, and TUI are Bevy plugins you can disable or replace live, plus multi-provider completion and embedding interfaces.",
+      "usecase": "Use it to ship a native coding agent binary whose plugins and model providers you control, or embed the same loop in services.",
+      "tags": [
+        "rust",
+        "framework",
+        "agents"
+      ],
+      "firstSeen": "2026-09-15",
+      "lastSeen": "2026-12-05",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "rig-harness",
+      "title": "rig-harness (within Rig)",
+      "authors": "0xPlaygrounds",
+      "source": "GitHub",
+      "url": "https://github.com/0xPlaygrounds/rig/tree/main/crates/rig-harness",
+      "type": "repo",
+      "summary": "Plugin-based coding-agent harness crate inside Rig that exposes tools, sessions, and TUI as replaceable Bevy plugins with live /reload.",
+      "usecase": "Use it to fork only the harness layer of a native agent and swap individual plugins without rewriting the whole binary.",
+      "tags": [
+        "rust",
+        "plugins",
+        "harness",
+        "coding-agent"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-sandbox",
+      "title": "sic-agent-sandbox",
+      "authors": "superintelligenceco",
+      "source": "GitHub",
+      "url": "https://github.com/superintelligenceco/agent-sandbox",
+      "type": "tool",
+      "summary": "Self-hostable disposable sandboxes with snapshot, rollback, fork, TTL reaper, REST/SDK/MCP interfaces for agent code execution.",
+      "usecase": "Use it to let agents checkpoint before risky steps, roll back failures, or fork three ideas in parallel under automatic cleanup.",
+      "tags": [
+        "sandbox",
+        "snapshot",
+        "fork",
+        "self-hosted"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentbox",
+      "title": "siyad01 agentbox",
+      "authors": "siyad01",
+      "source": "GitHub",
+      "url": "https://github.com/siyad01/agentbox",
+      "type": "harness",
+      "summary": "Go sandboxed runtime with gVisor or Docker isolation, zero-trust permission manifests, AES credential vault, and immutable audit logs built after early agent CVEs.",
+      "usecase": "Use it to declare exact agent scopes so nothing outside the manifest is reachable and secrets stay vaulted.",
+      "tags": [
+        "gvisor",
+        "zero-trust",
+        "go",
+        "audit"
+      ],
+      "firstSeen": "2026-09-17",
+      "lastSeen": "2026-12-05",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "tinyagents",
+      "title": "TinyAgents",
+      "authors": "tinyhumansai",
+      "source": "GitHub",
+      "url": "https://github.com/tinyhumansai/tinyagents",
+      "type": "harness",
+      "summary": "Provider-neutral Rust agent harness with typed tools, middleware, structured output, session lineage, subagent orchestration, and detachable task machinery.",
+      "usecase": "Use it to embed resumable, inspectable model-tool loops inside Rust services without pulling a Python runtime or framework DSL.",
+      "tags": [
+        "rust",
+        "harness",
+        "typed",
+        "orchestration"
+      ],
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agentlife",
       "title": "Agent Life benchmark",
@@ -10003,27 +10232,6 @@
     },
     {
       "slug": "agentbox",
-      "title": "siyad01 agentbox",
-      "authors": "siyad01",
-      "source": "GitHub",
-      "url": "https://github.com/siyad01/agentbox",
-      "type": "harness",
-      "summary": "Go sandboxed runtime with zero-trust permission manifests, gVisor isolation, credential vault, immutable audit log, and kill switch.",
-      "usecase": "Use it to declare exactly what an agent may touch and auto-kill on limit breach for untrusted code.",
-      "tags": [
-        "gvisor",
-        "zero-trust",
-        "go",
-        "audit"
-      ],
-      "firstSeen": "2026-09-17",
-      "lastSeen": "2026-09-17",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agentbox",
       "title": "tsilva agentbox",
       "authors": "tsilva",
       "source": "GitHub",
@@ -10475,26 +10683,6 @@
       ]
     },
     {
-      "slug": "openrig",
-      "title": "OpenRig",
-      "authors": "mvschwarz",
-      "source": "GitHub",
-      "url": "https://github.com/mvschwarz/openrig",
-      "type": "harness",
-      "summary": "YAML-defined multi-agent rig that boots mixed coding harnesses as a coordinated team.",
-      "usecase": "Use it to declare Claude-side and Codex-side agents in one config and launch them together.",
-      "tags": [
-        "multi-agent",
-        "yaml",
-        "orchestration"
-      ],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "prime-agent",
       "title": "Prime Agent",
       "authors": "PrimeIntellect-ai",
@@ -10527,26 +10715,6 @@
         "durable",
         "policy",
         "go"
-      ],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "rig",
-      "title": "rig",
-      "authors": "0xPlaygrounds",
-      "source": "GitHub",
-      "url": "https://github.com/0xPlaygrounds/rig",
-      "type": "repo",
-      "summary": "Rust agent framework for composing model providers, tools, and agent loops with strong typing.",
-      "usecase": "Use it to build custom systems-language agents that share one provider-agnostic core.",
-      "tags": [
-        "rust",
-        "framework",
-        "agents"
       ],
       "firstSeen": "2026-09-15",
       "lastSeen": "2026-09-15",
@@ -10589,27 +10757,6 @@
         "scaffolding",
         "multi-agent",
         "audit"
-      ],
-      "firstSeen": "2026-09-14",
-      "lastSeen": "2026-09-14",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agentcage",
-      "title": "agentcage",
-      "authors": "agentcage",
-      "source": "GitHub",
-      "url": "https://github.com/agentcage/agentcage",
-      "type": "tool",
-      "summary": "Defense-in-depth proxy sandbox with default-deny egress, zero-leak secret placeholders, TLS inspection, and multi-backend isolation.",
-      "usecase": "Use it to run any coding agent behind an inspecting gateway so real keys never enter the cage and only allowlisted domains resolve.",
-      "tags": [
-        "sandbox",
-        "egress",
-        "secrets",
-        "mitmproxy"
       ],
       "firstSeen": "2026-09-14",
       "lastSeen": "2026-09-14",
@@ -12085,27 +12232,6 @@
       ]
     },
     {
-      "slug": "agentbox",
-      "title": "AgentBox",
-      "authors": "madarco",
-      "source": "GitHub",
-      "url": "https://github.com/madarco/agentbox",
-      "type": "tool",
-      "summary": "CLI that launches parallel coding agents inside dedicated sandboxed VMs (local Docker or cloud) with checkpoints, screen sharing, and credential isolation.",
-      "usecase": "Use it to spin multiple Claude or Codex sessions in isolated boxes so one runaway agent cannot touch your host git credentials or filesystem.",
-      "tags": [
-        "vm",
-        "parallel",
-        "cli",
-        "sandbox"
-      ],
-      "firstSeen": "2026-09-10",
-      "lastSeen": "2026-09-10",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "agentcli",
       "title": "AgentCLI",
       "authors": "happyvibing",
@@ -12592,27 +12718,6 @@
         "pty",
         "rust",
         "worktrees"
-      ],
-      "firstSeen": "2026-09-08",
-      "lastSeen": "2026-09-08",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agent-sandbox",
-      "title": "agent-sandbox (WASM)",
-      "authors": "Parassharmaa",
-      "source": "GitHub",
-      "url": "https://github.com/Parassharmaa/agent-sandbox",
-      "type": "repo",
-      "summary": "Embeddable WASM sandbox with 80+ CLI tools, shell interpreter, JS runtime, and SSRF-safe networking under 13ms startup.",
-      "usecase": "Use it to execute agent-generated code without Docker on any host that runs WASM.",
-      "tags": [
-        "wasm",
-        "sandbox",
-        "cli",
-        "embeddable"
       ],
       "firstSeen": "2026-09-08",
       "lastSeen": "2026-09-08",
