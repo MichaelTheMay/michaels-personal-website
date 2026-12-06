@@ -1,7 +1,194 @@
 {
-  "lastUpdated": "2026-12-05",
-  "count": 695,
+  "lastUpdated": "2026-12-06",
+  "count": 704,
   "tools": [
+    {
+      "slug": "agentrail",
+      "title": "AgentRail (local control)",
+      "authors": "oxnw",
+      "source": "GitHub",
+      "url": "https://github.com/oxnw/agentrail",
+      "type": "harness",
+      "summary": "Local-first control plane giving coding agents a compact API for issue intake, routing, CI summaries, and PR shipping.",
+      "usecase": "Use it to let agents pull assigned work and submit PRs through idempotent local runtime actions.",
+      "tags": [
+        "control-plane",
+        "local-first",
+        "ci",
+        "pr"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "codeyam-ai",
+      "title": "CodeYam",
+      "authors": "codeyam-ai",
+      "source": "GitHub",
+      "url": "https://github.com/codeyam-ai",
+      "type": "tool",
+      "summary": "Free software-factory harness wrapper that turns any coding agent into planned, token-efficient multi-step execution with Rust tools and checkpoints.",
+      "usecase": "Use it to describe plans once then schedule overnight agent runs with automatic context clearing and test gates.",
+      "tags": [
+        "software-factory",
+        "plans",
+        "token-efficiency",
+        "wrapper"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "frontieragent",
+      "title": "FrontierAgent",
+      "authors": "ApodexAI",
+      "source": "GitHub",
+      "url": "https://github.com/apodexai/frontieragent",
+      "type": "repo",
+      "summary": "Open-source agent runtime with native TUI and evaluation suite supporting stateful ReAct and Agent Team modes.",
+      "usecase": "Use it to clone a ready runtime plus eval harness for experimenting with multi-agent teams and trajectory collection.",
+      "tags": [
+        "runtime",
+        "tui",
+        "eval",
+        "react"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "gentle-shell",
+      "title": "gentle-shell",
+      "authors": "Gentleman-Programming",
+      "source": "GitHub",
+      "url": "https://github.com/Gentleman-Programming/gentle-shell",
+      "type": "tool",
+      "summary": "Pi-native coding-agent workspace with parallel agents, live tasks, Git diffs, persistent memory, permissions, and Organic Driven Development.",
+      "usecase": "Use it to lead a Pi agent session where tasks, diffs, subagents, and reviews stay visible and guarded in one terminal interface.",
+      "tags": [
+        "pi",
+        "workspace",
+        "subagents",
+        "permissions"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harnessgrid",
+      "title": "HarnessGrid",
+      "authors": "malvintnw",
+      "source": "GitHub",
+      "url": "https://github.com/malvintnw/harnessgrid",
+      "type": "harness",
+      "summary": "Deterministic agent harness with context packer, invariant/test gates, and replayable execution verifier for autonomous coding.",
+      "usecase": "Use it to wrap any coding agent so every edit cycle hits scoped tests and failure-slice feedback before PR.",
+      "tags": [
+        "deterministic",
+        "gates",
+        "replay",
+        "verifier"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "herdr-core",
+      "title": "herdr-core",
+      "authors": "herdrdev",
+      "source": "GitHub",
+      "url": "https://github.com/herdrdev/herdr-core",
+      "type": "tool",
+      "summary": "Background terminal server that keeps agent panes alive, supports OSC status, and lets agents spawn and steer helpers.",
+      "usecase": "Use it as the detachable substrate under Herdr or custom clients so agents survive app restarts.",
+      "tags": [
+        "terminal",
+        "server",
+        "agent-to-agent"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "model-harness",
+      "title": "model-harness",
+      "authors": "AnilKerai",
+      "source": "GitHub",
+      "url": "https://github.com/AnilKerai/model-harness",
+      "type": "harness",
+      "summary": ".NET ports-and-adapters framework where guides shape context each turn and sensors guard steps, treating agent as model plus harness.",
+      "usecase": "Use it to wire a controllable .NET agent loop with swappable ports for safety, budget, memory, and model transport.",
+      "tags": [
+        "dotnet",
+        "ports-adapters",
+        "sensors",
+        "guides"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "nasiko",
+      "title": "nasiko",
+      "authors": "nasiko-ai",
+      "source": "GitHub",
+      "url": "https://github.com/nasiko-ai/nasiko",
+      "type": "harness",
+      "summary": "Open Rust runtime focused on reliable AI agent execution with isolation and lifecycle primitives.",
+      "usecase": "Use it to stand up a lightweight systems-language runtime under your coding agents for local or cluster deployment.",
+      "tags": [
+        "rust",
+        "runtime",
+        "isolation"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "statem",
+      "title": "StateM",
+      "authors": "henryqin1997",
+      "source": "GitHub",
+      "url": "https://github.com/henryqin1997/statem",
+      "type": "tool",
+      "summary": "CLI state-machine runbook that externalizes long-running agent progress into inspectable prepare-execute-verify-repair-handoff graphs.",
+      "usecase": "Use it to keep multi-hour agent workflows from collapsing into chat history by storing legal transitions and evidence in files.",
+      "tags": [
+        "state-machine",
+        "runbook",
+        "long-running",
+        "cli"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-sandbox",
       "title": "agent-sandbox (WASM)",

@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "issues": [
+    {
+      "date": "2026-12-06",
+      "title": "Control planes and sandboxes that put the agent loop under your infra",
+      "blurb": "Today's picks center on K8s-native sandboxes, durable control planes, terminal runtimes, and self-evolving harnesses that power users can clone, wire, and run without handing the loop to a closed IDE."
+    },
     {
       "date": "2026-12-05",
       "title": "MicroVM sandboxes and Rust harnesses reclaim the agent execution plane",
@@ -345,14 +350,184 @@
       "date": "2026-09-22",
       "title": "Kubernetes CRDs and self-hosted KVM runtimes outpace vendor CLI sandboxes",
       "blurb": "Today's picks center on declarative control planes and hardware-isolated execution substrates that power users can clone, deploy on their own clusters or bare metal, and wire directly into agent loops. Isolation, warm pools, and suspend/resume beat the sealed sandboxes shipping inside household coding agents."
-    },
-    {
-      "date": "2026-09-21",
-      "title": "Sandbox-first harnesses that fence the agent, not the IDE",
-      "blurb": "Today’s clone-and-run stack is isolation and control planes under the model: WASM cells, OS seatbelts, KVM/K8s sandboxes, and Rust fleet orchestrators. Power users wire these into loops instead of betting on another chat shell."
     }
   ],
   "items": [
+    {
+      "id": "gentle-shell-2026-12-06",
+      "title": "gentle-shell",
+      "authors": "Gentleman-Programming",
+      "source": "GitHub",
+      "url": "https://github.com/Gentleman-Programming/gentle-shell",
+      "type": "tool",
+      "dateAdded": "2026-12-06",
+      "summary": "Pi-native coding-agent workspace with parallel agents, live tasks, Git diffs, persistent memory, permissions, and Organic Driven Development.",
+      "tags": [
+        "pi",
+        "workspace",
+        "subagents",
+        "permissions"
+      ],
+      "usecase": "Use it to lead a Pi agent session where tasks, diffs, subagents, and reviews stay visible and guarded in one terminal interface.",
+      "returning": false
+    },
+    {
+      "id": "model-harness-2026-12-06",
+      "title": "model-harness",
+      "authors": "AnilKerai",
+      "source": "GitHub",
+      "url": "https://github.com/AnilKerai/model-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-06",
+      "summary": ".NET ports-and-adapters framework where guides shape context each turn and sensors guard steps, treating agent as model plus harness.",
+      "tags": [
+        "dotnet",
+        "ports-adapters",
+        "sensors",
+        "guides"
+      ],
+      "usecase": "Use it to wire a controllable .NET agent loop with swappable ports for safety, budget, memory, and model transport.",
+      "returning": false
+    },
+    {
+      "id": "statem-2026-12-06",
+      "title": "StateM",
+      "authors": "henryqin1997",
+      "source": "GitHub",
+      "url": "https://github.com/henryqin1997/statem",
+      "type": "tool",
+      "dateAdded": "2026-12-06",
+      "summary": "CLI state-machine runbook that externalizes long-running agent progress into inspectable prepare-execute-verify-repair-handoff graphs.",
+      "tags": [
+        "state-machine",
+        "runbook",
+        "long-running",
+        "cli"
+      ],
+      "usecase": "Use it to keep multi-hour agent workflows from collapsing into chat history by storing legal transitions and evidence in files.",
+      "returning": false
+    },
+    {
+      "id": "codeyam-2026-12-06",
+      "title": "CodeYam",
+      "authors": "codeyam-ai",
+      "source": "GitHub",
+      "url": "https://github.com/codeyam-ai",
+      "type": "tool",
+      "dateAdded": "2026-12-06",
+      "summary": "Free software-factory harness wrapper that turns any coding agent into planned, token-efficient multi-step execution with Rust tools and checkpoints.",
+      "tags": [
+        "software-factory",
+        "plans",
+        "token-efficiency",
+        "wrapper"
+      ],
+      "usecase": "Use it to describe plans once then schedule overnight agent runs with automatic context clearing and test gates.",
+      "returning": false
+    },
+    {
+      "id": "frontieragent-2026-12-06",
+      "title": "FrontierAgent",
+      "authors": "ApodexAI",
+      "source": "GitHub",
+      "url": "https://github.com/apodexai/frontieragent",
+      "type": "repo",
+      "dateAdded": "2026-12-06",
+      "summary": "Open-source agent runtime with native TUI and evaluation suite supporting stateful ReAct and Agent Team modes.",
+      "tags": [
+        "runtime",
+        "tui",
+        "eval",
+        "react"
+      ],
+      "usecase": "Use it to clone a ready runtime plus eval harness for experimenting with multi-agent teams and trajectory collection.",
+      "returning": false
+    },
+    {
+      "id": "nasiko-2026-12-06",
+      "title": "nasiko",
+      "authors": "nasiko-ai",
+      "source": "GitHub",
+      "url": "https://github.com/nasiko-ai/nasiko",
+      "type": "harness",
+      "dateAdded": "2026-12-06",
+      "summary": "Open Rust runtime focused on reliable AI agent execution with isolation and lifecycle primitives.",
+      "tags": [
+        "rust",
+        "runtime",
+        "isolation"
+      ],
+      "usecase": "Use it to stand up a lightweight systems-language runtime under your coding agents for local or cluster deployment.",
+      "returning": false
+    },
+    {
+      "id": "herdr-core-2026-12-06",
+      "title": "herdr-core",
+      "authors": "herdrdev",
+      "source": "GitHub",
+      "url": "https://github.com/herdrdev/herdr-core",
+      "type": "tool",
+      "dateAdded": "2026-12-06",
+      "summary": "Background terminal server that keeps agent panes alive, supports OSC status, and lets agents spawn and steer helpers.",
+      "tags": [
+        "terminal",
+        "server",
+        "agent-to-agent"
+      ],
+      "usecase": "Use it as the detachable substrate under Herdr or custom clients so agents survive app restarts.",
+      "returning": false
+    },
+    {
+      "id": "agentrail-local-control-2026-12-06",
+      "title": "AgentRail (local control)",
+      "authors": "oxnw",
+      "source": "GitHub",
+      "url": "https://github.com/oxnw/agentrail",
+      "type": "harness",
+      "dateAdded": "2026-12-06",
+      "summary": "Local-first control plane giving coding agents a compact API for issue intake, routing, CI summaries, and PR shipping.",
+      "tags": [
+        "control-plane",
+        "local-first",
+        "ci",
+        "pr"
+      ],
+      "usecase": "Use it to let agents pull assigned work and submit PRs through idempotent local runtime actions.",
+      "returning": false
+    },
+    {
+      "id": "harnessgrid-2026-12-06",
+      "title": "HarnessGrid",
+      "authors": "malvintnw",
+      "source": "GitHub",
+      "url": "https://github.com/malvintnw/harnessgrid",
+      "type": "harness",
+      "dateAdded": "2026-12-06",
+      "summary": "Deterministic agent harness with context packer, invariant/test gates, and replayable execution verifier for autonomous coding.",
+      "tags": [
+        "deterministic",
+        "gates",
+        "replay",
+        "verifier"
+      ],
+      "usecase": "Use it to wrap any coding agent so every edit cycle hits scoped tests and failure-slice feedback before PR.",
+      "returning": false
+    },
+    {
+      "id": "harnessgrid-deterministic-gates-and-replay-for-coding-agents-2026-12-06",
+      "title": "HarnessGrid: deterministic gates and replay for coding agents",
+      "authors": "Mecky Alvin Tanuwidjaya",
+      "source": "DEV Community",
+      "url": "https://dev.to/malvintnw/harnessgrid-deterministic-agent-harness-replayable-execution-verifier-for-autonomous-coding-3gm5",
+      "type": "article",
+      "dateAdded": "2026-12-06",
+      "summary": "The post introduces HarnessGrid as an explicit deterministic layer that packs scoped context, runs invariant and test gates after every edit, and extracts failure slices. Authors report a 44 percent cut in wasted retry loops on multi-file fixes.",
+      "tags": [
+        "article",
+        "deterministic",
+        "eval"
+      ]
+    },
     {
       "id": "agentcage-2026-12-05",
       "title": "agentcage",
@@ -10650,184 +10825,6 @@
         "acp"
       ],
       "usecase": "Use it to coordinate specialized coding roles (planner, implementer, reviewer) without leaving your machine.",
-      "returning": false
-    },
-    {
-      "id": "aeon-2026-09-22",
-      "title": "aeon",
-      "authors": "aeonfun",
-      "source": "GitHub",
-      "url": "https://github.com/aeonfun/aeon",
-      "type": "tool",
-      "dateAdded": "2026-09-22",
-      "summary": "Autonomous agent framework that runs unattended on GitHub Actions with self-healing skills and drives multiple coding agents.",
-      "tags": [
-        "github-actions",
-        "autonomous",
-        "self-healing",
-        "devops"
-      ],
-      "usecase": "Use it to configure once and let agents ship PRs on a schedule with no human approval loops.",
-      "returning": false
-    },
-    {
-      "id": "codex-sandbox-escapes-show-why-agent-guardrails-cannot-live-inside-the-agent-2026-09-22",
-      "title": "Codex Sandbox Escapes Show Why Agent Guardrails Cannot Live Inside the Agent",
-      "authors": "Oren Yomtov / Accomplish",
-      "source": "DevOps.com",
-      "url": "https://devops.com/codex-sandbox-escapes-show-why-agent-guardrails-cant-live-inside-the-agent/",
-      "type": "article",
-      "dateAdded": "2026-09-22",
-      "summary": "Researchers disclosed Heapjack and Overpatch, two flaws that let OpenAI Codex escape its sandbox without approval prompts. The write-up argues that isolation must sit below the agent reasoning layer, not inside the same process the model controls.",
-      "tags": [
-        "security",
-        "sandbox-escape",
-        "codex",
-        "isolation"
-      ]
-    },
-    {
-      "id": "boxed-2026-09-21",
-      "title": "Boxed",
-      "authors": "akshayaggarwal99",
-      "source": "GitHub",
-      "url": "https://github.com/akshayaggarwal99/boxed",
-      "type": "repo",
-      "dateAdded": "2026-09-21",
-      "summary": "Self-hosted sovereign code-execution substrate with Go control plane, Rust in-sandbox agent, BYOK auth, and Docker/gVisor-hardened ephemeral sessions.",
-      "tags": [
-        "go",
-        "rust",
-        "docker",
-        "control-plane"
-      ],
-      "usecase": "Use it to spawn fail-closed Docker sandboxes from Python or TypeScript SDKs and stream artifacts over JSON-RPC.",
-      "returning": false
-    },
-    {
-      "id": "pocket-agent-2026-09-21",
-      "title": "POCKET Agent",
-      "authors": "ItsNotAILABS",
-      "source": "GitHub",
-      "url": "https://github.com/ItsNotAILABS/pocket-agent",
-      "type": "harness",
-      "dateAdded": "2026-09-21",
-      "summary": "Long-running repository agent with durable goals, recursive agent harnesses, WASM capsules, budgets, leases, receipts, and detach/reattach sessions.",
-      "tags": [
-        "long-running",
-        "wasm",
-        "receipts",
-        "cli"
-      ],
-      "usecase": "Use it to set a multi-hour repo goal, run autonomous work with budgets, detach, and reattach with verifiable receipts.",
-      "returning": false
-    },
-    {
-      "id": "anthropic-sandbox-runtime-srt-2026-09-21",
-      "title": "Anthropic Sandbox Runtime (srt)",
-      "authors": "anthropics",
-      "source": "GitHub",
-      "url": "https://github.com/anthropics/sandbox-runtime",
-      "type": "tool",
-      "dateAdded": "2026-09-21",
-      "summary": "OS-level sandbox CLI and library using Seatbelt, bubblewrap, and Windows filters plus proxy-based network allowlists without containers.",
-      "tags": [
-        "os-sandbox",
-        "seatbelt",
-        "bubblewrap",
-        "mcp"
-      ],
-      "usecase": "Use it to wrap MCP servers or agent bash with filesystem deny/allow rules and domain-scoped egress via srt.",
-      "returning": false
-    },
-    {
-      "id": "sandbox-runtime-rs-2026-09-21",
-      "title": "sandbox-runtime-rs",
-      "authors": "Ghostlock-AI",
-      "source": "GitHub",
-      "url": "https://github.com/Ghostlock-AI/sandbox-runtime-rs",
-      "type": "tool",
-      "dateAdded": "2026-09-21",
-      "summary": "Rust port of Anthropic sandbox-runtime aiming for much faster startup and smaller binaries with Seatbelt profiles and HTTP proxy filtering.",
-      "tags": [
-        "rust",
-        "seatbelt",
-        "performance",
-        "port"
-      ],
-      "usecase": "Use it to drop a single native srt binary in front of agent processes when Node overhead is unacceptable on macOS.",
-      "returning": false
-    },
-    {
-      "id": "meclaw-2026-09-21",
-      "title": "meclaw",
-      "authors": "mmeyerlein",
-      "source": "GitHub",
-      "url": "https://github.com/mmeyerlein/meclaw",
-      "type": "repo",
-      "dateAdded": "2026-09-21",
-      "summary": "Ontology-grounded agentic build system in one Rust binary: actor cells with SQLite, sandboxes, vault, voice, and web surfaces for composing agentic OS graphs.",
-      "tags": [
-        "rust",
-        "actor",
-        "agentic-os",
-        "sandbox"
-      ],
-      "usecase": "Use it to grow a message-routed multi-cell agent system where each actor owns its sandbox and secrets stay in a vault cell.",
-      "returning": false
-    },
-    {
-      "id": "envharness-2026-09-21",
-      "title": "EnvHarness",
-      "authors": "google-research",
-      "source": "GitHub",
-      "url": "https://github.com/google-research/envharness",
-      "type": "harness",
-      "dateAdded": "2026-09-21",
-      "summary": "Programmable layer that wraps frozen training environments with plugins so EnvRigger can reshape tasks toward agent weaknesses without changing verifiers.",
-      "tags": [
-        "training",
-        "eval",
-        "rl",
-        "google"
-      ],
-      "usecase": "Use it to co-evolve SWE-bench or WebArena-style envs with your policy via reset/step bridges and targeted component banks.",
-      "returning": false
-    },
-    {
-      "id": "landstrip-2026-09-21",
-      "title": "landstrip",
-      "authors": "landstrip",
-      "source": "GitHub",
-      "url": "https://github.com/landstrip/landstrip",
-      "type": "tool",
-      "dateAdded": "2026-09-21",
-      "summary": "OS-level sandbox for coding agents using Landlock, Seatbelt, and AppContainer with JSON policies and drop-in CLI for command runs.",
-      "tags": [
-        "landlock",
-        "policy",
-        "cli",
-        "cross-platform"
-      ],
-      "usecase": "Use it to run cargo test or agent tools under a parametrized filesystem and network policy without a full container.",
-      "returning": false
-    },
-    {
-      "id": "defending-code-reference-harness-2026-09-21",
-      "title": "defending-code-reference-harness",
-      "authors": "anthropics",
-      "source": "GitHub",
-      "url": "https://github.com/anthropics/defending-code-reference-harness",
-      "type": "harness",
-      "dateAdded": "2026-09-21",
-      "summary": "Reference vuln-finding pipeline that forces every agent into gVisor with egress allowlist proxy and never mounts credentials into agent reach.",
-      "tags": [
-        "gvisor",
-        "security",
-        "reference",
-        "pipeline"
-      ],
-      "usecase": "Use it to study or fork a production-shaped sandboxed agent loop for crash-finding with bin/vp-sandboxed entrypoints.",
       "returning": false
     }
   ]
