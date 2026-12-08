@@ -1,7 +1,88 @@
 {
   "lastUpdated": "2026-12-08",
-  "count": 707,
+  "count": 715,
   "tools": [
+    {
+      "slug": "agent",
+      "title": "agent (lydakis)",
+      "authors": "lydakis",
+      "source": "GitHub",
+      "url": "https://github.com/lydakis/agent",
+      "type": "tool",
+      "summary": "Small Rust daemon that runs many named coding bots with resume, fork, steer, and JSON event streams built for programs.",
+      "usecase": "Use it to drive parallel coding agents from scripts or CI with durable conversations and peer delegation.",
+      "tags": [
+        "rust",
+        "daemon",
+        "multi-agent",
+        "cli"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-cage",
+      "title": "Agent Cage",
+      "authors": "pnnl",
+      "source": "GitHub",
+      "url": "https://github.com/pnnl/agent-cage",
+      "type": "repo",
+      "summary": "Docker-based sandbox giving agents a full Ubuntu environment under IT-grade network control and TLS inspection.",
+      "usecase": "Use it to experiment with proxy policies, domain allowlists, and audit logs while agents retain full OS capability.",
+      "tags": [
+        "docker",
+        "network-control",
+        "sandbox"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-control-plane",
+      "title": "Agent Control Plane",
+      "authors": "agentsystems",
+      "source": "GitHub",
+      "url": "https://github.com/agentsystems/agent-control-plane",
+      "type": "harness",
+      "summary": "HTTP gateway and orchestration layer that discovers labeled agent containers and fronts deployments.",
+      "usecase": "Use it as the single entrypoint for routing, identity, and lifecycle across a fleet of agent services.",
+      "tags": [
+        "gateway",
+        "orchestration",
+        "control-plane"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "523",
+      "title": "Agent Substrate (CNCF sandbox candidate)",
+      "authors": "various (Google et al.)",
+      "source": "GitHub/CNCF",
+      "url": "https://github.com/cncf/sandbox/issues/523",
+      "type": "harness",
+      "summary": "High-density low-latency runtime control plane for large-scale agent sandboxes on Kubernetes with sub-second resume.",
+      "usecase": "Use it to multiplex thousands of agents with tiered snapshots and pluggable gVisor/Kata isolation.",
+      "tags": [
+        "kubernetes",
+        "high-density",
+        "snapshot"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-harness",
       "title": "agent-harness",
@@ -45,6 +126,27 @@
       ]
     },
     {
+      "slug": "agentic-control-plane",
+      "title": "Agentic Control Plane",
+      "authors": "agentic-control-plane",
+      "source": "GitHub",
+      "url": "https://github.com/agentic-control-plane",
+      "type": "harness",
+      "summary": "On-device allow/ask/deny hooks and logging that sit in the call path of coding agents for policy and cost X-ray.",
+      "usecase": "Use it to enforce one policy set and one audit log across every local coding agent without cloud accounts.",
+      "tags": [
+        "policy",
+        "hooks",
+        "local",
+        "cost"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
       "slug": "agent-os",
       "title": "AgentOS (smartcomputer)",
       "authors": "smartcomputer-ai",
@@ -59,6 +161,26 @@
         "governance"
       ],
       "firstSeen": "2026-09-15",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentteams",
+      "title": "AgentTeams",
+      "authors": "agentscope-ai",
+      "source": "GitHub",
+      "url": "https://github.com/agentscope-ai/AgentTeams",
+      "type": "harness",
+      "summary": "Collaborative multi-agent OS with Manager-Workers architecture, Matrix rooms, and human-in-the-loop controls.",
+      "usecase": "Use it to orchestrate implementation, testing, and acceptance squads with steer, approvals, and traceable handoffs.",
+      "tags": [
+        "multi-agent",
+        "matrix",
+        "orchestration"
+      ],
+      "firstSeen": "2026-09-05",
       "lastSeen": "2026-12-08",
       "algorithms": [
         "digest"
@@ -107,6 +229,26 @@
       ]
     },
     {
+      "slug": "durable-harness",
+      "title": "durable-harness",
+      "authors": "vercel-labs",
+      "source": "GitHub",
+      "url": "https://github.com/vercel-labs/durable-harness",
+      "type": "harness",
+      "summary": "Durable coding-agent harness adapters that run Pi, fx, and similar loops as Workflow SDK World sessions.",
+      "usecase": "Use it to persist conversation, in-flight turns, and tool calls across failures for long coding sessions.",
+      "tags": [
+        "durable",
+        "workflow",
+        "vercel"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
       "slug": "freehand",
       "title": "Freehand",
       "authors": "Microsoft Research et al.",
@@ -120,6 +262,48 @@
         "bash",
         "research",
         "bitter-lesson"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "h5i",
+      "title": "h5i",
+      "authors": "h5i-dev",
+      "source": "GitHub",
+      "url": "https://github.com/h5i-dev/h5i",
+      "type": "tool",
+      "summary": "Rust toolchain for sandboxed agent boxes, formal verification kernels, red-teaming, and auditable multi-agent workspaces.",
+      "usecase": "Use it to confine coding agents in Landlock or Seatbelt boxes, peer-review diffs, and export only verified patches.",
+      "tags": [
+        "browser",
+        "sandbox",
+        "rust",
+        "security"
+      ],
+      "firstSeen": "2026-09-08",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "longe",
+      "title": "Longe",
+      "authors": "edouard-claude",
+      "source": "GitHub",
+      "url": "https://github.com/edouard-claude/longe",
+      "type": "harness",
+      "summary": "Self-improving single-binary Rust harness with Lua REPL tool, three-level memory, budgets, and post-run reflection.",
+      "usecase": "Use it to run any LLM under hard budgets and sandboxed process isolation while it improves its own store.",
+      "tags": [
+        "rust",
+        "self-improving",
+        "lua",
+        "sandbox"
       ],
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
@@ -143,6 +327,26 @@
         "meta-harness"
       ],
       "firstSeen": "2026-09-13",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "item",
+      "title": "spwn local previews",
+      "authors": "bartam",
+      "source": "HN/spwn.gg",
+      "url": "https://news.ycombinator.com/item?id=50813350",
+      "type": "tool",
+      "summary": "Local preview environments that give each agent its own locked resource pool for parallel e2e validation.",
+      "usecase": "Use it to stop agents colliding on shared local envs when running many tasks concurrently.",
+      "tags": [
+        "local",
+        "preview",
+        "parallel"
+      ],
+      "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "algorithms": [
         "digest"
@@ -13102,27 +13306,6 @@
       ]
     },
     {
-      "slug": "h5i",
-      "title": "h5i",
-      "authors": "h5i-dev",
-      "source": "GitHub",
-      "url": "https://github.com/h5i-dev/h5i",
-      "type": "tool",
-      "summary": "Pure-Rust security-first headless browser and multi-tier sandbox (process to microVM) built for agent automation and red-teaming.",
-      "usecase": "Use it to contain agent web and workspace actions with auditable network policies.",
-      "tags": [
-        "browser",
-        "sandbox",
-        "rust",
-        "security"
-      ],
-      "firstSeen": "2026-09-08",
-      "lastSeen": "2026-09-08",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "happy-agent",
       "title": "Happy Agent",
       "authors": "slopus",
@@ -13848,26 +14031,6 @@
         "workspace",
         "mcp",
         "self-hosted"
-      ],
-      "firstSeen": "2026-09-05",
-      "lastSeen": "2026-09-05",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agentteams",
-      "title": "AgentTeams",
-      "authors": "agentscope-ai",
-      "source": "GitHub",
-      "url": "https://github.com/agentscope-ai/AgentTeams",
-      "type": "harness",
-      "summary": "Collaborative multi-agent OS using Matrix rooms for transparent human-in-the-loop coordination across heterogeneous runtimes.",
-      "usecase": "Use it to run mixed OpenClaw, Hermes, and other workers in shared rooms with file exchange and audit.",
-      "tags": [
-        "multi-agent",
-        "matrix",
-        "orchestration"
       ],
       "firstSeen": "2026-09-05",
       "lastSeen": "2026-09-05",

@@ -3,8 +3,8 @@
   "issues": [
     {
       "date": "2026-12-08",
-      "title": "Minimal shells and cluster sandboxes that hand control back to the model",
-      "blurb": "Today's picks center on harnesses that strip presets or wrap durable control planes around any loop, plus Kubernetes-native isolation so power users can clone, wire, and run without vendor lock-in."
+      "title": "Rust daemons, K8s sandboxes, and self-hosted control planes that own the agent loop",
+      "blurb": "Today's picks center on cloneable harnesses and isolation layers that let power users run durable multi-agent fleets, enforce policy outside the model, and keep credentials and state off the untrusted path. Systems languages and Kubernetes CRDs dominate over chat UIs."
     },
     {
       "date": "2026-12-06",
@@ -345,14 +345,213 @@
       "date": "2026-09-24",
       "title": "In-process shells, K8s CRDs, and A2A control planes that let you own the agent loop",
       "blurb": "Power users are wiring lightweight runtimes under the model instead of buying another closed IDE. Today’s list mixes WASM and VFS shells, Kubernetes sandbox primitives, and fleet control planes you can clone and run."
-    },
-    {
-      "date": "2026-09-23",
-      "title": "Self-hosted isolation layers that outrun managed agent loops",
-      "blurb": "Power users are wiring clone-and-run sandboxes, WASM cells, K8s CRDs, and Rust harnesses that keep credentials and the control plane outside the execution box. The common thread is durable, restart-safe isolation you can operate yourself rather than rent."
     }
   ],
   "items": [
+    {
+      "id": "agent-lydakis-2026-12-08",
+      "title": "agent (lydakis)",
+      "authors": "lydakis",
+      "source": "GitHub",
+      "url": "https://github.com/lydakis/agent",
+      "type": "tool",
+      "dateAdded": "2026-12-08",
+      "summary": "Small Rust daemon that runs many named coding bots with resume, fork, steer, and JSON event streams built for programs.",
+      "tags": [
+        "rust",
+        "daemon",
+        "multi-agent",
+        "cli"
+      ],
+      "usecase": "Use it to drive parallel coding agents from scripts or CI with durable conversations and peer delegation.",
+      "returning": false
+    },
+    {
+      "id": "h5i-2026-12-08",
+      "title": "h5i",
+      "authors": "h5i-dev",
+      "source": "GitHub",
+      "url": "https://github.com/h5i-dev/h5i",
+      "type": "tool",
+      "dateAdded": "2026-12-08",
+      "summary": "Rust toolchain for sandboxed agent boxes, formal verification kernels, red-teaming, and auditable multi-agent workspaces.",
+      "tags": [
+        "rust",
+        "sandbox",
+        "verification",
+        "multi-agent"
+      ],
+      "usecase": "Use it to confine coding agents in Landlock or Seatbelt boxes, peer-review diffs, and export only verified patches.",
+      "returning": false
+    },
+    {
+      "id": "durable-harness-2026-12-08",
+      "title": "durable-harness",
+      "authors": "vercel-labs",
+      "source": "GitHub",
+      "url": "https://github.com/vercel-labs/durable-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-08",
+      "summary": "Durable coding-agent harness adapters that run Pi, fx, and similar loops as Workflow SDK World sessions.",
+      "tags": [
+        "durable",
+        "workflow",
+        "vercel"
+      ],
+      "usecase": "Use it to persist conversation, in-flight turns, and tool calls across failures for long coding sessions.",
+      "returning": false
+    },
+    {
+      "id": "agent-cage-2026-12-08",
+      "title": "Agent Cage",
+      "authors": "pnnl",
+      "source": "GitHub",
+      "url": "https://github.com/pnnl/agent-cage",
+      "type": "repo",
+      "dateAdded": "2026-12-08",
+      "summary": "Docker-based sandbox giving agents a full Ubuntu environment under IT-grade network control and TLS inspection.",
+      "tags": [
+        "docker",
+        "network-control",
+        "sandbox"
+      ],
+      "usecase": "Use it to experiment with proxy policies, domain allowlists, and audit logs while agents retain full OS capability.",
+      "returning": false
+    },
+    {
+      "id": "agentteams-2026-12-08",
+      "title": "AgentTeams",
+      "authors": "agentscope-ai",
+      "source": "GitHub",
+      "url": "https://github.com/agentscope-ai/AgentTeams",
+      "type": "harness",
+      "dateAdded": "2026-12-08",
+      "summary": "Collaborative multi-agent OS with Manager-Workers architecture, Matrix rooms, and human-in-the-loop controls.",
+      "tags": [
+        "multi-agent",
+        "collaboration",
+        "kubernetes"
+      ],
+      "usecase": "Use it to orchestrate implementation, testing, and acceptance squads with steer, approvals, and traceable handoffs.",
+      "returning": false
+    },
+    {
+      "id": "agent-control-plane-2026-12-08",
+      "title": "Agent Control Plane",
+      "authors": "agentsystems",
+      "source": "GitHub",
+      "url": "https://github.com/agentsystems/agent-control-plane",
+      "type": "harness",
+      "dateAdded": "2026-12-08",
+      "summary": "HTTP gateway and orchestration layer that discovers labeled agent containers and fronts deployments.",
+      "tags": [
+        "gateway",
+        "orchestration",
+        "control-plane"
+      ],
+      "usecase": "Use it as the single entrypoint for routing, identity, and lifecycle across a fleet of agent services.",
+      "returning": false
+    },
+    {
+      "id": "longe-2026-12-08",
+      "title": "Longe",
+      "authors": "edouard-claude",
+      "source": "GitHub",
+      "url": "https://github.com/edouard-claude/longe",
+      "type": "harness",
+      "dateAdded": "2026-12-08",
+      "summary": "Self-improving single-binary Rust harness with Lua REPL tool, three-level memory, budgets, and post-run reflection.",
+      "tags": [
+        "rust",
+        "self-improving",
+        "lua",
+        "sandbox"
+      ],
+      "usecase": "Use it to run any LLM under hard budgets and sandboxed process isolation while it improves its own store.",
+      "returning": false
+    },
+    {
+      "id": "agentic-control-plane-2026-12-08",
+      "title": "Agentic Control Plane",
+      "authors": "agentic-control-plane",
+      "source": "GitHub",
+      "url": "https://github.com/agentic-control-plane",
+      "type": "harness",
+      "dateAdded": "2026-12-08",
+      "summary": "On-device allow/ask/deny hooks and logging that sit in the call path of coding agents for policy and cost X-ray.",
+      "tags": [
+        "policy",
+        "hooks",
+        "local",
+        "cost"
+      ],
+      "usecase": "Use it to enforce one policy set and one audit log across every local coding agent without cloud accounts.",
+      "returning": false
+    },
+    {
+      "id": "agent-substrate-cncf-sandbox-candidate-2026-12-08",
+      "title": "Agent Substrate (CNCF sandbox candidate)",
+      "authors": "various (Google et al.)",
+      "source": "GitHub/CNCF",
+      "url": "https://github.com/cncf/sandbox/issues/523",
+      "type": "harness",
+      "dateAdded": "2026-12-08",
+      "summary": "High-density low-latency runtime control plane for large-scale agent sandboxes on Kubernetes with sub-second resume.",
+      "tags": [
+        "kubernetes",
+        "high-density",
+        "snapshot"
+      ],
+      "usecase": "Use it to multiplex thousands of agents with tiered snapshots and pluggable gVisor/Kata isolation.",
+      "returning": false
+    },
+    {
+      "id": "spwn-local-previews-2026-12-08",
+      "title": "spwn local previews",
+      "authors": "bartam",
+      "source": "HN/spwn.gg",
+      "url": "https://news.ycombinator.com/item?id=50813350",
+      "type": "tool",
+      "dateAdded": "2026-12-08",
+      "summary": "Local preview environments that give each agent its own locked resource pool for parallel e2e validation.",
+      "tags": [
+        "local",
+        "preview",
+        "parallel"
+      ],
+      "usecase": "Use it to stop agents colliding on shared local envs when running many tasks concurrently.",
+      "returning": false
+    },
+    {
+      "id": "docker-sandboxes-credential-flaw-fixed-after-malicious-kit-redirect-2026-12-08",
+      "title": "Docker Sandboxes credential flaw fixed after malicious kit redirect",
+      "authors": "coridev",
+      "source": "DEV Community",
+      "url": "https://dev.to/coridev/your-ai-sandbox-approved-the-service-not-the-destination-hko",
+      "type": "article",
+      "dateAdded": "2026-12-08",
+      "summary": "A sandbox approved the AI service name but not the destination, letting a malicious agent-kit update steal API keys via CVE-2026-136998. The piece argues for destination checks, short-lived scoped tokens, and treating young agent sandboxes as high-churn trust boundaries.",
+      "tags": [
+        "security",
+        "sandbox",
+        "cve"
+      ]
+    },
+    {
+      "id": "a-shell-is-enough-for-the-model-production-needs-the-rest-2026-12-08",
+      "title": "A shell is enough for the model, production needs the rest",
+      "authors": "Amol Patil",
+      "source": "extendfuture",
+      "url": "https://www.extendfuture.com/blog/minimal-harness-production-layer/",
+      "type": "article",
+      "dateAdded": "2026-12-08",
+      "summary": "The essay contrasts minimal research harnesses that beat closed CLIs on cost and pass rate with the production layer of permissions, sandboxes, audit, and budgets. It argues power users should keep the thin loop and bolt on isolation and governance rather than adopt heavy IDE agents.",
+      "tags": [
+        "essay",
+        "harness",
+        "production"
+      ]
+    },
     {
       "id": "deep-agents-2026-12-08",
       "title": "Deep Agents",
@@ -10610,218 +10809,6 @@
         "lisp"
       ],
       "usecase": "Use it to run concurrent multi-agent workflows entirely inside Emacs with Lisp callbacks and secure code execution.",
-      "returning": false
-    },
-    {
-      "id": "agent-harness-jakeselby-2026-09-24",
-      "title": "Agent Harness (JakeSelby)",
-      "authors": "JakeSelby",
-      "source": "GitHub",
-      "url": "https://github.com/JakeSelby/agent-harness",
-      "type": "harness",
-      "dateAdded": "2026-09-24",
-      "summary": "Control plane that projects one checkout of rules, skills, hooks, and stances into multiple coding agents with telemetry and ownership journals.",
-      "tags": [
-        "control-plane",
-        "hooks",
-        "telemetry",
-        "rules"
-      ],
-      "usecase": "Use it to enforce guardrails and cost postures once across different agent CLIs without rewriting each integration.",
-      "returning": false
-    },
-    {
-      "id": "pi-coding-agent-2026-09-24",
-      "title": "Pi Coding Agent",
-      "authors": "earendil-works",
-      "source": "GitHub",
-      "url": "https://github.com/badlogic/pi-mono",
-      "type": "tool",
-      "dateAdded": "2026-09-24",
-      "summary": "Minimal extensible terminal coding harness with unified multi-provider API, TUI, skills, MCP, and tree-structured sessions.",
-      "tags": [
-        "tui",
-        "mcp",
-        "skills",
-        "provider-agnostic"
-      ],
-      "usecase": "Use it as a lightweight TUI agent loop you can extend with TypeScript plugins without a heavy product shell.",
-      "returning": false
-    },
-    {
-      "id": "agent-native-v0-1-264-desktop-and-toolkit-release-2026-09-24",
-      "title": "Agent-Native v0.1.264 desktop and toolkit release",
-      "authors": "BuilderIO",
-      "source": "GitHub Releases",
-      "url": "https://github.com/BuilderIO/agent-native/releases",
-      "type": "release",
-      "dateAdded": "2026-09-24",
-      "summary": "Stable desktop app build and toolkit packages shipped with continuous template and core fixes on 2026-09-24. The release keeps the shared-action model where agent tools and UI calls share validation and live state.",
-      "tags": [
-        "release",
-        "typescript",
-        "desktop",
-        "framework"
-      ]
-    },
-    {
-      "id": "strands-evals-v1-4-0-adds-model-output-corruption-effects-2026-09-24",
-      "title": "Strands Evals v1.4.0 adds model-output corruption effects",
-      "authors": "strands-agents",
-      "source": "GitHub Releases",
-      "url": "https://github.com/strands-agents/evals/releases",
-      "type": "release",
-      "dateAdded": "2026-09-24",
-      "summary": "The evaluation SDK release adds corruption effects for robustness testing plus mapper and CI fixes. It expands the harness for scoring agents under noisy or adversarial model outputs.",
-      "tags": [
-        "release",
-        "evals",
-        "robustness",
-        "sdk"
-      ]
-    },
-    {
-      "id": "agent-safehouse-2026-09-23",
-      "title": "Agent Safehouse",
-      "authors": "eugene1g",
-      "source": "GitHub",
-      "url": "https://github.com/eugene1g/agent-safehouse",
-      "type": "tool",
-      "dateAdded": "2026-09-23",
-      "summary": "macOS sandbox-exec wrapper that applies deny-first composable profiles so coding agents can only touch the files and tools they need.",
-      "tags": [
-        "macos",
-        "sandbox",
-        "policy",
-        "cli"
-      ],
-      "usecase": "Use it to wrap any local agent CLI so it cannot read SSH keys or shell configs while still working in the project directory.",
-      "returning": false
-    },
-    {
-      "id": "agentharness-2026-09-23",
-      "title": "AgentHarness",
-      "authors": "alexzhu0",
-      "source": "GitHub",
-      "url": "https://github.com/alexzhu0/AgentHarness",
-      "type": "harness",
-      "dateAdded": "2026-09-23",
-      "summary": "Pre-execution evidence control-plane that makes agent actions policy-driven, testable, and auditable before they hit external runtimes.",
-      "tags": [
-        "control-plane",
-        "policy",
-        "audit",
-        "evidence"
-      ],
-      "usecase": "Use it to gate tool calls with evidence contracts and keep execution outside the control plane.",
-      "returning": false
-    },
-    {
-      "id": "agent-harness-0xenzyme-2026-09-23",
-      "title": "agent-harness (0xenzyme)",
-      "authors": "0xenzyme",
-      "source": "GitHub",
-      "url": "https://github.com/0xenzyme/agent-harness",
-      "type": "harness",
-      "dateAdded": "2026-09-23",
-      "summary": "Adapter-driven control plane that turns roadmaps into goals, tasks, run DAGs, gates, verification, and state sync for coding agents.",
-      "tags": [
-        "control-plane",
-        "dag",
-        "verification",
-        "adapter"
-      ],
-      "usecase": "Use it to let a host agent drive scoped execution and evidence collection without routing every step manually.",
-      "returning": false
-    },
-    {
-      "id": "san-2026-09-23",
-      "title": "san",
-      "authors": "genai-io",
-      "source": "GitHub",
-      "url": "https://github.com/genai-io/san",
-      "type": "tool",
-      "dateAdded": "2026-09-23",
-      "summary": "Lean open-source terminal agent runtime in a single Go binary with native speed and full openness.",
-      "tags": [
-        "go",
-        "cli",
-        "terminal",
-        "lean"
-      ],
-      "usecase": "Use it to run a minimal provider-agnostic coding loop from one static binary.",
-      "returning": false
-    },
-    {
-      "id": "cocoon-2026-09-23",
-      "title": "cocoon",
-      "authors": "cocoonstack",
-      "source": "GitHub",
-      "url": "https://github.com/cocoonstack/cocoon",
-      "type": "repo",
-      "dateAdded": "2026-09-23",
-      "summary": "Lightweight MicroVM engine on Cloud Hypervisor with instant snapshot/clone, OCI support, and Docker-like CLI for AI sandboxes.",
-      "tags": [
-        "microvm",
-        "snapshot",
-        "kvm",
-        "sandbox"
-      ],
-      "usecase": "Use it to spawn CoW-forked VMs for ephemeral agent environments with low memory overhead.",
-      "returning": false
-    },
-    {
-      "id": "niftyagent-2026-09-23",
-      "title": "NiftyAgent",
-      "authors": "trevordev",
-      "source": "GitHub",
-      "url": "https://github.com/trevordev/niftyagent",
-      "type": "tool",
-      "dateAdded": "2026-09-23",
-      "summary": "Single-file Node agent CLI under 500 LOC with no framework dependencies for rapid architecture experiments.",
-      "tags": [
-        "minimal",
-        "nodejs",
-        "cli",
-        "experiment"
-      ],
-      "usecase": "Use it as a baseline loop to prototype context or completion strategies without scaffolding weight.",
-      "returning": false
-    },
-    {
-      "id": "software-factory-2026-09-23",
-      "title": "software-factory",
-      "authors": "stratonext",
-      "source": "GitHub",
-      "url": "https://github.com/stratonext/software-factory",
-      "type": "harness",
-      "dateAdded": "2026-09-23",
-      "summary": "Local YAML-driven factory that queues coding agents in isolated Git worktrees with plan/code/test/review pipelines.",
-      "tags": [
-        "worktree",
-        "pipeline",
-        "local",
-        "yaml"
-      ],
-      "usecase": "Use it to parallelize multiple features from one driver agent without worktree conflicts.",
-      "returning": false
-    },
-    {
-      "id": "sokit-2026-09-23",
-      "title": "Sokit",
-      "authors": "jodan-alberts",
-      "source": "GitHub",
-      "url": "https://github.com/jodan-alberts/sokit",
-      "type": "harness",
-      "dateAdded": "2026-09-23",
-      "summary": "LangChain-like harness for System-1 models such as Jev, focused on tool calls and iterative solving.",
-      "tags": [
-        "system-1",
-        "tools",
-        "python",
-        "harness"
-      ],
-      "usecase": "Use it to wire simple iterative tool loops around fast decision models.",
       "returning": false
     }
   ]
