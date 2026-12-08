@@ -1,7 +1,153 @@
 {
-  "lastUpdated": "2026-12-06",
-  "count": 704,
+  "lastUpdated": "2026-12-08",
+  "count": 707,
   "tools": [
+    {
+      "slug": "agent-harness",
+      "title": "agent-harness",
+      "authors": "SUNRNEHUI",
+      "source": "GitHub",
+      "url": "https://github.com/SUNRNEHUI/agent-harness",
+      "type": "harness",
+      "summary": "Plan-native execution harness that synthesizes intent-to-contract packets, supports bounded delegation, durable handoff, and evidence-based acceptance across runtimes.",
+      "usecase": "Use it to keep coding work portable and reviewable when it must survive a boundary between different agent shells.",
+      "tags": [
+        "plan",
+        "contracts",
+        "reliability",
+        "skills"
+      ],
+      "firstSeen": "2026-09-04",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness",
+      "title": "agent-harness (local)",
+      "authors": "dflippojr",
+      "source": "GitHub",
+      "url": "https://github.com/dflippojr/agent-harness",
+      "type": "tool",
+      "summary": "Self-hosted platform for running coding agents on a home GPU server with sandboxed sessions, phone approvals via ntfy, and git-branch review.",
+      "usecase": "Use it to drive local or subscription agents from phone or laptop over Tailscale while every risky call waits for lock-screen approval.",
+      "tags": [
+        "self-hosted",
+        "homelab",
+        "approvals",
+        "sandbox"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-os",
+      "title": "AgentOS (smartcomputer)",
+      "authors": "smartcomputer-ai",
+      "source": "GitHub",
+      "url": "https://github.com/smartcomputer-ai/agent-os",
+      "type": "harness",
+      "summary": "Harness designed for self-evolving agents with a deterministic kernel, typed intermediate representation, and governed self-modification under full audit.",
+      "usecase": "Use it to let agents safely propose, simulate, and apply changes to their own schemas, workflows, and runtime configuration.",
+      "tags": [
+        "self-modifying",
+        "rust",
+        "governance"
+      ],
+      "firstSeen": "2026-09-15",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "deepagents",
+      "title": "Deep Agents",
+      "authors": "langchain-ai",
+      "source": "GitHub",
+      "url": "https://github.com/langchain-ai/deepagents",
+      "type": "harness",
+      "summary": "Batteries-included opinionated agent harness built on LangGraph with sub-agents, pluggable filesystem backends, skills, and context offload.",
+      "usecase": "Use it to launch a long-horizon research or coding agent that already ships planning, shell, and memory defaults you can override without forking.",
+      "tags": [
+        "langgraph",
+        "harness",
+        "subagents",
+        "python"
+      ],
+      "firstSeen": "2026-09-04",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "deepharness",
+      "title": "DeepHarness",
+      "authors": "sayedshaun",
+      "source": "GitHub",
+      "url": "https://github.com/sayedshaun/deepharness",
+      "type": "harness",
+      "summary": "Python harness for tool-using agents under explicit permission policies with human approval pauses and composition as typed graphs of functions across many providers.",
+      "usecase": "Use it to build parallel-branch stateful agents whose tools are gated by policy and whose state remains a plain dataclass.",
+      "tags": [
+        "python",
+        "permissions",
+        "graph",
+        "multi-provider"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "freehand",
+      "title": "Freehand",
+      "authors": "Microsoft Research et al.",
+      "source": "GitHub",
+      "url": "https://github.com/microsoft/FreeHand",
+      "type": "harness",
+      "summary": "Minimal research-origin harness that supplies only a short runtime description, one bash tool, editable transcript, and a cost meter so the model decides everything else.",
+      "usecase": "Use it to run frontier models on coding and computer-use benches where fewer presets yield higher scores at roughly half the token cost.",
+      "tags": [
+        "minimal",
+        "bash",
+        "research",
+        "bitter-lesson"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "ruflo",
+      "title": "ruflo",
+      "authors": "ruvnet",
+      "source": "GitHub",
+      "url": "https://github.com/ruvnet/ruflo",
+      "type": "harness",
+      "summary": "Meta-harness that adds multi-player swarms, adaptive memory, self-learning, federation, and hooks around existing coding agents.",
+      "usecase": "Use it to coordinate specialized agent swarms with persistent memory and MCP while keeping the underlying loop swappable.",
+      "tags": [
+        "swarm",
+        "memory",
+        "federation",
+        "meta-harness"
+      ],
+      "firstSeen": "2026-09-13",
+      "lastSeen": "2026-12-08",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agentrail",
       "title": "AgentRail (local control)",
@@ -10710,26 +10856,6 @@
       ]
     },
     {
-      "slug": "agent-os",
-      "title": "AgentOS (smartcomputer)",
-      "authors": "smartcomputer-ai",
-      "source": "GitHub",
-      "url": "https://github.com/smartcomputer-ai/agent-os",
-      "type": "harness",
-      "summary": "Rust harness for self-evolving agents with deterministic replay, signed receipts, and governed self-modification.",
-      "usecase": "Use it to let agents propose and apply harness changes under audit trails and simulation gates.",
-      "tags": [
-        "self-modifying",
-        "rust",
-        "governance"
-      ],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "aichat",
       "title": "aichat",
       "authors": "sigoden",
@@ -11490,27 +11616,6 @@
         "desktop",
         "worktree",
         "fleet"
-      ],
-      "firstSeen": "2026-09-13",
-      "lastSeen": "2026-09-13",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "ruflo",
-      "title": "ruflo",
-      "authors": "ruvnet",
-      "source": "GitHub",
-      "url": "https://github.com/ruvnet/ruflo",
-      "type": "harness",
-      "summary": "Meta-harness that turns Claude Code or Codex into coordinated swarms with adaptive memory, federation, 100+ specialized agents, and self-learning loops.",
-      "usecase": "Use it to init a nervous system around your existing coding agent so tasks auto-route, learn from success, and federate securely across machines.",
-      "tags": [
-        "swarm",
-        "memory",
-        "federation",
-        "meta-harness"
       ],
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-09-13",
@@ -14013,27 +14118,6 @@
       ]
     },
     {
-      "slug": "agent-harness",
-      "title": "agent-harness",
-      "authors": "SUNRNEHUI",
-      "source": "GitHub",
-      "url": "https://github.com/SUNRNEHUI/agent-harness",
-      "type": "harness",
-      "summary": "Plan-native execution harness adding intent-to-contract synthesis, durable handoff, and evidence-based acceptance.",
-      "usecase": "Use it to add portable contracts and audit gates across Codex, Claude Code, or other file-and-shell agents.",
-      "tags": [
-        "plan",
-        "contracts",
-        "reliability",
-        "skills"
-      ],
-      "firstSeen": "2026-09-04",
-      "lastSeen": "2026-09-04",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "agno",
       "title": "Agno",
       "authors": "agno-agi",
@@ -14110,27 +14194,6 @@
         "integrations",
         "auth",
         "mcp"
-      ],
-      "firstSeen": "2026-09-04",
-      "lastSeen": "2026-09-04",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "deepagents",
-      "title": "Deep Agents",
-      "authors": "langchain-ai",
-      "source": "GitHub",
-      "url": "https://github.com/langchain-ai/deepagents",
-      "type": "harness",
-      "summary": "Batteries-included opinionated agent harness on LangGraph with planning, filesystem tools, sub-agents, and context management.",
-      "usecase": "Use it to spin up a production-ready long-horizon research or coding agent and override only the pieces you need.",
-      "tags": [
-        "langgraph",
-        "harness",
-        "subagents",
-        "python"
       ],
       "firstSeen": "2026-09-04",
       "lastSeen": "2026-09-04",
