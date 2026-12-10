@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "issues": [
+    {
+      "date": "2026-12-10",
+      "title": "Local-first harnesses and Kubernetes sandboxes power users actually clone",
+      "blurb": "Today's list favors self-hosted runtimes, CRD-based isolation, governance kernels, and lossless loops that drop into existing agent workflows. Power users get control planes and sandboxes they can wire without closed IDEs."
+    },
     {
       "date": "2026-12-08",
       "title": "Rust daemons, K8s sandboxes, and self-hosted control planes that own the agent loop",
@@ -340,14 +345,273 @@
       "date": "2026-09-25",
       "title": "Self-hosted microVM sandboxes and Rust harnesses that own the agent boundary",
       "blurb": "Power users are cloning isolation-first runtimes and systems-language control planes rather than waiting on closed IDEs. The through-line is hardware-enforced sandboxes plus open harness loops you can wire into your own agent cycles today."
-    },
-    {
-      "date": "2026-09-24",
-      "title": "In-process shells, K8s CRDs, and A2A control planes that let you own the agent loop",
-      "blurb": "Power users are wiring lightweight runtimes under the model instead of buying another closed IDE. Today’s list mixes WASM and VFS shells, Kubernetes sandbox primitives, and fleet control planes you can clone and run."
     }
   ],
   "items": [
+    {
+      "id": "rocketride-2026-12-10",
+      "title": "RocketRide",
+      "authors": "rocketride-org",
+      "source": "GitHub",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "type": "harness",
+      "dateAdded": "2026-12-10",
+      "summary": "Open-source AI meta-harness with enterprise-grade C++ runtime for building, testing, and publishing durable agents.",
+      "tags": [
+        "meta-harness",
+        "cpp",
+        "durable",
+        "observability"
+      ],
+      "usecase": "Use it to compose production-scale multi-agent workflows with deep observability and zero vendor lock-in.",
+      "returning": false
+    },
+    {
+      "id": "agent-governance-toolkit-2026-12-10",
+      "title": "Agent Governance Toolkit",
+      "authors": "microsoft",
+      "source": "GitHub",
+      "url": "https://github.com/microsoft/agent-governance-toolkit",
+      "type": "harness",
+      "dateAdded": "2026-12-10",
+      "summary": "Policy enforcement, zero-trust identity, execution sandboxing, and SRE for autonomous agents covering OWASP Agentic Top 10.",
+      "tags": [
+        "governance",
+        "policy",
+        "sandbox",
+        "owasp"
+      ],
+      "usecase": "Use it to wrap any framework loop with privilege rings, kill switches, and deterministic policy before tool calls.",
+      "returning": false
+    },
+    {
+      "id": "uncut-2026-12-10",
+      "title": "UNCUT",
+      "authors": "Balanov",
+      "source": "GitHub",
+      "url": "https://github.com/Balanov/uncut",
+      "type": "tool",
+      "dateAdded": "2026-12-10",
+      "summary": "Lossless headless coding agent harness as one static Go binary with four tools and no silent context cuts.",
+      "tags": [
+        "go",
+        "headless",
+        "lossless",
+        "cli"
+      ],
+      "usecase": "Use it to pipe diffs or logs into a CI agent loop that fails explicitly on provider truncation instead of lying.",
+      "returning": false
+    },
+    {
+      "id": "holaos-2026-12-10",
+      "title": "HolaOS",
+      "authors": "holaboss-ai",
+      "source": "GitHub",
+      "url": "https://github.com/holaboss-ai/holaOS",
+      "type": "tool",
+      "dateAdded": "2026-12-10",
+      "summary": "Open-source local-first agentic workspace with 100+ integrations, MCP, shared memory, and any agent or model.",
+      "tags": [
+        "workspace",
+        "local-first",
+        "mcp",
+        "integrations"
+      ],
+      "usecase": "Use it to assemble on-prem enterprise agent workspaces that keep data on your machines.",
+      "returning": false
+    },
+    {
+      "id": "agent-qa-2026-12-10",
+      "title": "agent-qa",
+      "authors": "vostride",
+      "source": "GitHub",
+      "url": "https://github.com/vostride/agent-qa",
+      "type": "harness",
+      "dateAdded": "2026-12-10",
+      "summary": "Self-improving QA harness that runs natural-language web and mobile tests with persistent memory and self-healing.",
+      "tags": [
+        "qa",
+        "memory",
+        "self-healing",
+        "mcp"
+      ],
+      "usecase": "Use it to write plain-English journeys that learn from every run and catch regressions before ship.",
+      "returning": false
+    },
+    {
+      "id": "mattolson-agent-sandbox-2026-12-10",
+      "title": "mattolson agent-sandbox",
+      "authors": "mattolson",
+      "source": "GitHub",
+      "url": "https://github.com/mattolson/agent-sandbox",
+      "type": "repo",
+      "dateAdded": "2026-12-10",
+      "summary": "Secure local Docker sandbox that locks coding agents to repo-only filesystem access with network controls.",
+      "tags": [
+        "sandbox",
+        "docker",
+        "local",
+        "isolation"
+      ],
+      "usecase": "Use it to run untrusted agent shells against a single repository without host escape.",
+      "returning": false
+    },
+    {
+      "id": "lox-agent-harness-2026-12-10",
+      "title": "lox agent-harness",
+      "authors": "lox",
+      "source": "GitHub",
+      "url": "https://github.com/lox/agent-harness",
+      "type": "repo",
+      "dateAdded": "2026-12-10",
+      "summary": "Minimal composable Go library that implements the core agent tool-calling loop with hooks and providers.",
+      "tags": [
+        "go",
+        "library",
+        "tool-calling",
+        "minimal"
+      ],
+      "usecase": "Use it to embed a pause-resume agent loop inside Go services without pulling a full framework.",
+      "returning": false
+    },
+    {
+      "id": "adambossy-agent-harness-2026-12-10",
+      "title": "adambossy agent-harness",
+      "authors": "adambossy",
+      "source": "GitHub",
+      "url": "https://github.com/adambossy/agent-harness",
+      "type": "repo",
+      "dateAdded": "2026-12-10",
+      "summary": "Provider-agnostic modular Python agent harness with Protocols for models, tools, sessions, and sandboxes.",
+      "tags": [
+        "python",
+        "modular",
+        "protocols",
+        "sandbox"
+      ],
+      "usecase": "Use it to assemble custom agents by swapping backends while keeping a strict typed core under 3k LOC.",
+      "returning": false
+    },
+    {
+      "id": "halo-agent-harness-2026-12-10",
+      "title": "HALO agent-harness",
+      "authors": "doubts-suplab",
+      "source": "GitHub",
+      "url": "https://github.com/doubts-suplab/agent-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-10",
+      "summary": "Language-neutral enterprise agent runtime with confidence gates, default-deny tools, audit, and kill switch.",
+      "tags": [
+        "governance",
+        "protocol",
+        "kill-switch",
+        "audit"
+      ],
+      "usecase": "Use it to put a governed I/O envelope around any LLM decision regardless of host language.",
+      "returning": false
+    },
+    {
+      "id": "agenttier-2026-12-10",
+      "title": "AgentTier",
+      "authors": "agenttier",
+      "source": "GitHub",
+      "url": "https://github.com/agenttier/agenttier",
+      "type": "harness",
+      "dateAdded": "2026-12-10",
+      "summary": "Kubernetes-native sandbox platform providing isolated persistent environments for AI agents and coding harnesses.",
+      "tags": [
+        "kubernetes",
+        "sandbox",
+        "warm-pool",
+        "gvisor"
+      ],
+      "usecase": "Use it to spin warm-pool pods with gVisor isolation and interactive terminals for multi-agent workflows.",
+      "returning": false
+    },
+    {
+      "id": "samaritanark-agent-sandboxes-2026-12-10",
+      "title": "samaritanark agent-sandboxes",
+      "authors": "samaritanark",
+      "source": "GitHub",
+      "url": "https://github.com/samaritanark/agent-sandboxes",
+      "type": "repo",
+      "dateAdded": "2026-12-10",
+      "summary": "gVisor and Cilium sandboxed execution environments for coding agents with tiered workspace and egress policy.",
+      "tags": [
+        "gvisor",
+        "cilium",
+        "isolation",
+        "cli"
+      ],
+      "usecase": "Use it to launch kernel-isolated agent sessions that default-deny network except approved destinations.",
+      "returning": false
+    },
+    {
+      "id": "axisagentic-xyz-2026-12-10",
+      "title": "AxisAgentic (XYZ)",
+      "authors": "XYZ-AI-Lab",
+      "source": "GitHub",
+      "url": "https://github.com/XYZ-AI-Lab/AxisAgentic",
+      "type": "repo",
+      "dateAdded": "2026-12-10",
+      "summary": "Extensible runtime and trajectory-collection framework for long-horizon agents with context budgeting and recovery.",
+      "tags": [
+        "trajectory",
+        "long-horizon",
+        "eval",
+        "recovery"
+      ],
+      "usecase": "Use it to collect model-faithful traces for eval, replay, and SFT while running multi-turn tool loops.",
+      "returning": false
+    },
+    {
+      "id": "how-uber-tests-whether-agent-skills-improve-results-2026-12-10",
+      "title": "How Uber Tests Whether Agent Skills Improve Results",
+      "authors": "Eran Stiller",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/",
+      "type": "article",
+      "dateAdded": "2026-12-10",
+      "summary": "Uber Engineering runs paired evaluations with and without a skill in isolated environments, then uses a blind judge to pick the better output. Skills for data-warehouse queries won 87 percent of comparisons while cutting tool errors sixfold.",
+      "tags": [
+        "skills",
+        "eval",
+        "uber",
+        "testing"
+      ]
+    },
+    {
+      "id": "paypal-mcp-gateway-handles-3-6m-tool-calls-across-nearly-200-servers-2026-12-10",
+      "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
+      "authors": "Leela Kumili",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
+      "type": "article",
+      "dateAdded": "2026-12-10",
+      "summary": "PayPal built an enterprise MCP gateway linking nearly 200 servers and over 3,300 tools, handling more than 3.6 million calls with centralized identity and authorization. Clients authenticate once while per-request policy is preserved downstream.",
+      "tags": [
+        "mcp",
+        "gateway",
+        "enterprise",
+        "tools"
+      ]
+    },
+    {
+      "id": "kagent-1-0-is-here-open-source-agents-on-agent-substrate-2026-12-10",
+      "title": "kagent 1.0 Is Here: Open Source Agents on Agent Substrate",
+      "authors": "kagent-dev",
+      "source": "kagent.dev",
+      "url": "https://kagent.dev/blog/kagent-v1-0-release",
+      "type": "release",
+      "dateAdded": "2026-12-10",
+      "summary": "kagent 1.0 ships every agent on Agent Substrate with bring-your-own harness support, declarative templates, and sub-second suspend/resume. Both projects are open-source CNCF efforts that treat sandboxes as first-class Kubernetes workloads.",
+      "tags": [
+        "kagent",
+        "substrate",
+        "release",
+        "kubernetes"
+      ]
+    },
     {
       "id": "agent-lydakis-2026-12-08",
       "title": "agent (lydakis)",
@@ -10540,275 +10804,6 @@
         "low-latency"
       ],
       "usecase": "Use it to spawn hundreds of hardware-isolated Python or shell sandboxes in under a millisecond for parallel agent tool calls.",
-      "returning": false
-    },
-    {
-      "id": "aerolvm-2026-09-25",
-      "title": "AerolVM",
-      "authors": "aerol-ai",
-      "source": "GitHub",
-      "url": "https://github.com/aerol-ai/microvm",
-      "type": "harness",
-      "dateAdded": "2026-09-25",
-      "summary": "Single-binary self-hosted sandbox platform supporting containerd, gVisor, Firecracker, WASM and V8 isolates with Raft clustering.",
-      "tags": [
-        "multi-runtime",
-        "self-hosted",
-        "cluster",
-        "egress-control"
-      ],
-      "usecase": "Use it to stand up multi-runtime agent sandboxes on one Linux host or a HA cluster with E2B and Daytona API facades.",
-      "returning": false
-    },
-    {
-      "id": "dormice-2026-09-25",
-      "title": "Dormice",
-      "authors": "BitMiracle-AI",
-      "source": "GitHub",
-      "url": "https://github.com/BitMiracle-AI/Dormice",
-      "type": "harness",
-      "dateAdded": "2026-09-25",
-      "summary": "Self-hosted E2B-compatible sandbox platform where sandboxes are permanent, idle freezes cost almost nothing, and one key always returns the same box.",
-      "tags": [
-        "e2b-compatible",
-        "permanent",
-        "gvisor",
-        "sqlite"
-      ],
-      "usecase": "Use it to give every agent a durable, freezeable sandbox on hardware you already own instead of paying per-second cloud boxes.",
-      "returning": false
-    },
-    {
-      "id": "smolvm-2026-09-25",
-      "title": "smolvm",
-      "authors": "smol-machines",
-      "source": "GitHub",
-      "url": "https://github.com/smol-machines/smolvm",
-      "type": "tool",
-      "dateAdded": "2026-09-25",
-      "summary": "Embeddable portable microVM that boots under 200 ms via Hypervisor.framework or KVM, packs into a single file, and supports OCI images.",
-      "tags": [
-        "portable",
-        "libkrun",
-        "local-first",
-        "oci"
-      ],
-      "usecase": "Use it to run local agent code in hardware-isolated VMs with elastic memory and opt-in networking without a Docker daemon.",
-      "returning": false
-    },
-    {
-      "id": "e2b-runtime-2026-09-25",
-      "title": "E2B Runtime",
-      "authors": "e2b-dev",
-      "source": "GitHub",
-      "url": "https://github.com/e2b-dev/infra",
-      "type": "repo",
-      "dateAdded": "2026-09-25",
-      "summary": "Open-source Firecracker control plane, orchestrator and guest agent that powers E2B sandboxes, runnable on your own hardware.",
-      "tags": [
-        "firecracker",
-        "self-host",
-        "control-plane",
-        "open-runtime"
-      ],
-      "usecase": "Use it to self-host the exact microVM runtime behind E2B so agent code execution stays inside your boundary.",
-      "returning": false
-    },
-    {
-      "id": "agent-memory-leaderboard-2026-09-25",
-      "title": "Agent Memory Leaderboard",
-      "authors": "AML-memory",
-      "source": "GitHub",
-      "url": "https://github.com/AML-memory/agent-memory-leaderboard",
-      "type": "harness",
-      "dateAdded": "2026-09-25",
-      "summary": "Open reproducible eval platform and challenge for long-term agent memory systems across textual and coding tracks.",
-      "tags": [
-        "eval",
-        "memory",
-        "leaderboard",
-        "reproducible"
-      ],
-      "usecase": "Use it to benchmark your memory graph or store against standardized LongMemEval-style tasks before production.",
-      "returning": false
-    },
-    {
-      "id": "the-state-of-ai-harness-engineering-2026-2026-09-25",
-      "title": "The State Of AI Harness Engineering 2026",
-      "authors": "François Zaninotto",
-      "source": "Marmelab",
-      "url": "https://marmelab.com/blog/2026/09/24/the-state-of-ai-harness-engineering-2026.html",
-      "type": "article",
-      "dateAdded": "2026-09-25",
-      "summary": "Audit of 246 harness repos and 57 publications shows harness choice moves coding success rates by 20 points on fixed models and tools. Practical guidance covers minimal harnesses, scripted rules, eval loops and preventing harness rot.",
-      "tags": [
-        "harness-engineering",
-        "audit",
-        "best-practices"
-      ]
-    },
-    {
-      "id": "show-hn-canary-independent-verification-for-ai-code-2026-09-25",
-      "title": "Show HN: Canary independent verification for AI code",
-      "authors": "Visweshyc et al.",
-      "source": "Hacker News / runcanary.ai",
-      "url": "https://news.ycombinator.com/item?id=49836632",
-      "type": "article",
-      "dateAdded": "2026-09-25",
-      "summary": "Canary takes changesets from coding agents, spins verification swarms in remote sandboxes, and returns evidence-backed failure scenarios for the agent to fix. It treats intended behaviour and must-never-allow rules as first-class inputs.",
-      "tags": [
-        "verification",
-        "show-hn",
-        "sandbox-swarm",
-        "release"
-      ]
-    },
-    {
-      "id": "agent-native-2026-09-24",
-      "title": "Agent-Native",
-      "authors": "BuilderIO",
-      "source": "GitHub",
-      "url": "https://github.com/BuilderIO/agent-native",
-      "type": "tool",
-      "dateAdded": "2026-09-24",
-      "summary": "TypeScript framework for agentic apps where every capability is a shared action callable by both the agent as a tool and the UI from code, with live sync and templates.",
-      "tags": [
-        "typescript",
-        "ui",
-        "actions",
-        "framework",
-        "react"
-      ],
-      "usecase": "Use it to scaffold an app whose agent and React UI share the same validated actions, auth, and state without dual implementation.",
-      "returning": false
-    },
-    {
-      "id": "nasiko-2026-09-24",
-      "title": "Nasiko",
-      "authors": "Nasiko-Labs",
-      "source": "GitHub",
-      "url": "https://github.com/Nasiko-Labs/nasiko",
-      "type": "harness",
-      "dateAdded": "2026-09-24",
-      "summary": "Rust developer control plane that deploys, routes, secures, and observes any A2A-speaking agent behind a single ingress with MCP gateway and LLM router.",
-      "tags": [
-        "rust",
-        "a2a",
-        "control-plane",
-        "mcp",
-        "routing"
-      ],
-      "usecase": "Use it to run a multi-language agent fleet where every hop is authenticated, rate-limited, and traced without exposing agents publicly.",
-      "returning": false
-    },
-    {
-      "id": "agentgateway-2026-09-24",
-      "title": "Agentgateway",
-      "authors": "agentgateway",
-      "source": "GitHub",
-      "url": "https://github.com/agentgateway/agentgateway",
-      "type": "harness",
-      "dateAdded": "2026-09-24",
-      "summary": "Open-source proxy for agent-to-LLM, agent-to-tool, and agent-to-agent traffic with MCP and A2A support, guardrails, RBAC, and inference routing.",
-      "tags": [
-        "proxy",
-        "mcp",
-        "a2a",
-        "guardrails",
-        "gateway"
-      ],
-      "usecase": "Use it as the drop-in connectivity layer that federates MCP tools and enforces budgets and policies across frameworks.",
-      "returning": false
-    },
-    {
-      "id": "strands-shell-2026-09-24",
-      "title": "Strands Shell",
-      "authors": "strands-agents",
-      "source": "GitHub",
-      "url": "https://github.com/strands-agents/shell",
-      "type": "tool",
-      "dateAdded": "2026-09-24",
-      "summary": "In-process Bourne-compatible shell for agents with VFS, 50-plus commands, URL allowlists, and secret injection that never forks or exposes host credentials.",
-      "tags": [
-        "rust",
-        "shell",
-        "vfs",
-        "isolation",
-        "mcp"
-      ],
-      "usecase": "Use it to give coding agents grep, sed, jq, and curl in under 1 ms cold start without Docker or microVMs.",
-      "returning": false
-    },
-    {
-      "id": "strands-evals-2026-09-24",
-      "title": "Strands Evals",
-      "authors": "strands-agents",
-      "source": "GitHub",
-      "url": "https://github.com/strands-agents/evals",
-      "type": "repo",
-      "dateAdded": "2026-09-24",
-      "summary": "Evaluation framework for agents covering trajectory checks, LLM-as-judge, chaos and corruption effects, skill-level scoring, and multi-provider mappers.",
-      "tags": [
-        "evals",
-        "python",
-        "trajectory",
-        "judge"
-      ],
-      "usecase": "Use it to score agent behavior and tool selection with repeatable suites before shipping a harness change.",
-      "returning": false
-    },
-    {
-      "id": "that-agent-2026-09-24",
-      "title": "that-agent",
-      "authors": "that-labs",
-      "source": "GitHub",
-      "url": "https://github.com/that-labs/that-agent",
-      "type": "repo",
-      "dateAdded": "2026-09-24",
-      "summary": "Kubernetes-native Rust agent that receives a compiler and a namespace so it can author, build, and deploy its own tools and services at runtime.",
-      "tags": [
-        "rust",
-        "kubernetes",
-        "self-extending",
-        "sandbox"
-      ],
-      "usecase": "Use it to let an agent extend its own capability surface with sandboxed pods, BuildKit, and an LLM-judge eval harness.",
-      "returning": false
-    },
-    {
-      "id": "agentrail-2026-09-24",
-      "title": "Agentrail",
-      "authors": "yai-dev",
-      "source": "GitHub",
-      "url": "https://github.com/yai-dev/agentrail",
-      "type": "harness",
-      "dateAdded": "2026-09-24",
-      "summary": "Composable open-source harness with runtime core, hosted server layer, prompt SDK, multi-agent mailboxing, filesystem memory, and Docker sandbox isolation.",
-      "tags": [
-        "typescript",
-        "orchestration",
-        "sandbox",
-        "multi-agent"
-      ],
-      "usecase": "Use it to define production agents in code with streaming lifecycle, sub-agent recovery, and no platform lock-in.",
-      "returning": false
-    },
-    {
-      "id": "macher-agent-2026-09-24",
-      "title": "macher-agent",
-      "authors": "elij",
-      "source": "GitHub",
-      "url": "https://github.com/elij/macher-agent",
-      "type": "harness",
-      "dateAdded": "2026-09-24",
-      "summary": "Emacs-native LLM agent harness with isolated sandboxing, asynchronous sub-agent orchestration, and fail-fast sync file merging inside buffers.",
-      "tags": [
-        "emacs",
-        "multi-agent",
-        "sandbox",
-        "lisp"
-      ],
-      "usecase": "Use it to run concurrent multi-agent workflows entirely inside Emacs with Lisp callbacks and secure code execution.",
       "returning": false
     }
   ]

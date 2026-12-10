@@ -1,7 +1,259 @@
 {
-  "lastUpdated": "2026-12-08",
-  "count": 715,
+  "lastUpdated": "2026-12-10",
+  "count": 721,
   "tools": [
+    {
+      "slug": "agent-governance-toolkit",
+      "title": "Agent Governance Toolkit",
+      "authors": "microsoft",
+      "source": "GitHub",
+      "url": "https://github.com/microsoft/agent-governance-toolkit",
+      "type": "harness",
+      "summary": "Policy enforcement, zero-trust identity, execution sandboxing, and SRE for autonomous agents covering OWASP Agentic Top 10.",
+      "usecase": "Use it to wrap any framework loop with privilege rings, kill switches, and deterministic policy before tool calls.",
+      "tags": [
+        "governance",
+        "policy",
+        "runtime",
+        "security"
+      ],
+      "firstSeen": "2026-09-12",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness",
+      "title": "agent-harness",
+      "authors": "adambossy",
+      "source": "GitHub",
+      "url": "https://github.com/adambossy/agent-harness",
+      "type": "harness",
+      "summary": "Provider-agnostic modular Python agent harness with Protocols for models, tools, sessions, and sandboxes.",
+      "usecase": "Use it to assemble custom agents by swapping backends while keeping a strict typed core under 3k LOC.",
+      "tags": [
+        "python",
+        "modular",
+        "provider-agnostic",
+        "sandbox"
+      ],
+      "firstSeen": "2026-09-06",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-qa",
+      "title": "agent-qa",
+      "authors": "vostride",
+      "source": "GitHub",
+      "url": "https://github.com/vostride/agent-qa",
+      "type": "harness",
+      "summary": "Self-improving QA harness that runs natural-language web and mobile tests with persistent memory and self-healing.",
+      "usecase": "Use it to write plain-English journeys that learn from every run and catch regressions before ship.",
+      "tags": [
+        "qa",
+        "memory",
+        "self-healing",
+        "mcp"
+      ],
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agenttier",
+      "title": "AgentTier",
+      "authors": "agenttier",
+      "source": "GitHub",
+      "url": "https://github.com/agenttier/agenttier",
+      "type": "harness",
+      "summary": "Kubernetes-native sandbox platform providing isolated persistent environments for AI agents and coding harnesses.",
+      "usecase": "Use it to spin warm-pool pods with gVisor isolation and interactive terminals for multi-agent workflows.",
+      "tags": [
+        "kubernetes",
+        "sandbox",
+        "crd",
+        "isolation"
+      ],
+      "firstSeen": "2026-09-06",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "axisagentic",
+      "title": "AxisAgentic (XYZ)",
+      "authors": "XYZ-AI-Lab",
+      "source": "GitHub",
+      "url": "https://github.com/XYZ-AI-Lab/AxisAgentic",
+      "type": "repo",
+      "summary": "Extensible runtime and trajectory-collection framework for long-horizon agents with context budgeting and recovery.",
+      "usecase": "Use it to collect model-faithful traces for eval, replay, and SFT while running multi-turn tool loops.",
+      "tags": [
+        "trajectory",
+        "long-horizon",
+        "eval",
+        "recovery"
+      ],
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness",
+      "title": "HALO agent-harness",
+      "authors": "doubts-suplab",
+      "source": "GitHub",
+      "url": "https://github.com/doubts-suplab/agent-harness",
+      "type": "harness",
+      "summary": "Language-neutral enterprise agent runtime with confidence gates, default-deny tools, audit, and kill switch.",
+      "usecase": "Use it to put a governed I/O envelope around any LLM decision regardless of host language.",
+      "tags": [
+        "governance",
+        "audit",
+        "control-plane",
+        "enterprise"
+      ],
+      "firstSeen": "2026-09-11",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "holaos",
+      "title": "HolaOS",
+      "authors": "holaboss-ai",
+      "source": "GitHub",
+      "url": "https://github.com/holaboss-ai/holaOS",
+      "type": "tool",
+      "summary": "Open-source local-first agentic workspace with 100+ integrations, MCP, shared memory, and any agent or model.",
+      "usecase": "Use it to assemble on-prem enterprise agent workspaces that keep data on your machines.",
+      "tags": [
+        "workspace",
+        "local-first",
+        "mcp",
+        "integrations"
+      ],
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness",
+      "title": "lox/agent-harness",
+      "authors": "lox",
+      "source": "GitHub",
+      "url": "https://github.com/lox/agent-harness",
+      "type": "repo",
+      "summary": "Minimal composable Go library that implements the core agent tool-calling loop with hooks and providers.",
+      "usecase": "Use it to embed a pause-resume agent loop inside Go services without pulling a full framework.",
+      "tags": [
+        "go",
+        "minimal",
+        "tool-calling",
+        "library"
+      ],
+      "firstSeen": "2026-09-07",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-sandbox",
+      "title": "mattolson agent-sandbox",
+      "authors": "mattolson",
+      "source": "GitHub",
+      "url": "https://github.com/mattolson/agent-sandbox",
+      "type": "tool",
+      "summary": "Secure local Docker sandbox that locks coding agents to repo-only filesystem access with network controls.",
+      "usecase": "Use it to run untrusted agent shells against a single repository without host escape.",
+      "tags": [
+        "proxy",
+        "secrets",
+        "devcontainer",
+        "egress"
+      ],
+      "firstSeen": "2026-09-17",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "rocketride-server",
+      "title": "RocketRide",
+      "authors": "rocketride-org",
+      "source": "GitHub",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "type": "harness",
+      "summary": "Open-source AI meta-harness with enterprise-grade C++ runtime for building, testing, and publishing durable agents.",
+      "usecase": "Use it to compose production-scale multi-agent workflows with deep observability and zero vendor lock-in.",
+      "tags": [
+        "meta-harness",
+        "cpp",
+        "durable",
+        "observability"
+      ],
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-sandboxes",
+      "title": "samaritanark agent-sandboxes",
+      "authors": "samaritanark",
+      "source": "GitHub",
+      "url": "https://github.com/samaritanark/agent-sandboxes",
+      "type": "repo",
+      "summary": "gVisor and Cilium sandboxed execution environments for coding agents with tiered workspace and egress policy.",
+      "usecase": "Use it to launch kernel-isolated agent sessions that default-deny network except approved destinations.",
+      "tags": [
+        "gvisor",
+        "cilium",
+        "isolation",
+        "cli"
+      ],
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "uncut",
+      "title": "UNCUT",
+      "authors": "Balanov",
+      "source": "GitHub",
+      "url": "https://github.com/Balanov/uncut",
+      "type": "tool",
+      "summary": "Lossless headless coding agent harness as one static Go binary with four tools and no silent context cuts.",
+      "usecase": "Use it to pipe diffs or logs into a CI agent loop that fails explicitly on provider truncation instead of lying.",
+      "tags": [
+        "go",
+        "headless",
+        "lossless",
+        "cli"
+      ],
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent",
       "title": "agent (lydakis)",
@@ -10705,27 +10957,6 @@
       ]
     },
     {
-      "slug": "agent-sandbox",
-      "title": "mattolson agent-sandbox",
-      "authors": "mattolson",
-      "source": "GitHub",
-      "url": "https://github.com/mattolson/agent-sandbox",
-      "type": "tool",
-      "summary": "Local locked-down sandbox with minimal filesystem access, sidecar egress proxy for hostname policies, and secret injection so the agent never sees raw keys.",
-      "usecase": "Use it to run coding agents under network allowlists and secret proxies from CLI or devcontainers.",
-      "tags": [
-        "proxy",
-        "secrets",
-        "devcontainer",
-        "egress"
-      ],
-      "firstSeen": "2026-09-17",
-      "lastSeen": "2026-09-17",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "picoclaw",
       "title": "PicoClaw",
       "authors": "breakcafe",
@@ -11891,27 +12122,6 @@
       ]
     },
     {
-      "slug": "agent-governance-toolkit",
-      "title": "Agent Governance Toolkit",
-      "authors": "microsoft",
-      "source": "GitHub",
-      "url": "https://github.com/microsoft/agent-governance-toolkit",
-      "type": "harness",
-      "summary": "Runtime policy engine and mesh packages that enforce OWASP agentic risks at sub-millisecond latency across languages.",
-      "usecase": "Use it to intercept every tool call with YAML, OPA, or Cedar rules before side effects leave the agent process.",
-      "tags": [
-        "governance",
-        "policy",
-        "runtime",
-        "security"
-      ],
-      "firstSeen": "2026-09-12",
-      "lastSeen": "2026-09-12",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "agent-machines",
       "title": "Agent Machines",
       "authors": "Kevin-Liu-01",
@@ -12468,27 +12678,6 @@
         "tracking",
         "cli",
         "agent-workflow"
-      ],
-      "firstSeen": "2026-09-11",
-      "lastSeen": "2026-09-11",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agent-harness",
-      "title": "HALO agent-harness",
-      "authors": "doubts-suplab",
-      "source": "GitHub",
-      "url": "https://github.com/doubts-suplab/agent-harness",
-      "type": "harness",
-      "summary": "Language-neutral governance runtime with confidence gates, default-deny tools, audit, human review, and kill switch.",
-      "usecase": "Use it to wrap any agent decision path so side-effecting actions stay governed regardless of model or host language.",
-      "tags": [
-        "governance",
-        "audit",
-        "control-plane",
-        "enterprise"
       ],
       "firstSeen": "2026-09-11",
       "lastSeen": "2026-09-11",
@@ -13578,27 +13767,6 @@
       ]
     },
     {
-      "slug": "agent-harness",
-      "title": "lox/agent-harness",
-      "authors": "lox",
-      "source": "GitHub",
-      "url": "https://github.com/lox/agent-harness",
-      "type": "repo",
-      "summary": "Minimal composable Go library that implements the core tool-calling agent loop with hooks and thread state.",
-      "usecase": "Use it to embed a tiny provider-agnostic agent loop inside Go services without pulling a full framework.",
-      "tags": [
-        "go",
-        "minimal",
-        "tool-calling",
-        "library"
-      ],
-      "firstSeen": "2026-09-07",
-      "lastSeen": "2026-09-07",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "openagentharness",
       "title": "OpenAgentHarness",
       "authors": "fairyshine",
@@ -13704,27 +13872,6 @@
       ]
     },
     {
-      "slug": "agent-harness",
-      "title": "agent-harness",
-      "authors": "adambossy",
-      "source": "GitHub",
-      "url": "https://github.com/adambossy/agent-harness",
-      "type": "harness",
-      "summary": "Provider-agnostic modular Python agent harness with Protocols for models, tools, sessions, and sandboxes plus async typed core under 3k LOC.",
-      "usecase": "Use it to assemble a custom loop that plugs Anthropic, OpenAI, Modal sandboxes, or Redis sessions without god-classes.",
-      "tags": [
-        "python",
-        "modular",
-        "provider-agnostic",
-        "sandbox"
-      ],
-      "firstSeen": "2026-09-06",
-      "lastSeen": "2026-09-06",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "agentic-harness",
       "title": "Agentic Harness",
       "authors": "moortekweb-art",
@@ -13738,27 +13885,6 @@
         "gate",
         "completion",
         "self-hosted"
-      ],
-      "firstSeen": "2026-09-06",
-      "lastSeen": "2026-09-06",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agenttier",
-      "title": "AgentTier",
-      "authors": "agenttier",
-      "source": "GitHub",
-      "url": "https://github.com/agenttier/agenttier",
-      "type": "harness",
-      "summary": "Kubernetes-native sandbox platform providing isolated persistent environments for AI agents and developers via CRDs with gVisor options and interactive access.",
-      "usecase": "Use it to provision secure sandboxes for coding agents or teams with declarative lifecycle, network isolation, and multi-agent orchestration.",
-      "tags": [
-        "kubernetes",
-        "sandbox",
-        "crd",
-        "isolation"
       ],
       "firstSeen": "2026-09-06",
       "lastSeen": "2026-09-06",
