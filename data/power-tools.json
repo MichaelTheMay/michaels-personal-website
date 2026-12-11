@@ -1,7 +1,152 @@
 {
-  "lastUpdated": "2026-12-10",
-  "count": 721,
+  "lastUpdated": "2026-12-11",
+  "count": 726,
   "tools": [
+    {
+      "slug": "substrate",
+      "title": "Agent Substrate",
+      "authors": "kagent-dev",
+      "source": "GitHub",
+      "url": "https://github.com/kagent-dev/substrate",
+      "type": "harness",
+      "summary": "Zero-trust Kubernetes runtime for high-density sandboxed agents with fast resume and framework-agnostic OCI workloads.",
+      "usecase": "Use it to host millions of mostly-idle agents on gVisor or microVMs with sub-500ms resume and standard NetworkPolicies.",
+      "tags": [
+        "zero-trust",
+        "density",
+        "gvisor",
+        "kubernetes"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentlock-harness",
+      "title": "AgentLock Harness",
+      "authors": "yjfkpyu",
+      "source": "GitHub",
+      "url": "https://github.com/yjfkpyu/AgentLock-Harness",
+      "type": "harness",
+      "summary": "Zero-dependency engineering guardrail and rule compiler with local web console and hooks for multiple coding hosts.",
+      "usecase": "Use it to compile path-scoped rules once and enforce pre-tool, post-edit, and stop gates across Claude Code, Codex, and peers.",
+      "tags": [
+        "guardrails",
+        "hooks",
+        "rules",
+        "zero-dep"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "loopforge",
+      "title": "LoopForge (Tencent)",
+      "authors": "Tencent",
+      "source": "GitHub",
+      "url": "https://github.com/Tencent/LoopForge",
+      "type": "harness",
+      "summary": "Self-hosted workspace that orchestrates coding-agent CLIs inside Docker sandboxes with reusable LOOP workflows, roles, and human gates.",
+      "usecase": "Use it to save proven delivery stages as LOOPs so the next requirement runs the same agent-script-approval sequence on your infra.",
+      "tags": [
+        "workflow",
+        "sandbox",
+        "coding-agent",
+        "self-hosted"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "loopforge",
+      "title": "LoopForge (topmass)",
+      "authors": "topmass",
+      "source": "GitHub",
+      "url": "https://github.com/topmass/loopforge",
+      "type": "tool",
+      "summary": "Local Kanban for coding agents that plans goals into tasks with executable win conditions and isolated git worktrees.",
+      "usecase": "Use it to describe a goal, let agents loop in worktrees, and only merge when win-condition checks actually pass.",
+      "tags": [
+        "kanban",
+        "worktrees",
+        "win-conditions",
+        "local"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "mini-swe-agent",
+      "title": "mini-SWE-agent",
+      "authors": "SWE-agent",
+      "source": "GitHub",
+      "url": "https://github.com/SWE-agent/mini-swe-agent",
+      "type": "repo",
+      "summary": "Radically simple ~100-line coding agent that still scores high on SWE-bench verified with minimal config.",
+      "usecase": "Use it to clone a hackable baseline agent loop for local issue fixing or as a teaching harness before adding complexity.",
+      "tags": [
+        "research",
+        "swe-bench",
+        "minimal"
+      ],
+      "firstSeen": "2026-09-03",
+      "lastSeen": "2026-12-11",
+      "algorithms": [
+        "research"
+      ]
+    },
+    {
+      "slug": "orca",
+      "title": "Orca",
+      "authors": "stablyai",
+      "source": "GitHub",
+      "url": "https://github.com/stablyai/orca",
+      "type": "tool",
+      "summary": "Cross-agent desktop and mobile control plane for running CLI coding agents in isolated worktrees with monitoring and steering.",
+      "usecase": "Use it to launch, review, and steer multiple coding agents in worktrees from one desktop control surface.",
+      "tags": [
+        "fleet",
+        "ade",
+        "parallel"
+      ],
+      "firstSeen": "2026-09-03",
+      "lastSeen": "2026-12-11",
+      "algorithms": [
+        "velocity"
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "SandBase CLI",
+      "authors": "SandBase AI",
+      "source": "GitHub",
+      "url": "https://github.com/sandbaseai/cli",
+      "type": "tool",
+      "summary": "Open-source AI CLI and local MCP server that connects many clients to thousands of models and APIs with OAuth and rollback.",
+      "usecase": "Use it to point existing coding clients at one local MCP bridge that routes tools and models without rewriting your loop.",
+      "tags": [
+        "mcp",
+        "cli",
+        "multi-client",
+        "bridge"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-governance-toolkit",
       "title": "Agent Governance Toolkit",
@@ -14820,26 +14965,6 @@
       ]
     },
     {
-      "slug": "mini-swe-agent",
-      "title": "mini-SWE-agent",
-      "authors": "SWE-agent",
-      "source": "GitHub",
-      "url": "https://github.com/SWE-agent/mini-swe-agent",
-      "type": "repo",
-      "summary": "The 100-line AI agent from the Princeton SWE-agent line. Research origin, radical simplicity, still beating bloated wrappers on SWE-bench-class work.",
-      "usecase": "Use it to throw a GitHub issue at a 100-line loop you can actually read, fork, and instrument.",
-      "tags": [
-        "research",
-        "swe-bench",
-        "minimal"
-      ],
-      "firstSeen": "2026-09-03",
-      "lastSeen": "2026-09-03",
-      "algorithms": [
-        "research"
-      ]
-    },
-    {
       "slug": "mnemon",
       "title": "Mnemon",
       "authors": "mnemon-dev",
@@ -14937,26 +15062,6 @@
       "lastSeen": "2026-09-03",
       "algorithms": [
         "research"
-      ]
-    },
-    {
-      "slug": "orca",
-      "title": "Orca",
-      "authors": "stablyai",
-      "source": "GitHub",
-      "url": "https://github.com/stablyai/orca",
-      "type": "tool",
-      "summary": "An ADE for a fleet of parallel agents. Run any coding agent against your repo in parallel panes instead of one blessed CLI.",
-      "usecase": "Use it to fan the same failing test across four agents and keep only the patch that compiles.",
-      "tags": [
-        "fleet",
-        "ade",
-        "parallel"
-      ],
-      "firstSeen": "2026-09-03",
-      "lastSeen": "2026-09-03",
-      "algorithms": [
-        "velocity"
       ]
     },
     {

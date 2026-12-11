@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "issues": [
+    {
+      "date": "2026-12-11",
+      "title": "Self-hosted sandboxes and control planes under any agent loop",
+      "blurb": "Today's list favors Kubernetes CRDs, local-first runtimes with audit and replay, warm-fork microVMs, and harness-neutral control planes that keep long-horizon goals verifiable. Power users clone these to sit beneath whatever model or CLI they already run, not another closed IDE."
+    },
     {
       "date": "2026-12-10",
       "title": "Local-first harnesses and Kubernetes sandboxes power users actually clone",
@@ -335,19 +340,135 @@
       "date": "2026-09-27",
       "title": "Self-hosted sandboxes and harness control planes that own the agent loop",
       "blurb": "Power users are wiring microVM isolation, K8s sandbox CRDs, and open harness SDKs into their own loops. The through-line is durable execution outside closed IDEs: clone, run, and govern agents on your infra."
-    },
-    {
-      "date": "2026-09-26",
-      "title": "Hardware-isolated sandboxes and native harnesses power users can own",
-      "blurb": "Today's digest surfaces self-hostable microVMs, Rust runtimes, and Kubernetes primitives that let power users wire isolation and control planes into their agent loops without renting a closed IDE. Fresh clone-and-run repos emphasize local-first execution, secrets that stay off-guest, and evidence gates."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Self-hosted microVM sandboxes and Rust harnesses that own the agent boundary",
-      "blurb": "Power users are cloning isolation-first runtimes and systems-language control planes rather than waiting on closed IDEs. The through-line is hardware-enforced sandboxes plus open harness loops you can wire into your own agent cycles today."
     }
   ],
   "items": [
+    {
+      "id": "loopforge-tencent-2026-12-11",
+      "title": "LoopForge (Tencent)",
+      "authors": "Tencent",
+      "source": "GitHub",
+      "url": "https://github.com/Tencent/LoopForge",
+      "type": "harness",
+      "dateAdded": "2026-12-11",
+      "summary": "Self-hosted workspace that orchestrates coding-agent CLIs inside Docker sandboxes with reusable LOOP workflows, roles, and human gates.",
+      "tags": [
+        "workflow",
+        "sandbox",
+        "coding-agent",
+        "self-hosted"
+      ],
+      "usecase": "Use it to save proven delivery stages as LOOPs so the next requirement runs the same agent-script-approval sequence on your infra.",
+      "returning": false
+    },
+    {
+      "id": "agent-substrate-2026-12-11",
+      "title": "Agent Substrate",
+      "authors": "kagent-dev",
+      "source": "GitHub",
+      "url": "https://github.com/kagent-dev/substrate",
+      "type": "harness",
+      "dateAdded": "2026-12-11",
+      "summary": "Zero-trust Kubernetes runtime for high-density sandboxed agents with fast resume and framework-agnostic OCI workloads.",
+      "tags": [
+        "zero-trust",
+        "density",
+        "gvisor",
+        "kubernetes"
+      ],
+      "usecase": "Use it to host millions of mostly-idle agents on gVisor or microVMs with sub-500ms resume and standard NetworkPolicies.",
+      "returning": false
+    },
+    {
+      "id": "mini-swe-agent-2026-12-11",
+      "title": "mini-SWE-agent",
+      "authors": "SWE-agent",
+      "source": "GitHub",
+      "url": "https://github.com/SWE-agent/mini-swe-agent",
+      "type": "repo",
+      "dateAdded": "2026-12-11",
+      "summary": "Radically simple ~100-line coding agent that still scores high on SWE-bench verified with minimal config.",
+      "tags": [
+        "minimal",
+        "swe-bench",
+        "coding-agent",
+        "hackable"
+      ],
+      "usecase": "Use it to clone a hackable baseline agent loop for local issue fixing or as a teaching harness before adding complexity.",
+      "returning": false
+    },
+    {
+      "id": "sandbase-cli-2026-12-11",
+      "title": "SandBase CLI",
+      "authors": "SandBase AI",
+      "source": "GitHub",
+      "url": "https://github.com/sandbaseai/cli",
+      "type": "tool",
+      "dateAdded": "2026-12-11",
+      "summary": "Open-source AI CLI and local MCP server that connects many clients to thousands of models and APIs with OAuth and rollback.",
+      "tags": [
+        "mcp",
+        "cli",
+        "multi-client",
+        "bridge"
+      ],
+      "usecase": "Use it to point existing coding clients at one local MCP bridge that routes tools and models without rewriting your loop.",
+      "returning": false
+    },
+    {
+      "id": "orca-2026-12-11",
+      "title": "Orca",
+      "authors": "stablyai",
+      "source": "GitHub",
+      "url": "https://github.com/stablyai/orca",
+      "type": "harness",
+      "dateAdded": "2026-12-11",
+      "summary": "Cross-agent desktop and mobile control plane for running CLI coding agents in isolated worktrees with monitoring and steering.",
+      "tags": [
+        "control-plane",
+        "worktrees",
+        "multi-agent",
+        "desktop"
+      ],
+      "usecase": "Use it to launch, review, and steer multiple coding agents in worktrees from one desktop control surface.",
+      "returning": false
+    },
+    {
+      "id": "loopforge-topmass-2026-12-11",
+      "title": "LoopForge (topmass)",
+      "authors": "topmass",
+      "source": "GitHub",
+      "url": "https://github.com/topmass/loopforge",
+      "type": "tool",
+      "dateAdded": "2026-12-11",
+      "summary": "Local Kanban for coding agents that plans goals into tasks with executable win conditions and isolated git worktrees.",
+      "tags": [
+        "kanban",
+        "worktrees",
+        "win-conditions",
+        "local"
+      ],
+      "usecase": "Use it to describe a goal, let agents loop in worktrees, and only merge when win-condition checks actually pass.",
+      "returning": false
+    },
+    {
+      "id": "agentlock-harness-2026-12-11",
+      "title": "AgentLock Harness",
+      "authors": "yjfkpyu",
+      "source": "GitHub",
+      "url": "https://github.com/yjfkpyu/AgentLock-Harness",
+      "type": "harness",
+      "dateAdded": "2026-12-11",
+      "summary": "Zero-dependency engineering guardrail and rule compiler with local web console and hooks for multiple coding hosts.",
+      "tags": [
+        "guardrails",
+        "hooks",
+        "rules",
+        "zero-dep"
+      ],
+      "usecase": "Use it to compile path-scoped rules once and enforce pre-tool, post-edit, and stop gates across Claude Code, Codex, and peers.",
+      "returning": false
+    },
     {
       "id": "rocketride-2026-12-10",
       "title": "RocketRide",
@@ -10686,125 +10807,6 @@
         "policy",
         "kits"
       ]
-    },
-    {
-      "id": "unreal-agent-2026-09-26",
-      "title": "Unreal Agent",
-      "authors": "unreallabsai",
-      "source": "GitHub",
-      "url": "https://github.com/unreallabsai",
-      "type": "harness",
-      "dateAdded": "2026-09-26",
-      "summary": "Async-first agent harness focused on non-blocking loops and concurrent tool execution for high-throughput agent systems.",
-      "tags": [
-        "async",
-        "harness",
-        "concurrency"
-      ],
-      "usecase": "Use it to build agents that schedule many concurrent tool calls without blocking the main reasoning turn.",
-      "returning": false
-    },
-    {
-      "id": "harness-apk-2026-09-26",
-      "title": "Harness.apk",
-      "authors": "nev3rfail",
-      "source": "GitHub",
-      "url": "https://github.com/nev3rfail",
-      "type": "tool",
-      "dateAdded": "2026-09-26",
-      "summary": "On-device Android agent harness that runs the full loop locally with phone sensors, Maps, browser debugging, and widgets.",
-      "tags": [
-        "android",
-        "on-device",
-        "mobile",
-        "local"
-      ],
-      "usecase": "Use it to keep an always-on agent in your pocket that can act on photos, maps, and local apps without a remote host.",
-      "returning": false
-    },
-    {
-      "id": "canary-verification-2026-09-26",
-      "title": "Canary verification",
-      "authors": "runcanary",
-      "source": "GitHub / product",
-      "url": "https://www.runcanary.ai/",
-      "type": "harness",
-      "dateAdded": "2026-09-26",
-      "summary": "Independent verification harness that takes agent changesets, spawns swarms in sandboxes, and returns evidence of failures.",
-      "tags": [
-        "verification",
-        "swarm",
-        "sandbox",
-        "evidence"
-      ],
-      "usecase": "Use it to pressure-test coding-agent patches with runtime scenarios before you accept the claim of done.",
-      "returning": false
-    },
-    {
-      "id": "google-ax-climbs-hn-as-substrate-for-agent-lifecycles-2026-09-26",
-      "title": "Google AX climbs HN as substrate for agent lifecycles",
-      "authors": "Blair Hayes",
-      "source": "Forkast",
-      "url": "https://forkast.news/googles-open-agentic-orchestrator-hit-1-on-hacker-news-the-real-story-is-whats-running-underneath/",
-      "type": "article",
-      "dateAdded": "2026-09-26",
-      "summary": "Google's open agentic orchestrator topped Hacker News by offering a kubectl-shaped control plane over gVisor sandboxes and Actor Teleport snapshots. The piece argues the real story is the harness-agnostic substrate underneath rather than yet another framework.",
-      "tags": [
-        "google",
-        "orchestration",
-        "hn",
-        "sandbox"
-      ]
-    },
-    {
-      "id": "docker-ships-cloud-sandboxes-for-agentic-workloads-2026-09-26",
-      "title": "Docker ships cloud sandboxes for agentic workloads",
-      "authors": "Docker",
-      "source": "Hacker News / Docker",
-      "url": "https://news.ycombinator.com/item?id=49837567",
-      "type": "release",
-      "dateAdded": "2026-09-26",
-      "summary": "Docker released cloud sandboxes that isolate agent code with secret injection via an external network proxy so credentials never enter the guest. Discussion highlights how the proxy model improves on traditional shared-kernel containers for agent safety.",
-      "tags": [
-        "docker",
-        "sandbox",
-        "secrets",
-        "release"
-      ]
-    },
-    {
-      "id": "agent-factory-recap-harnesses-shifting-left-autonomous-coding-2026-09-26",
-      "title": "Agent Factory recap: harnesses, shifting left, autonomous coding",
-      "authors": "Mollie Pettit",
-      "source": "Google Cloud Blog",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-agent-harnesses-shifting-left-and-autonomous-coding/",
-      "type": "article",
-      "dateAdded": "2026-09-26",
-      "summary": "Google Cloud recaps the Agent Factory sessions defining an agent as model plus harness and showing why better stacks beat smarter models alone. It ties harness engineering to shifting left on verification and parallel coding agents.",
-      "tags": [
-        "google-cloud",
-        "harness",
-        "autonomous",
-        "recap"
-      ]
-    },
-    {
-      "id": "zeroboot-2026-09-25",
-      "title": "Zeroboot",
-      "authors": "zerobootdev",
-      "source": "GitHub",
-      "url": "https://github.com/zerobootdev/zeroboot",
-      "type": "tool",
-      "dateAdded": "2026-09-25",
-      "summary": "Sub-millisecond KVM sandboxes for agents via copy-on-write Firecracker snapshot forking with tiny memory footprints.",
-      "tags": [
-        "firecracker",
-        "cow",
-        "microvm",
-        "low-latency"
-      ],
-      "usecase": "Use it to spawn hundreds of hardware-isolated Python or shell sandboxes in under a millisecond for parallel agent tool calls.",
-      "returning": false
     }
   ]
 }
