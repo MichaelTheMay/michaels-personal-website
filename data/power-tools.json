@@ -1,7 +1,290 @@
 {
-  "lastUpdated": "2026-12-11",
-  "count": 726,
+  "lastUpdated": "2026-12-12",
+  "count": 736,
   "tools": [
+    {
+      "slug": "agent-harness",
+      "title": "agent-harness layers",
+      "authors": "paolo-perrone",
+      "source": "GitHub",
+      "url": "https://github.com/paolo-perrone/agent-harness",
+      "type": "repo",
+      "summary": "Five runnable layers of an agent harness (execution boundary, sandbox, memory, verification, context) with scripted model demos and no API key.",
+      "usecase": "Use it to study and copy each failure-prevention layer before wiring them into your own loop.",
+      "tags": [
+        "education",
+        "layers",
+        "python",
+        "minimal"
+      ],
+      "firstSeen": "2026-09-22",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "anolisa",
+      "title": "ANOLISA",
+      "authors": "agentic-os-org",
+      "source": "GitHub",
+      "url": "https://github.com/agentic-os-org/ANOLISA",
+      "type": "harness",
+      "summary": "Agentic OS layer with runtime, security, observability, and tokenless response compression for lower cost.",
+      "usecase": "Use it to run agents under an OS-like control plane that compresses context and enforces sandbox boundaries.",
+      "tags": [
+        "agentic-os",
+        "security",
+        "compression"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "ante",
+      "title": "Ante",
+      "authors": "AntigmaLabs",
+      "source": "GitHub",
+      "url": "https://github.com/AntigmaLabs/ante",
+      "type": "tool",
+      "summary": "Self-contained Rust agent harness that works like a terminal coding agent with optimized core and no vendor model lock-in.",
+      "usecase": "Use it to run a ghost-in-the-shell coding agent that you can take apart and extend without external dependencies.",
+      "tags": [
+        "rust",
+        "cli",
+        "self-contained"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "durable-agent-harness",
+      "title": "Durable Agent Harness notebook",
+      "authors": "DynamicDevices / Alex Lennon",
+      "source": "GitHub",
+      "url": "https://github.com/DynamicDevices/durable-agent-harness",
+      "type": "repo",
+      "summary": "Public engineering notebook and playbook for building thin durable harnesses around coding agents with portable skills and honest measurement.",
+      "usecase": "Use it to clone starters and patterns that turn one-off agent sessions into versioned, testable working relationships.",
+      "tags": [
+        "playbook",
+        "skills",
+        "measurement"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harnesslang",
+      "title": "harnesslang",
+      "authors": "nanocodexyz",
+      "source": "GitHub",
+      "url": "https://github.com/nanocodexyz/harnesslang",
+      "type": "repo",
+      "summary": "Language for durable agent harnesses that compiles to native Rust, Cloudflare Durable Objects, Vercel Workflow, SQLite, or Postgres with crash proofs.",
+      "usecase": "Use it to define model-tool-state loops once and emit proven durable code for each target platform.",
+      "tags": [
+        "dsl",
+        "durable",
+        "compiler"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "hi-harness",
+      "title": "hi-harness",
+      "authors": "hi-harness",
+      "source": "GitHub",
+      "url": "https://github.com/hi-harness/hi-harness",
+      "type": "harness",
+      "summary": "Layer that turns Codex, Pi, or OpenClaw into a personal agent that remembers plans and follows up across sessions.",
+      "usecase": "Use it to keep long-running goals alive so the agent notices changes and resumes without you restarting context.",
+      "tags": [
+        "personal",
+        "memory",
+        "follow-up"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "holon",
+      "title": "holon",
+      "authors": "holon-run",
+      "source": "GitHub",
+      "url": "https://github.com/holon-run/holon",
+      "type": "tool",
+      "summary": "Local workbench for agents doing continuous work across sessions, commands, human input, and external events.",
+      "usecase": "Use it to keep agents alive on your machine with a durable workspace that mixes automation and human steering.",
+      "tags": [
+        "local-first",
+        "workbench",
+        "runtime"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "openfang",
+      "title": "OpenFang",
+      "authors": "RightNow-AI",
+      "source": "GitHub",
+      "url": "https://github.com/RightNow-AI/openfang",
+      "type": "tool",
+      "summary": "Open-source Agent Operating System in Rust with MCP support for composable agent workloads.",
+      "usecase": "Use it to treat agents as first-class OS processes with capability security and plugin surfaces.",
+      "tags": [
+        "rust",
+        "agent-os",
+        "single-binary"
+      ],
+      "firstSeen": "2026-09-15",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "pi-harness",
+      "title": "Pi Harness operational",
+      "authors": "wangmiaozero",
+      "source": "GitHub",
+      "url": "https://github.com/wangmiaozero/pi-harness",
+      "type": "harness",
+      "summary": "Operational superset of Pi Coding Agent adding observability, governance, recovery, evaluation, and multi-agent orchestration in a desktop workspace.",
+      "usecase": "Use it to observe, control, and team native Pi agents while keeping their skills and sessions portable.",
+      "tags": [
+        "pi",
+        "observability",
+        "multi-agent"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "ringko-harness",
+      "title": "RingKo Harness",
+      "authors": "RingKoAI",
+      "source": "GitHub",
+      "url": "https://github.com/RingKoAI/ringko-harness",
+      "type": "harness",
+      "summary": "Provider-neutral coding agent harness with gated tools, OS sandboxes (bubblewrap/Seatbelt), event-sourced sessions, and shared TUI/Web UI backend.",
+      "usecase": "Use it to run multi-provider coding sessions with risk-classified approvals and trajectory replay across terminal and browser.",
+      "tags": [
+        "sandbox",
+        "typescript",
+        "event-sourced"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "runx",
+      "title": "runx",
+      "authors": "runxhq",
+      "source": "GitHub",
+      "url": "https://github.com/runxhq/runx",
+      "type": "harness",
+      "summary": "Governed Rust runtime for agent skill workflows with provenance, off-the-leash execution still on the record.",
+      "usecase": "Use it to run skill-driven agent workflows under audit and capability controls without locking the model.",
+      "tags": [
+        "skills",
+        "governance",
+        "receipts",
+        "authority"
+      ],
+      "firstSeen": "2026-09-14",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "rusty",
+      "title": "Rusty",
+      "authors": "dev-amjad-shaikh",
+      "source": "GitHub",
+      "url": "https://github.com/dev-amjad-shaikh/rusty",
+      "type": "harness",
+      "summary": "Durable LangGraph-style agent runtime in Rust with schema-declared JSON state, transactional super-steps, checkpoints, remote nodes, and Wasm sandboxes.",
+      "usecase": "Use it to run the same compiled graph embedded, behind an HTTP/SSE binary, or across remote and Wasm nodes with versioned checkpoints.",
+      "tags": [
+        "rust",
+        "durable",
+        "checkpoint",
+        "wasm"
+      ],
+      "firstSeen": "2026-09-14",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "switch",
+      "title": "Switch",
+      "authors": "sandbox-quantum",
+      "source": "GitHub",
+      "url": "https://github.com/sandbox-quantum/switch",
+      "type": "tool",
+      "summary": "Self-hosted multi-agent orchestration that drops any coding agent into Slack, Teams, Discord, or Telegram rooms with MCP and forge integrations.",
+      "usecase": "Use it to turn chat channels into rooms where triage, coding, and deploy agents hand off work with shared context.",
+      "tags": [
+        "multi-agent",
+        "chat",
+        "mcp"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "synapscli",
+      "title": "SynapsCLI",
+      "authors": "HaseebKhalid1507",
+      "source": "GitHub",
+      "url": "https://github.com/HaseebKhalid1507/SynapsCLI",
+      "type": "tool",
+      "summary": "Terminal-native Rust AI agent runtime with interactive chat, parallel orchestration, and autonomous supervision.",
+      "usecase": "Use it to supervise multiple agents from a TUI while they share tools and MCP under one runtime.",
+      "tags": [
+        "rust",
+        "tui",
+        "orchestration"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "substrate",
       "title": "Agent Substrate",
@@ -10199,27 +10482,6 @@
       ]
     },
     {
-      "slug": "agent-harness",
-      "title": "agent-harness layers",
-      "authors": "paolo-perrone",
-      "source": "GitHub",
-      "url": "https://github.com/paolo-perrone/agent-harness",
-      "type": "repo",
-      "summary": "Educational five-layer agent harness (execution boundary, sandbox, memory, verification, context) that runs with a scripted model and no API key.",
-      "usecase": "Use it to understand and copy the exact failure modes each harness layer prevents before wiring them into production.",
-      "tags": [
-        "education",
-        "layers",
-        "python",
-        "minimal"
-      ],
-      "firstSeen": "2026-09-22",
-      "lastSeen": "2026-09-22",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "ax",
       "title": "AX",
       "authors": "Google / rakyll et al.",
@@ -11556,26 +11818,6 @@
       ]
     },
     {
-      "slug": "openfang",
-      "title": "OpenFang",
-      "authors": "RightNow-AI",
-      "source": "GitHub",
-      "url": "https://github.com/RightNow-AI/openfang",
-      "type": "tool",
-      "summary": "Single-binary Rust Agent OS with channels, skills, providers, scheduled Hands, and a local dashboard.",
-      "usecase": "Use it to run always-on autonomous agents from one ~32MB binary without a Python dependency tree.",
-      "tags": [
-        "rust",
-        "agent-os",
-        "single-binary"
-      ],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "prime-agent",
       "title": "Prime Agent",
       "authors": "PrimeIntellect-ai",
@@ -11860,48 +12102,6 @@
         "postgres",
         "distributed",
         "runtime"
-      ],
-      "firstSeen": "2026-09-14",
-      "lastSeen": "2026-09-14",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "runx",
-      "title": "runx",
-      "authors": "runxhq",
-      "source": "GitHub",
-      "url": "https://github.com/runxhq/runx",
-      "type": "harness",
-      "summary": "Governed runtime under skills and graphs that admits each act under narrowing authority, injects credentials off-prompt, and seals verifiable receipts.",
-      "usecase": "Use it to execute portable SKILL.md workflows with policy and audit without embedding another agent framework.",
-      "tags": [
-        "skills",
-        "governance",
-        "receipts",
-        "authority"
-      ],
-      "firstSeen": "2026-09-14",
-      "lastSeen": "2026-09-14",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "rusty",
-      "title": "Rusty",
-      "authors": "dev-amjad-shaikh",
-      "source": "GitHub",
-      "url": "https://github.com/dev-amjad-shaikh/rusty",
-      "type": "harness",
-      "summary": "Durable LangGraph-style agent runtime in Rust with checkpointed super-steps, WASM nodes, remote workers, and a single static server binary.",
-      "usecase": "Use it to run production graphs with fork/replay, Flight Recorder journals, and Python/TS clients talking HTTP/SSE.",
-      "tags": [
-        "rust",
-        "durable",
-        "checkpoint",
-        "wasm"
       ],
       "firstSeen": "2026-09-14",
       "lastSeen": "2026-09-14",
