@@ -1,7 +1,195 @@
 {
-  "lastUpdated": "2026-12-12",
-  "count": 736,
+  "lastUpdated": "2026-12-13",
+  "count": 742,
   "tools": [
+    {
+      "slug": "agentgrid",
+      "title": "AgentGrid",
+      "authors": "hanfeihu",
+      "source": "GitHub",
+      "url": "https://github.com/hanfeihu/agentgrid",
+      "type": "harness",
+      "summary": "Open scheduling layer that places AI agents onto real machines, desktops, tools, and jobs with audit.",
+      "usecase": "Use it to let agents discover and operate private Windows or Linux workers while keeping evidence and recovery.",
+      "tags": [
+        "scheduling",
+        "real-machines",
+        "control-plane",
+        "audit"
+      ],
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentrail",
+      "title": "Agentrail",
+      "authors": "yai-dev",
+      "source": "GitHub",
+      "url": "https://github.com/yai-dev/agentrail",
+      "type": "harness",
+      "summary": "Composable open-source harness for building, hosting, and orchestrating tool-using agents with sandboxed execution.",
+      "usecase": "Use it to define agents with filesystem memory, plugins, and multi-agent workflows then host them under one server.",
+      "tags": [
+        "typescript",
+        "orchestration",
+        "sandbox",
+        "multi-agent"
+      ],
+      "firstSeen": "2026-09-24",
+      "lastSeen": "2026-12-13",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentrun-templates",
+      "title": "AgentRun templates",
+      "authors": "Parcha-ai",
+      "source": "GitHub",
+      "url": "https://github.com/Parcha-ai/agentrun-templates",
+      "type": "repo",
+      "summary": "Starter templates and deploy configs for the AgentRun OS across local, Render, and Kubernetes.",
+      "usecase": "Use it to bootstrap durable self-improving agent fleets with one-click or Helm installs.",
+      "tags": [
+        "templates",
+        "deploy",
+        "agent-os"
+      ],
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "boxfork",
+      "title": "boxfork",
+      "authors": "deeponailabs",
+      "source": "GitHub",
+      "url": "https://github.com/deeponailabs/boxfork",
+      "type": "repo",
+      "summary": "Self-hosted gVisor sandbox binary with snapshot, fork, GPU, MCP, and Kubernetes operator.",
+      "usecase": "Use it to run dense local agent sandboxes that fork file state for parallel attempts and keep data on-prem.",
+      "tags": [
+        "gvisor",
+        "sandbox",
+        "fork",
+        "self-hosted"
+      ],
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "clevagent",
+      "title": "ClevAgent",
+      "authors": "SJK Systems",
+      "source": "GitHub",
+      "url": "https://github.com/seanjhkwon/clevagent",
+      "type": "tool",
+      "summary": "macOS multi-agent desktop workspace with outside-the-model guardrails and structured audit.",
+      "usecase": "Use it to run guarded multi-agent sessions on the desktop and measure catch rates on clean-room attack benches.",
+      "tags": [
+        "desktop",
+        "guardrails",
+        "multi-agent",
+        "audit"
+      ],
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "sandbox",
+      "title": "cocoon sandbox",
+      "authors": "cocoonstack",
+      "source": "GitHub",
+      "url": "https://github.com/cocoonstack/sandbox",
+      "type": "repo",
+      "summary": "Fast cold-boot MicroVM sandboxes with warm pools and Go/Python SDKs for agents.",
+      "usecase": "Use it to claim sub-millisecond warm sandboxes or clone golden snapshots for parallel agent trials.",
+      "tags": [
+        "microvm",
+        "warm-pool",
+        "sdk",
+        "agent"
+      ],
+      "firstSeen": "2026-09-27",
+      "lastSeen": "2026-12-13",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "learning-harness",
+      "title": "learning-harness",
+      "authors": "iamsamyiok",
+      "source": "GitHub",
+      "url": "https://github.com/iamsamyiok/learning-harness",
+      "type": "harness",
+      "summary": "Minimal Python framework where agent learning is a human-vetoable proposal stored in SQLite.",
+      "usecase": "Use it to run free-model agents that propose notes or skills after tasks and only keep the ones you approve.",
+      "tags": [
+        "learning",
+        "sqlite",
+        "mit",
+        "minimal"
+      ],
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "plimsoll",
+      "title": "plimsoll",
+      "authors": "plimsollmark",
+      "source": "GitHub",
+      "url": "https://github.com/plimsollmark/plimsoll",
+      "type": "harness",
+      "summary": "Self-hosted sandbox daemon that unifies local Docker, gVisor, and cloud providers under one API.",
+      "usecase": "Use it to give agents credential-free API calls and checksummed run records across sandbox backends.",
+      "tags": [
+        "sandbox",
+        "daemon",
+        "multi-backend",
+        "audit"
+      ],
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "smolvm",
+      "title": "smolvm",
+      "authors": "smol-machines",
+      "source": "GitHub",
+      "url": "https://github.com/smol-machines/smolvm",
+      "type": "tool",
+      "summary": "Embeddable branchable microVM runtime for local agent sandboxes with sub-200ms boots and host-side credentials.",
+      "usecase": "Use it to run any coding agent inside a hardware-isolated Linux guest that mounts only the project and keeps API keys outside.",
+      "tags": [
+        "portable",
+        "libkrun",
+        "local-first",
+        "oci"
+      ],
+      "firstSeen": "2026-09-25",
+      "lastSeen": "2026-12-13",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-harness",
       "title": "agent-harness layers",
@@ -9807,27 +9995,6 @@
       ]
     },
     {
-      "slug": "sandbox",
-      "title": "cocoon sandbox",
-      "authors": "cocoonstack",
-      "source": "GitHub",
-      "url": "https://github.com/cocoonstack/sandbox",
-      "type": "repo",
-      "summary": "Fast cold-boot MicroVM sandboxes with warm pools, in-guest daemon, and Go/Python SDKs built on the cocoon stack.",
-      "usecase": "Use it to claim sub-millisecond warm sandboxes or tens-of-ms golden clones for agent code execution.",
-      "tags": [
-        "microvm",
-        "warm-pool",
-        "sdk",
-        "agent"
-      ],
-      "firstSeen": "2026-09-27",
-      "lastSeen": "2026-09-27",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "item",
       "title": "Recurse",
       "authors": "Recurse team",
@@ -9995,27 +10162,6 @@
       ]
     },
     {
-      "slug": "smolvm",
-      "title": "smolvm",
-      "authors": "smol-machines",
-      "source": "GitHub",
-      "url": "https://github.com/smol-machines/smolvm",
-      "type": "tool",
-      "summary": "Embeddable portable microVM that boots under 200 ms via Hypervisor.framework or KVM, packs into a single file, and supports OCI images.",
-      "usecase": "Use it to run local agent code in hardware-isolated VMs with elastic memory and opt-in networking without a Docker daemon.",
-      "tags": [
-        "portable",
-        "libkrun",
-        "local-first",
-        "oci"
-      ],
-      "firstSeen": "2026-09-25",
-      "lastSeen": "2026-09-25",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "zeroboot",
       "title": "Zeroboot",
       "authors": "zerobootdev",
@@ -10094,27 +10240,6 @@
         "a2a",
         "guardrails",
         "gateway"
-      ],
-      "firstSeen": "2026-09-24",
-      "lastSeen": "2026-09-24",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agentrail",
-      "title": "Agentrail",
-      "authors": "yai-dev",
-      "source": "GitHub",
-      "url": "https://github.com/yai-dev/agentrail",
-      "type": "harness",
-      "summary": "Composable open-source harness with runtime core, hosted server layer, prompt SDK, multi-agent mailboxing, filesystem memory, and Docker sandbox isolation.",
-      "usecase": "Use it to define production agents in code with streaming lifecycle, sub-agent recovery, and no platform lock-in.",
-      "tags": [
-        "typescript",
-        "orchestration",
-        "sandbox",
-        "multi-agent"
       ],
       "firstSeen": "2026-09-24",
       "lastSeen": "2026-09-24",

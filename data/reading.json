@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "issues": [
+    {
+      "date": "2026-12-13",
+      "title": "Local microVMs and open harness control planes outpace closed loops",
+      "blurb": "Today's picks center on hardware-isolated sandboxes you clone and run plus durable self-hosted harnesses that own the agent loop, memory, and approvals. Power users wire these into custom cycles instead of renting IDE agents."
+    },
     {
       "date": "2026-12-12",
       "title": "Durable runtimes and systems sandboxes that wire agents into real loops",
@@ -330,14 +335,218 @@
       "date": "2026-09-30",
       "title": "MicroVM sandboxes and policy runtimes that own the agent loop",
       "blurb": "Power users get cloneable isolation layers, Rust harnesses, and control planes that sit under any coding agent. The through-line is hardware-level or kernel policy boundaries plus durable session contracts you can actually wire into your own loops."
-    },
-    {
-      "date": "2026-09-29",
-      "title": "Kubernetes sandboxes meet harness-agnostic isolation loops",
-      "blurb": "Power users are wiring declarative K8s sandbox CRDs, self-hosted KVM runtimes, and batteries-included agent loops that treat the model as interchangeable. Isolation and control planes now matter more than any single terminal chatbot."
     }
   ],
   "items": [
+    {
+      "id": "smolvm-2026-12-13",
+      "title": "smolvm",
+      "authors": "smol-machines",
+      "source": "GitHub",
+      "url": "https://github.com/smol-machines/smolvm",
+      "type": "repo",
+      "dateAdded": "2026-12-13",
+      "summary": "Embeddable branchable microVM runtime for local agent sandboxes with sub-200ms boots and host-side credentials.",
+      "tags": [
+        "microvm",
+        "sandbox",
+        "local",
+        "isolation"
+      ],
+      "usecase": "Use it to run any coding agent inside a hardware-isolated Linux guest that mounts only the project and keeps API keys outside.",
+      "returning": false
+    },
+    {
+      "id": "cocoon-sandbox-2026-12-13",
+      "title": "cocoon sandbox",
+      "authors": "cocoonstack",
+      "source": "GitHub",
+      "url": "https://github.com/cocoonstack/sandbox",
+      "type": "repo",
+      "dateAdded": "2026-12-13",
+      "summary": "Fast cold-boot MicroVM sandboxes with warm pools and Go/Python SDKs for agents.",
+      "tags": [
+        "microvm",
+        "warm-pool",
+        "sdk",
+        "sandbox"
+      ],
+      "usecase": "Use it to claim sub-millisecond warm sandboxes or clone golden snapshots for parallel agent trials.",
+      "returning": false
+    },
+    {
+      "id": "learning-harness-2026-12-13",
+      "title": "learning-harness",
+      "authors": "iamsamyiok",
+      "source": "GitHub",
+      "url": "https://github.com/iamsamyiok/learning-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-13",
+      "summary": "Minimal Python framework where agent learning is a human-vetoable proposal stored in SQLite.",
+      "tags": [
+        "learning",
+        "sqlite",
+        "mit",
+        "minimal"
+      ],
+      "usecase": "Use it to run free-model agents that propose notes or skills after tasks and only keep the ones you approve.",
+      "returning": false
+    },
+    {
+      "id": "agentrail-2026-12-13",
+      "title": "agentrail",
+      "authors": "yai-dev",
+      "source": "GitHub",
+      "url": "https://github.com/yai-dev/agentrail",
+      "type": "harness",
+      "dateAdded": "2026-12-13",
+      "summary": "Composable open-source harness for building, hosting, and orchestrating tool-using agents with sandboxed execution.",
+      "tags": [
+        "harness",
+        "orchestration",
+        "sandbox",
+        "typescript"
+      ],
+      "usecase": "Use it to define agents with filesystem memory, plugins, and multi-agent workflows then host them under one server.",
+      "returning": false
+    },
+    {
+      "id": "agentrun-templates-2026-12-13",
+      "title": "AgentRun templates",
+      "authors": "Parcha-ai",
+      "source": "GitHub",
+      "url": "https://github.com/Parcha-ai/agentrun-templates",
+      "type": "repo",
+      "dateAdded": "2026-12-13",
+      "summary": "Starter templates and deploy configs for the AgentRun OS across local, Render, and Kubernetes.",
+      "tags": [
+        "templates",
+        "deploy",
+        "agent-os"
+      ],
+      "usecase": "Use it to bootstrap durable self-improving agent fleets with one-click or Helm installs.",
+      "returning": false
+    },
+    {
+      "id": "boxfork-2026-12-13",
+      "title": "boxfork",
+      "authors": "deeponailabs",
+      "source": "GitHub",
+      "url": "https://github.com/deeponailabs/boxfork",
+      "type": "repo",
+      "dateAdded": "2026-12-13",
+      "summary": "Self-hosted gVisor sandbox binary with snapshot, fork, GPU, MCP, and Kubernetes operator.",
+      "tags": [
+        "gvisor",
+        "sandbox",
+        "fork",
+        "self-hosted"
+      ],
+      "usecase": "Use it to run dense local agent sandboxes that fork file state for parallel attempts and keep data on-prem.",
+      "returning": false
+    },
+    {
+      "id": "plimsoll-2026-12-13",
+      "title": "plimsoll",
+      "authors": "plimsollmark",
+      "source": "GitHub",
+      "url": "https://github.com/plimsollmark/plimsoll",
+      "type": "harness",
+      "dateAdded": "2026-12-13",
+      "summary": "Self-hosted sandbox daemon that unifies local Docker, gVisor, and cloud providers under one API.",
+      "tags": [
+        "sandbox",
+        "daemon",
+        "multi-backend",
+        "audit"
+      ],
+      "usecase": "Use it to give agents credential-free API calls and checksummed run records across sandbox backends.",
+      "returning": false
+    },
+    {
+      "id": "clevagent-2026-12-13",
+      "title": "ClevAgent",
+      "authors": "SJK Systems",
+      "source": "GitHub",
+      "url": "https://github.com/seanjhkwon/clevagent",
+      "type": "tool",
+      "dateAdded": "2026-12-13",
+      "summary": "macOS multi-agent desktop workspace with outside-the-model guardrails and structured audit.",
+      "tags": [
+        "desktop",
+        "guardrails",
+        "multi-agent",
+        "audit"
+      ],
+      "usecase": "Use it to run guarded multi-agent sessions on the desktop and measure catch rates on clean-room attack benches.",
+      "returning": false
+    },
+    {
+      "id": "agentgrid-2026-12-13",
+      "title": "AgentGrid",
+      "authors": "hanfeihu",
+      "source": "GitHub",
+      "url": "https://github.com/hanfeihu/agentgrid",
+      "type": "harness",
+      "dateAdded": "2026-12-13",
+      "summary": "Open scheduling layer that places AI agents onto real machines, desktops, tools, and jobs with audit.",
+      "tags": [
+        "scheduling",
+        "real-machines",
+        "control-plane",
+        "audit"
+      ],
+      "usecase": "Use it to let agents discover and operate private Windows or Linux workers while keeping evidence and recovery.",
+      "returning": false
+    },
+    {
+      "id": "anthropic-urges-developers-to-strip-outdated-structure-from-agent-harnesses-2026-12-13",
+      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+      "authors": "Robert Krzaczyński",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/",
+      "type": "article",
+      "dateAdded": "2026-12-13",
+      "summary": "Anthropic released the Unhobbling Agent Harnesses playbook arguing frontier models no longer need heavy verification rituals or fixed rules that older models required. Prompt and harness audits show many checks raise cost 23-89 percent with no accuracy gain, so Claude Code cut over 80 percent of its system prompt.",
+      "tags": [
+        "anthropic",
+        "harness",
+        "prompt",
+        "cost"
+      ]
+    },
+    {
+      "id": "an-agent-harness-where-learning-is-a-proposal-not-an-event-2026-12-13",
+      "title": "An agent harness where learning is a proposal, not an event",
+      "authors": "dkdf ban",
+      "source": "DEV Community",
+      "url": "https://dev.to/dkdf_ban_3a3cc1a478807d8a/an-agent-harness-where-learning-is-a-proposal-not-an-event-2acb",
+      "type": "article",
+      "dateAdded": "2026-12-13",
+      "summary": "The post introduces learning-harness, a minimal MIT Python framework that treats post-task notes and skills as human-vetoable proposals stored in SQLite rather than automatic vector writes. It ships with free OpenAI-compatible model support and a Windows standalone so power users can inspect and reject every learning step.",
+      "tags": [
+        "learning",
+        "harness",
+        "sqlite",
+        "essay"
+      ]
+    },
+    {
+      "id": "deepseek-harness-0-3-0-rc-1-adds-im-plugins-and-connectors-2026-12-13",
+      "title": "DeepSeek Harness 0.3.0-rc.1 adds IM plugins and connectors",
+      "authors": "DeepSeek",
+      "source": "Gate News",
+      "url": "https://www.gate.com/ja/news/detail/deepseek-harness-030-rc1-released-with-qq-telegram-plugin-support-26239004",
+      "type": "release",
+      "dateAdded": "2026-12-13",
+      "summary": "DeepSeek Harness shipped 0.3.0-rc.1 with QQ, Telegram, Feishu and Lark bot plugins plus official connectors for Linear, Notion and enterprise chat tools. The release also moves to React 19, raises the Node floor, and adds a dedicated code-review collaboration page.",
+      "tags": [
+        "deepseek",
+        "release",
+        "plugins",
+        "connectors"
+      ]
+    },
     {
       "id": "ringko-harness-2026-12-12",
       "title": "RingKo Harness",
@@ -10577,222 +10786,6 @@
         "snapshot"
       ],
       "usecase": "Use it to branch live agent environments for parallel exploration without cold boots or full image reloads.",
-      "returning": false
-    },
-    {
-      "id": "gatewaystack-2026-09-30",
-      "title": "GatewayStack",
-      "authors": "agentic-control-plane",
-      "source": "GitHub",
-      "url": "https://github.com/agentic-control-plane/GatewayStack",
-      "type": "harness",
-      "dateAdded": "2026-09-30",
-      "summary": "Open-core TypeScript modules for identity, policy, rate limits, routing, PII redaction and audit on every agent tool call.",
-      "tags": [
-        "control-plane",
-        "policy",
-        "typescript",
-        "mcp"
-      ],
-      "usecase": "Use it to insert a control plane that policy-checks tool invocations before any coding agent or MCP server runs them.",
-      "returning": false
-    },
-    {
-      "id": "agent-substrate-env-2026-09-30",
-      "title": "Agent Substrate Env",
-      "authors": "agent-substrate",
-      "source": "GitHub",
-      "url": "https://github.com/agent-substrate/env",
-      "type": "repo",
-      "dateAdded": "2026-09-30",
-      "summary": "Environment abstraction on Substrate providing remote cmd, filesystem and built-in MCP tools inside isolated actors.",
-      "tags": [
-        "environment",
-        "mcp",
-        "kubernetes",
-        "actor"
-      ],
-      "usecase": "Use it to give agents a stable remote environment API while Substrate handles multiplexing and snapshots underneath.",
-      "returning": false
-    },
-    {
-      "id": "hindsight-2026-09-30",
-      "title": "Hindsight",
-      "authors": "vectorize-io",
-      "source": "GitHub",
-      "url": "https://github.com/vectorize-io/hindsight",
-      "type": "tool",
-      "dateAdded": "2026-09-30",
-      "summary": "Agent memory system that learns from experience and improves over time with long-term retention for multi-session loops.",
-      "tags": [
-        "memory",
-        "learning",
-        "agent"
-      ],
-      "usecase": "Use it to attach a learning memory layer so agents retain and refine skills across coding or research runs.",
-      "returning": false
-    },
-    {
-      "id": "openharness-2026-09-30",
-      "title": "openharness",
-      "authors": "autonomous-ai",
-      "source": "GitHub",
-      "url": "https://github.com/autonomous-ai/openharness",
-      "type": "harness",
-      "dateAdded": "2026-09-30",
-      "summary": "Command-center harness that runs multiple coding agents and craft-specific tools side-by-side across local and remote machines.",
-      "tags": [
-        "multi-agent",
-        "orchestration",
-        "tui"
-      ],
-      "usecase": "Use it to orchestrate code plus CAD, circuits or music agents from one board with per-craft harness.json definitions.",
-      "returning": false
-    },
-    {
-      "id": "nvidia-openshell-0-1-brings-kernel-policy-and-credential-brokering-to-any-agent-2026-09-30",
-      "title": "NVIDIA OpenShell 0.1 brings kernel policy and credential brokering to any agent",
-      "authors": "NVIDIA",
-      "source": "NVIDIA Technical Blog",
-      "url": "https://developer.nvidia.com/blog/add-runtime-controls-to-ai-agents-with-nvidia-openshell/",
-      "type": "release",
-      "dateAdded": "2026-09-30",
-      "summary": "OpenShell 0.1.0 ships stable isolation primitives, gateway/supervisor/sandbox components and formal policy analysis so existing agents gain enforceable filesystem, network and process controls without rewrites. Credentials stay outside the workload and changes can be verified before apply.",
-      "tags": [
-        "runtime",
-        "policy",
-        "security",
-        "release"
-      ]
-    },
-    {
-      "id": "show-hn-relay-harness-recovers-and-verifies-coding-agent-work-in-fresh-sandboxes-2026-09-30",
-      "title": "Show HN: Relay harness recovers and verifies coding agent work in fresh sandboxes",
-      "authors": "rsathwik07",
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=49898411",
-      "type": "article",
-      "dateAdded": "2026-09-30",
-      "summary": "Relay loops attempt-check-retry until tests pass, retaining lessons across failures and shipping human-readable PRs from isolated sandboxes. It pairs a strong planner with cheaper executors and runs fully local without accounts.",
-      "tags": [
-        "harness",
-        "verification",
-        "sandbox",
-        "show-hn"
-      ]
-    },
-    {
-      "id": "codewhale-2026-09-29",
-      "title": "CodeWhale",
-      "authors": "Hmbown",
-      "source": "GitHub",
-      "url": "https://github.com/Hmbown/CodeWhale",
-      "type": "tool",
-      "dateAdded": "2026-09-29",
-      "summary": "Open-source Rust terminal coding agent harness with TUI, multi-provider support, and community-driven loop design.",
-      "tags": [
-        "rust",
-        "tui",
-        "coding-agent",
-        "cli",
-        "harness"
-      ],
-      "usecase": "Use it to drive a fast local coding loop from the terminal when you want a systems-language harness instead of a Node TUI.",
-      "returning": false
-    },
-    {
-      "id": "qm-2026-09-29",
-      "title": "QM",
-      "authors": "yc-software",
-      "source": "GitHub",
-      "url": "https://github.com/yc-software/qm",
-      "type": "harness",
-      "dateAdded": "2026-09-29",
-      "summary": "Multiplayer organizational agent harness with per-person and per-room scopes, durable sandboxes, memory, permissions, and swappable coding runtimes.",
-      "tags": [
-        "multiplayer",
-        "org",
-        "sandbox",
-        "policy",
-        "durable"
-      ],
-      "usecase": "Use it to give a team scoped agent rooms with Postgres-backed sessions and policy-controlled sandboxes.",
-      "returning": false
-    },
-    {
-      "id": "agent-eval-harness-2026-09-29",
-      "title": "Agent Eval Harness",
-      "authors": "sn0bored",
-      "source": "GitHub",
-      "url": "https://github.com/sn0bored/agent-eval-harness",
-      "type": "harness",
-      "dateAdded": "2026-09-29",
-      "summary": "Vendor-neutral regression harness for agents and LLM-as-judge workflows with JSONL cases, deterministic graders, and CI fail-on-regress.",
-      "tags": [
-        "evals",
-        "regression",
-        "llm-as-judge",
-        "ci",
-        "vendor-neutral"
-      ],
-      "usecase": "Use it to version conversation cases and fail CI when an agent policy or tool-selection drifts.",
-      "returning": false
-    },
-    {
-      "id": "rlmagents-2026-09-29",
-      "title": "RLMAgents",
-      "authors": "Hmbown",
-      "source": "GitHub",
-      "url": "https://github.com/Hmbown/rlmagents",
-      "type": "harness",
-      "dateAdded": "2026-09-29",
-      "summary": "Recursive Language Model style agent harness built on Deep Agents with persistent REPL control and practical tooling.",
-      "tags": [
-        "rlm",
-        "recursive",
-        "deepagents",
-        "harness",
-        "python"
-      ],
-      "usecase": "Use it to treat prompts and subagents as programmatic variables inside a recursive coding loop.",
-      "returning": false
-    },
-    {
-      "id": "agentos-framerslab-2026-09-29",
-      "title": "AgentOS (framerslab)",
-      "authors": "framerslab",
-      "source": "GitHub",
-      "url": "https://github.com/framerslab/agentos",
-      "type": "harness",
-      "dateAdded": "2026-09-29",
-      "summary": "TypeScript agent framework with cognitive memory, runtime tool forging, multi-agent orchestration, and strong LongMemEval numbers.",
-      "tags": [
-        "typescript",
-        "memory",
-        "tool-forging",
-        "multi-agent",
-        "framework"
-      ],
-      "usecase": "Use it to build agents that remember across sessions and forge their own tools under multi-provider dispatch.",
-      "returning": false
-    },
-    {
-      "id": "openshell-deepagent-2026-09-29",
-      "title": "openshell-deepagent",
-      "authors": "LangChain + NVIDIA",
-      "source": "GitHub",
-      "url": "https://github.com/langchain-ai/openshell-deepagent",
-      "type": "repo",
-      "dateAdded": "2026-09-29",
-      "summary": "Coding agent that runs inside NVIDIA OpenShell policy sandbox, orchestrated by Deep Agents and Nemotron.",
-      "tags": [
-        "openshell",
-        "nvidia",
-        "policy",
-        "deepagents",
-        "on-prem"
-      ],
-      "usecase": "Use it to execute agent-written code under external filesystem and network policies without cloud sandboxes.",
       "returning": false
     }
   ]
