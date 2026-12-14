@@ -1,7 +1,201 @@
 {
-  "lastUpdated": "2026-12-13",
-  "count": 742,
+  "lastUpdated": "2026-12-14",
+  "count": 748,
   "tools": [
+    {
+      "slug": "microvm",
+      "title": "AerolVM",
+      "authors": "aerol-ai",
+      "source": "GitHub",
+      "url": "https://github.com/aerol-ai/microvm",
+      "type": "harness",
+      "summary": "Single-binary self-hosted sandbox platform supporting containerd, gVisor, Firecracker, WASM, and V8 with cluster Raft and public URL routing.",
+      "usecase": "Use it to pick isolation strength per agent workload on your own Linux hosts without a vendor control plane.",
+      "tags": [
+        "multi-runtime",
+        "self-hosted",
+        "cluster",
+        "egress-control"
+      ],
+      "firstSeen": "2026-09-25",
+      "lastSeen": "2026-12-14",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-barn",
+      "title": "Agent Barn",
+      "authors": "aai-labs",
+      "source": "GitHub",
+      "url": "https://github.com/aai-labs/agent-barn",
+      "type": "harness",
+      "summary": "Self-hosted Kubernetes control plane for chat-connected agents with per-agent virtual keys, spend attribution, roles, skills, and audit trails.",
+      "usecase": "Use it to operate OpenClaw or Hermes style agents in your cluster with Slack or Teams front ends and cost isolation.",
+      "tags": [
+        "kubernetes",
+        "control-plane",
+        "cost",
+        "multi-tenant",
+        "chat"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent_sandbox",
+      "title": "agent_sandbox (HPC)",
+      "authors": "katosh",
+      "source": "GitHub",
+      "url": "https://github.com/katosh/agent_sandbox",
+      "type": "tool",
+      "summary": "Kernel-bind jail with bubblewrap/Landlock profiles and Slurm-aware chaperon so agent job submissions stay sandboxed on compute nodes.",
+      "usecase": "Use it to wrap coding agents on HPC login nodes without containers while mediating sbatch and friends.",
+      "tags": [
+        "hpc",
+        "slurm",
+        "jail",
+        "credentials"
+      ],
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2026-12-14",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness-deep-dive",
+      "title": "agent-harness deep dive",
+      "authors": "alexvervloet",
+      "source": "GitHub",
+      "url": "https://github.com/alexvervloet/agent-harness-deep-dive",
+      "type": "repo",
+      "summary": "Hands-on lab that treats the harness as the configurable loop wrapper for hooks, permissions, sandboxes, checkpoints, and event streams.",
+      "usecase": "Use it to learn harness anatomy by running demos that show each failure mode a layer is meant to block.",
+      "tags": [
+        "learning",
+        "harness",
+        "lab",
+        "permissions",
+        "sandbox"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentweave-harness",
+      "title": "agentweave-harness",
+      "authors": "deploymenttheory",
+      "source": "GitHub",
+      "url": "https://github.com/deploymenttheory/agentweave-harness",
+      "type": "harness",
+      "summary": "Out-of-process adjudication wrapper for MCP servers that owns policy, audit chain, rug-pull detection, rate limits, and containment actuation.",
+      "usecase": "Use it to move policy decisions out of the MCP server process so local compromise cannot self-approve.",
+      "tags": [
+        "mcp",
+        "policy",
+        "audit",
+        "containment",
+        "adjudication"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "koto",
+      "title": "Koto",
+      "authors": "kotoVM",
+      "source": "kotovm.com",
+      "url": "https://kotovm.com/",
+      "type": "tool",
+      "summary": "Self-hosted Firecracker harness orchestrator with TUI/gRPC that runs coding agents inside offline-by-default microVMs while keys stay on the host.",
+      "usecase": "Use it to isolate Claude or Codex style sessions per domain so one client project cannot see another.",
+      "tags": [
+        "firecracker",
+        "tui",
+        "orchestrator",
+        "isolation",
+        "self-hosted"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "lightspeed-agentic-sandbox",
+      "title": "OpenShift Lightspeed Agentic Sandbox",
+      "authors": "openshift",
+      "source": "GitHub",
+      "url": "https://github.com/openshift/lightspeed-agentic-sandbox",
+      "type": "repo",
+      "summary": "Multi-provider agentic sandbox library used by OpenShift Lightspeed with batch execution paths and provider-specific agent bases.",
+      "usecase": "Use it to run platform-aware agents inside OpenShift with the same sandbox contract across providers.",
+      "tags": [
+        "openshift",
+        "sandbox",
+        "multi-provider",
+        "platform"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "serverless-runtime",
+      "title": "serverless-runtime / agent-sandbox",
+      "authors": "vivek1504",
+      "source": "GitHub",
+      "url": "https://github.com/vivek1504/serverless-runtime",
+      "type": "repo",
+      "summary": "Disposable Firecracker microVMs per agent session with snapshot cold starts near 90ms end-to-end and native MCP support.",
+      "usecase": "Use it to give each agent turn its own kernel and tear the machine down when the session ends.",
+      "tags": [
+        "firecracker",
+        "microvm",
+        "mcp",
+        "snapshot"
+      ],
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2026-12-14",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "sugar",
+      "title": "Sugar",
+      "authors": "roboticforce",
+      "source": "GitHub",
+      "url": "https://github.com/roboticforce/sugar",
+      "type": "harness",
+      "summary": "Local-first mission control board with atomic claims, leases, append-only event spine, cost attribution, and MCP memory for mixed coding harnesses.",
+      "usecase": "Use it to coordinate several harnesses on one durable task queue with live floor view and tamper-evident audit exports.",
+      "tags": [
+        "fleet",
+        "mcp",
+        "local-first",
+        "audit",
+        "mission-control"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agentgrid",
       "title": "AgentGrid",
@@ -9869,27 +10063,6 @@
       ]
     },
     {
-      "slug": "agent_sandbox",
-      "title": "agent_sandbox (HPC)",
-      "authors": "katosh",
-      "source": "GitHub",
-      "url": "https://github.com/katosh/agent_sandbox",
-      "type": "tool",
-      "summary": "Kernel-enforced credential and network jail for untrusted Linux processes with Slurm awareness and built-in agent profiles.",
-      "usecase": "Use it to wrap coding agents on HPC login nodes so sbatch and credentials stay sandboxed without containers.",
-      "tags": [
-        "hpc",
-        "slurm",
-        "jail",
-        "credentials"
-      ],
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-09-28",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "agent-sandbox-os",
       "title": "agent-sandbox-os",
       "authors": "dhanababum",
@@ -9924,27 +10097,6 @@
         "vercel-ai",
         "composable",
         "vfs"
-      ],
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-09-28",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "serverless-runtime",
-      "title": "serverless-runtime / agent-sandbox",
-      "authors": "vivek1504",
-      "source": "GitHub",
-      "url": "https://github.com/vivek1504/serverless-runtime",
-      "type": "repo",
-      "summary": "Firecracker microVM sandboxing for AI agents with millisecond boots from snapshots, full network, and native MCP support.",
-      "usecase": "Use it to give each agent session a dedicated hardware-isolated Linux machine that restores in under 100 ms end-to-end.",
-      "tags": [
-        "firecracker",
-        "microvm",
-        "mcp",
-        "snapshot"
       ],
       "firstSeen": "2026-09-28",
       "lastSeen": "2026-09-28",
@@ -10073,27 +10225,6 @@
       ],
       "firstSeen": "2026-09-26",
       "lastSeen": "2026-09-26",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "microvm",
-      "title": "AerolVM",
-      "authors": "aerol-ai",
-      "source": "GitHub",
-      "url": "https://github.com/aerol-ai/microvm",
-      "type": "harness",
-      "summary": "Single-binary self-hosted sandbox platform supporting containerd, gVisor, Firecracker, WASM and V8 isolates with Raft clustering.",
-      "usecase": "Use it to stand up multi-runtime agent sandboxes on one Linux host or a HA cluster with E2B and Daytona API facades.",
-      "tags": [
-        "multi-runtime",
-        "self-hosted",
-        "cluster",
-        "egress-control"
-      ],
-      "firstSeen": "2026-09-25",
-      "lastSeen": "2026-09-25",
       "algorithms": [
         "digest"
       ]

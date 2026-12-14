@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "issues": [
+    {
+      "date": "2026-12-14",
+      "title": "MicroVM sandboxes and self-hosted fleet control planes take the agent loop off the host",
+      "blurb": "Today's clone-and-run stack favors hardware-isolated runtimes, Kubernetes sandbox CRDs, and local-first mission control layers. Power users get durable sessions, warm pools, and policy boundaries without trusting the laptop kernel or a closed IDE."
+    },
     {
       "date": "2026-12-13",
       "title": "Local microVMs and open harness control planes outpace closed loops",
@@ -330,14 +335,212 @@
       "date": "2026-10-01",
       "title": "MicroVM isolation and local harnesses power users wire under agents",
       "blurb": "Today's tools favor cloneable microVM sandboxes, Kubernetes control planes, and self-hosted runtimes that sit beneath coding agents. They prioritize hardware isolation, universal session APIs, and recoverable loops over branded IDEs."
-    },
-    {
-      "date": "2026-09-30",
-      "title": "MicroVM sandboxes and policy runtimes that own the agent loop",
-      "blurb": "Power users get cloneable isolation layers, Rust harnesses, and control planes that sit under any coding agent. The through-line is hardware-level or kernel policy boundaries plus durable session contracts you can actually wire into your own loops."
     }
   ],
   "items": [
+    {
+      "id": "sugar-2026-12-14",
+      "title": "Sugar",
+      "authors": "roboticforce",
+      "source": "GitHub",
+      "url": "https://github.com/roboticforce/sugar",
+      "type": "harness",
+      "dateAdded": "2026-12-14",
+      "summary": "Local-first mission control board with atomic claims, leases, append-only event spine, cost attribution, and MCP memory for mixed coding harnesses.",
+      "tags": [
+        "fleet",
+        "mcp",
+        "local-first",
+        "audit",
+        "mission-control"
+      ],
+      "usecase": "Use it to coordinate several harnesses on one durable task queue with live floor view and tamper-evident audit exports.",
+      "returning": false
+    },
+    {
+      "id": "agent-barn-2026-12-14",
+      "title": "Agent Barn",
+      "authors": "aai-labs",
+      "source": "GitHub",
+      "url": "https://github.com/aai-labs/agent-barn",
+      "type": "harness",
+      "dateAdded": "2026-12-14",
+      "summary": "Self-hosted Kubernetes control plane for chat-connected agents with per-agent virtual keys, spend attribution, roles, skills, and audit trails.",
+      "tags": [
+        "kubernetes",
+        "control-plane",
+        "cost",
+        "multi-tenant",
+        "chat"
+      ],
+      "usecase": "Use it to operate OpenClaw or Hermes style agents in your cluster with Slack or Teams front ends and cost isolation.",
+      "returning": false
+    },
+    {
+      "id": "aerolvm-2026-12-14",
+      "title": "AerolVM",
+      "authors": "aerol-ai",
+      "source": "GitHub",
+      "url": "https://github.com/aerol-ai/microvm",
+      "type": "tool",
+      "dateAdded": "2026-12-14",
+      "summary": "Single-binary self-hosted sandbox platform supporting containerd, gVisor, Firecracker, WASM, and V8 with cluster Raft and public URL routing.",
+      "tags": [
+        "sandboxd",
+        "firecracker",
+        "gvisor",
+        "wasm",
+        "cluster"
+      ],
+      "usecase": "Use it to pick isolation strength per agent workload on your own Linux hosts without a vendor control plane.",
+      "returning": false
+    },
+    {
+      "id": "agentweave-harness-2026-12-14",
+      "title": "agentweave-harness",
+      "authors": "deploymenttheory",
+      "source": "GitHub",
+      "url": "https://github.com/deploymenttheory/agentweave-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-14",
+      "summary": "Out-of-process adjudication wrapper for MCP servers that owns policy, audit chain, rug-pull detection, rate limits, and containment actuation.",
+      "tags": [
+        "mcp",
+        "policy",
+        "audit",
+        "containment",
+        "adjudication"
+      ],
+      "usecase": "Use it to move policy decisions out of the MCP server process so local compromise cannot self-approve.",
+      "returning": false
+    },
+    {
+      "id": "agent-sandbox-hpc-2026-12-14",
+      "title": "agent_sandbox (HPC)",
+      "authors": "katosh",
+      "source": "GitHub",
+      "url": "https://github.com/katosh/agent_sandbox",
+      "type": "tool",
+      "dateAdded": "2026-12-14",
+      "summary": "Kernel-bind jail with bubblewrap/Landlock profiles and Slurm-aware chaperon so agent job submissions stay sandboxed on compute nodes.",
+      "tags": [
+        "hpc",
+        "slurm",
+        "bubblewrap",
+        "process-jail",
+        "profiles"
+      ],
+      "usecase": "Use it to wrap coding agents on HPC login nodes without containers while mediating sbatch and friends.",
+      "returning": false
+    },
+    {
+      "id": "koto-2026-12-14",
+      "title": "Koto",
+      "authors": "kotoVM",
+      "source": "kotovm.com",
+      "url": "https://kotovm.com/",
+      "type": "tool",
+      "dateAdded": "2026-12-14",
+      "summary": "Self-hosted Firecracker harness orchestrator with TUI/gRPC that runs coding agents inside offline-by-default microVMs while keys stay on the host.",
+      "tags": [
+        "firecracker",
+        "tui",
+        "orchestrator",
+        "isolation",
+        "self-hosted"
+      ],
+      "usecase": "Use it to isolate Claude or Codex style sessions per domain so one client project cannot see another.",
+      "returning": false
+    },
+    {
+      "id": "firecracker-agent-sandbox-2026-12-14",
+      "title": "Firecracker Agent Sandbox",
+      "authors": "vivek1504",
+      "source": "GitHub",
+      "url": "https://github.com/vivek1504/serverless-runtime",
+      "type": "repo",
+      "dateAdded": "2026-12-14",
+      "summary": "Disposable Firecracker microVMs per agent session with snapshot cold starts near 90ms end-to-end and native MCP support.",
+      "tags": [
+        "firecracker",
+        "mcp",
+        "cold-start",
+        "snapshot",
+        "isolation"
+      ],
+      "usecase": "Use it to give each agent turn its own kernel and tear the machine down when the session ends.",
+      "returning": false
+    },
+    {
+      "id": "openshift-lightspeed-agentic-sandbox-2026-12-14",
+      "title": "OpenShift Lightspeed Agentic Sandbox",
+      "authors": "openshift",
+      "source": "GitHub",
+      "url": "https://github.com/openshift/lightspeed-agentic-sandbox",
+      "type": "repo",
+      "dateAdded": "2026-12-14",
+      "summary": "Multi-provider agentic sandbox library used by OpenShift Lightspeed with batch execution paths and provider-specific agent bases.",
+      "tags": [
+        "openshift",
+        "sandbox",
+        "multi-provider",
+        "platform"
+      ],
+      "usecase": "Use it to run platform-aware agents inside OpenShift with the same sandbox contract across providers.",
+      "returning": false
+    },
+    {
+      "id": "agent-harness-deep-dive-2026-12-14",
+      "title": "agent-harness deep dive",
+      "authors": "alexvervloet",
+      "source": "GitHub",
+      "url": "https://github.com/alexvervloet/agent-harness-deep-dive",
+      "type": "repo",
+      "dateAdded": "2026-12-14",
+      "summary": "Hands-on lab that treats the harness as the configurable loop wrapper for hooks, permissions, sandboxes, checkpoints, and event streams.",
+      "tags": [
+        "learning",
+        "harness",
+        "lab",
+        "permissions",
+        "sandbox"
+      ],
+      "usecase": "Use it to learn harness anatomy by running demos that show each failure mode a layer is meant to block.",
+      "returning": false
+    },
+    {
+      "id": "agent-sandbox-v1-0-13-for-kubernetes-2026-12-14",
+      "title": "Agent Sandbox v1.0.13 for Kubernetes",
+      "authors": "kubernetes-sigs",
+      "source": "GitHub Releases",
+      "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/latest",
+      "type": "release",
+      "dateAdded": "2026-12-14",
+      "summary": "Persistent PodScheduled and Finished conditions, stronger claim reconciliation, sandbox-router validation, and expanded Go/Python/TypeScript SDK process metrics. Harbor eval integration plus Claude and OpenAI managed-agent bridge examples ship in the same cut.",
+      "tags": [
+        "kubernetes",
+        "agent-sandbox",
+        "sdk",
+        "warm-pool"
+      ]
+    },
+    {
+      "id": "ai-agent-sandboxes-that-stay-inside-your-cloud-account-2026-12-14",
+      "title": "AI agent sandboxes that stay inside your cloud account",
+      "authors": "Jerimiah Owens",
+      "source": "Control Plane Blog",
+      "url": "https://controlplane.com/blog/post/ai-agent-sandboxes-control-plane",
+      "type": "article",
+      "dateAdded": "2026-12-14",
+      "summary": "Argues that agent code should run as microVM workloads in the customer cloud with sealed workspaces, identity-scoped workers, and the same network rules as apps. Shared machines never share tokens or network namespaces, so stealable keys are not left inside the guest.",
+      "tags": [
+        "sandbox",
+        "microvm",
+        "identity",
+        "egress",
+        "self-hosted"
+      ]
+    },
     {
       "id": "smolvm-2026-12-13",
       "title": "smolvm",
@@ -10594,198 +10797,6 @@
         "history"
       ],
       "usecase": "Use it to give agents persistent recall of prior Claude Code, Codex or Cursor sessions through MCP.",
-      "returning": false
-    },
-    {
-      "id": "gentle-ai-2026-10-01",
-      "title": "gentle-ai",
-      "authors": "Gentleman-Programming",
-      "source": "GitHub",
-      "url": "https://github.com/Gentleman-Programming/gentle-ai",
-      "type": "tool",
-      "dateAdded": "2026-10-01",
-      "summary": "Configuration layer that standardizes persistent memory and tooling across the coding agents you already run.",
-      "tags": [
-        "config",
-        "multi-harness",
-        "memory"
-      ],
-      "usecase": "Use it to apply shared memory and setup patterns to Claude Code, Cursor, OpenCode, Codex and Pi in one place.",
-      "returning": false
-    },
-    {
-      "id": "trpc-agent-go-2026-10-01",
-      "title": "trpc-agent-go",
-      "authors": "trpc-group",
-      "source": "GitHub",
-      "url": "https://github.com/trpc-group/trpc-agent-go",
-      "type": "repo",
-      "dateAdded": "2026-10-01",
-      "summary": "Go framework for production agent systems featuring graph workflows, tools, memory, A2A, MCP, eval and observability.",
-      "tags": [
-        "go",
-        "framework",
-        "multi-agent",
-        "mcp"
-      ],
-      "usecase": "Use it to build multi-agent systems in Go with full production primitives for workflows and evaluation.",
-      "returning": false
-    },
-    {
-      "id": "show-hn-autobox-make-your-agents-sandbox-themselves-2026-10-01",
-      "title": "Show HN: Autobox – Make your agents sandbox themselves",
-      "authors": "freakynit",
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=49920001",
-      "type": "article",
-      "dateAdded": "2026-10-01",
-      "summary": "Autobox targets Mac users who skip full sandboxes by attaching permissions to every tool call and using clonefile for instant writable repo copies that sync back only after verification. Isolation becomes the default path with V8 and seatbelt layers instead of requiring separate setup.",
-      "tags": [
-        "sandbox",
-        "macos",
-        "show-hn"
-      ]
-    },
-    {
-      "id": "show-hn-agentrun-dsl-to-turn-agents-into-workflows-2026-10-01",
-      "title": "Show HN: AgentRun – DSL to turn agents into workflows",
-      "authors": "miguelrios",
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=49821438",
-      "type": "release",
-      "dateAdded": "2026-10-01",
-      "summary": "AgentRun open-sources a DSL that extracts repeatable agent work into inspectable workflows mixing tool calls, code nodes, Jev decisions and full agent steps. Traces become reusable pipelines that keep budgets and permissions under application control.",
-      "tags": [
-        "dsl",
-        "workflow",
-        "release",
-        "show-hn"
-      ]
-    },
-    {
-      "id": "arcbox-2026-09-30",
-      "title": "ArcBox",
-      "authors": "arcboxlabs",
-      "source": "GitHub",
-      "url": "https://github.com/arcboxlabs/arcbox",
-      "type": "tool",
-      "dateAdded": "2026-09-30",
-      "summary": "Pure-Rust macOS runtime offering Docker drop-in, nested Firecracker sandboxes for agents, full Linux/macOS VMs, and sub-200ms boots.",
-      "tags": [
-        "microvm",
-        "sandbox",
-        "macos",
-        "rust"
-      ],
-      "usecase": "Use it to run coding agents inside disposable microVMs on Apple Silicon with the same API as cloud sandboxes.",
-      "returning": false
-    },
-    {
-      "id": "openshell-2026-09-30",
-      "title": "OpenShell",
-      "authors": "NVIDIA",
-      "source": "GitHub",
-      "url": "https://github.com/NVIDIA/OpenShell",
-      "type": "tool",
-      "dateAdded": "2026-09-30",
-      "summary": "Policy-governed runtime that instruments kernel access, enforces filesystem/network/process rules and keeps credentials outside agent sandboxes.",
-      "tags": [
-        "runtime",
-        "policy",
-        "sandbox",
-        "security"
-      ],
-      "usecase": "Use it to wrap any coding agent in declarative allow/deny policies with formal verification before applying changes.",
-      "returning": false
-    },
-    {
-      "id": "frontieragent-2026-09-30",
-      "title": "FrontierAgent",
-      "authors": "ApodexAI",
-      "source": "GitHub",
-      "url": "https://github.com/ApodexAI/FrontierAgent",
-      "type": "tool",
-      "dateAdded": "2026-09-30",
-      "summary": "Open-source agent runtime and TUI with native ReAct and Agent Team modes, task-scoped sandboxes and separate eval harness.",
-      "tags": [
-        "tui",
-        "multi-agent",
-        "sandbox",
-        "eval"
-      ],
-      "usecase": "Use it to run long-horizon research or coding workflows with parallel sub-agents and fail-closed file/shell isolation.",
-      "returning": false
-    },
-    {
-      "id": "agentplane-2026-09-30",
-      "title": "Agentplane",
-      "authors": "basilisk-labs",
-      "source": "GitHub",
-      "url": "https://github.com/basilisk-labs/agentplane",
-      "type": "harness",
-      "dateAdded": "2026-09-30",
-      "summary": "Git-native control plane that keeps authority, plans, verification and evidence in the repo while agents do the judgment work.",
-      "tags": [
-        "control-plane",
-        "git",
-        "verification",
-        "cli"
-      ],
-      "usecase": "Use it to bound coding-agent authority, advance lifecycle state and produce reviewable PR evidence without hiding state.",
-      "returning": false
-    },
-    {
-      "id": "cleanroom-2026-09-30",
-      "title": "Cleanroom",
-      "authors": "buildkite",
-      "source": "GitHub",
-      "url": "https://github.com/buildkite/cleanroom",
-      "type": "tool",
-      "dateAdded": "2026-09-30",
-      "summary": "Policy-to-microVM compiler that bakes warm spores with deps installed, provenance and deny-by-default network for repo workloads.",
-      "tags": [
-        "microvm",
-        "policy",
-        "ci",
-        "snapshot"
-      ],
-      "usecase": "Use it to turn cleanroom.yaml into reproducible agent sandboxes that fork from hot snapshots for CI or local runs.",
-      "returning": false
-    },
-    {
-      "id": "vetto-2026-09-30",
-      "title": "Vetto",
-      "authors": "shleder",
-      "source": "GitHub",
-      "url": "https://github.com/shleder/vetto",
-      "type": "tool",
-      "dateAdded": "2026-09-30",
-      "summary": "Daemon-less rootless kernel sandbox that injects immutable boundaries between fork and execve with sub-4ms latency for coding CLIs.",
-      "tags": [
-        "kernel",
-        "sandbox",
-        "landlock",
-        "cli"
-      ],
-      "usecase": "Use it to shim Claude Code, Codex or Aider so every spawn is Landlock/cgroup constrained without Docker overhead.",
-      "returning": false
-    },
-    {
-      "id": "forkd-2026-09-30",
-      "title": "forkd",
-      "authors": "deeplethe",
-      "source": "GitHub",
-      "url": "https://github.com/deeplethe/forkd",
-      "type": "repo",
-      "dateAdded": "2026-09-30",
-      "summary": "KVM microVM fork engine that spawns 100 CoW children from a warm parent in ~100ms for agent tree search or RL.",
-      "tags": [
-        "microvm",
-        "fork",
-        "kvm",
-        "snapshot"
-      ],
-      "usecase": "Use it to branch live agent environments for parallel exploration without cold boots or full image reloads.",
       "returning": false
     }
   ]
