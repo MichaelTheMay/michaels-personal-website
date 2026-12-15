@@ -1,7 +1,132 @@
 {
-  "lastUpdated": "2026-12-14",
-  "count": 748,
+  "lastUpdated": "2026-12-15",
+  "count": 752,
   "tools": [
+    {
+      "slug": "agent-fault-harness",
+      "title": "agent-fault-harness",
+      "authors": "TommyTranX",
+      "source": "GitHub",
+      "url": "https://github.com/TommyTranX/agent-fault-harness",
+      "type": "harness",
+      "summary": "Reproducible experiment harness that injects transient, hang, and malformed faults at the tool boundary and measures recovery patterns.",
+      "usecase": "Use it to quantify retries, timeouts, and circuit breakers on a fixed corpus of open-source READMEs.",
+      "tags": [
+        "fault-injection",
+        "reliability",
+        "eval",
+        "stdlib"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness",
+      "title": "agent-harness",
+      "authors": "jorj-pineda",
+      "source": "GitHub",
+      "url": "https://github.com/jorj-pineda/agent-harness",
+      "type": "tool",
+      "summary": "Local-first, pluggable-provider coding harness for senior-level tasks with inspection-only mode, bounded edits, and run recovery.",
+      "usecase": "Use it to drive Ollama or OpenAI-compatible models on a repo with full tool-call and diff review.",
+      "tags": [
+        "local-first",
+        "coding",
+        "pluggable"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "failclosed",
+      "title": "failclosed",
+      "authors": "OrionArchitekton",
+      "source": "GitHub",
+      "url": "https://github.com/OrionArchitekton/failclosed",
+      "type": "tool",
+      "summary": "Fail-closed merge admission control that refuses to trust an LLM reviewer verdict unless the output parses cleanly.",
+      "usecase": "Use it to gate agent-written PRs so unparseable or schema-invalid reviews never report MERGE_READY.",
+      "tags": [
+        "fail-closed",
+        "governance",
+        "merge",
+        "review"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "jcode",
+      "title": "jcode",
+      "authors": "1jehuang",
+      "source": "GitHub",
+      "url": "https://github.com/1jehuang/jcode",
+      "type": "tool",
+      "summary": "High-performance Rust coding-agent harness built for heavy multi-agent workflows with extremely low RAM per extra session.",
+      "usecase": "Use it to spawn dozens of coordinated agents on one repo with swarm messaging and sub-20 ms time-to-first-input.",
+      "tags": [
+        "rust",
+        "harness",
+        "swarm",
+        "memory"
+      ],
+      "firstSeen": "2026-09-06",
+      "lastSeen": "2026-12-15",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness",
+      "title": "Latentic agent-harness",
+      "authors": "getlatentic",
+      "source": "GitHub",
+      "url": "https://github.com/getlatentic/agent-harness",
+      "type": "harness",
+      "summary": "Rust trait and normalized event stream that drives existing coding-agent CLIs programmatically without scraping terminals.",
+      "usecase": "Use it to embed Claude Code, Codex, or OpenCode runs inside your own Rust orchestration loop.",
+      "tags": [
+        "rust",
+        "cli-stream",
+        "programmatic",
+        "event-stream"
+      ],
+      "firstSeen": "2026-09-11",
+      "lastSeen": "2026-12-15",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "tensorlake",
+      "title": "Tensorlake",
+      "authors": "tensorlakeai",
+      "source": "GitHub",
+      "url": "https://github.com/tensorlakeai/tensorlake",
+      "type": "harness",
+      "summary": "Serverless microVM sandbox runtime with near-SSD filesystem I/O, snapshots, cloning, and auto suspend/resume for agent workloads.",
+      "usecase": "Use it to give coding agents durable isolated computers that scale to millions of sandboxes and wake with full state.",
+      "tags": [
+        "microvm",
+        "sandbox",
+        "serverless",
+        "firecracker"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "microvm",
       "title": "AerolVM",
@@ -13287,27 +13412,6 @@
       ]
     },
     {
-      "slug": "agent-harness",
-      "title": "Latentic agent-harness",
-      "authors": "getlatentic",
-      "source": "GitHub",
-      "url": "https://github.com/getlatentic/agent-harness",
-      "type": "harness",
-      "summary": "Rust crate that drives existing agent CLIs programmatically through one Harness trait and a normalized event stream.",
-      "usecase": "Use it to embed Claude Code, Codex, or OpenAI-compatible agents in your own process without scraping terminals.",
-      "tags": [
-        "rust",
-        "cli-stream",
-        "programmatic",
-        "event-stream"
-      ],
-      "firstSeen": "2026-09-11",
-      "lastSeen": "2026-09-11",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "maskshift",
       "title": "MaskShift",
       "authors": "nafeeur",
@@ -14570,27 +14674,6 @@
         "verify",
         "mcp",
         "cli"
-      ],
-      "firstSeen": "2026-09-06",
-      "lastSeen": "2026-09-06",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "jcode",
-      "title": "jcode",
-      "authors": "1jehuang",
-      "source": "GitHub",
-      "url": "https://github.com/1jehuang/jcode",
-      "type": "tool",
-      "summary": "High-performance Rust coding agent harness optimized for low RAM, fast boot, semantic memory graphs, side panels, and native swarm collaboration across sessions.",
-      "usecase": "Use it to run dozens of parallel coding sessions on limited hardware with automatic conflict notification and memory recall.",
-      "tags": [
-        "rust",
-        "harness",
-        "swarm",
-        "memory"
       ],
       "firstSeen": "2026-09-06",
       "lastSeen": "2026-09-06",
