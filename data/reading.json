@@ -3,8 +3,8 @@
   "issues": [
     {
       "date": "2026-12-16",
-      "title": "MicroVM sandboxes and clone-ready harnesses that outrun closed loops",
-      "blurb": "Today's picks center on local-first microVMs, self-hosted control planes, and observability-driven harness evolution. Power users get clone-and-run isolation, durable sessions, and meta-loops they can wire without vendor lock-in."
+      "title": "Durable sandboxes and self-evolving harnesses power users actually clone",
+      "blurb": "Today's list favors clone-and-run control planes, kernel-adjacent isolation, Rust and systems runtimes, and harnesses that evolve or harden themselves. The through-line is infrastructure under the agent loop, not another chat IDE."
     },
     {
       "date": "2026-12-15",
@@ -325,19 +325,291 @@
       "date": "2026-10-06",
       "title": "MicroVM isolation layers that let power users own the agent loop",
       "blurb": "Today's picks center on cloneable microVM runtimes, Rust and Python harness SDKs, and minimal coding agents that power users can wire into custom eval and control loops without closed IDEs. Fresh sandboxes and self-hosted control planes dominate over brand-name terminals."
-    },
-    {
-      "date": "2026-10-04",
-      "title": "Self-hostable microVM sandboxes and declarative control planes",
-      "blurb": "Power users are cloning KVM and Firecracker runtimes, Kubernetes CRD orchestrators, and meta-harnesses that treat isolation and policy as first-class infrastructure. The leverage is in warm pools, pod-per-session boundaries, and sandbox-as-tool patterns rather than another chat IDE."
-    },
-    {
-      "date": "2026-10-03",
-      "title": "Daemonless sandboxes and universal control planes for coding agents",
-      "blurb": "Today's picks center on clone-and-run isolation layers, Rust and plugin harnesses, and HTTP adapters that let power users wire any model loop into real execution without household IDEs. Fresh sandboxes and orchestration runtimes dominate, emphasizing kernel boundaries, session normalization, and remote control over brand-name chatbots."
     }
   ],
   "items": [
+    {
+      "id": "everruns-2026-12-16",
+      "title": "Everruns",
+      "authors": "Mykhailo Chalyi and contributors",
+      "source": "GitHub",
+      "url": "https://github.com/everruns/everruns",
+      "type": "harness",
+      "dateAdded": "2026-12-16",
+      "summary": "Open-source Rust framework and durable agent platform with control plane, agentd data plane, rooms, and multi-channel delivery.",
+      "tags": [
+        "rust",
+        "durable-execution",
+        "control-plane",
+        "self-hosted"
+      ],
+      "usecase": "Use it to embed durable agent loops in Rust or self-host a multi-tenant platform that survives process kills mid-run.",
+      "returning": false
+    },
+    {
+      "id": "bashkit-2026-12-16",
+      "title": "Bashkit",
+      "authors": "everruns",
+      "source": "GitHub",
+      "url": "https://github.com/everruns/bashkit",
+      "type": "repo",
+      "dateAdded": "2026-12-16",
+      "summary": "In-process virtual Bash interpreter and filesystem sandbox for multi-tenant agent environments, written in Rust with strong default denial.",
+      "tags": [
+        "sandbox",
+        "bash",
+        "wasm-adjacent",
+        "rust"
+      ],
+      "usecase": "Use it to give agents a POSIX shell without spawning host processes or granting real FS or network by default.",
+      "returning": false
+    },
+    {
+      "id": "dropshelf-2026-12-16",
+      "title": "Dropshelf",
+      "authors": "dropshelf",
+      "source": "GitHub",
+      "url": "https://github.com/dropshelf/dropshelf",
+      "type": "tool",
+      "dateAdded": "2026-12-16",
+      "summary": "Self-hosted artifact shelf for agent outputs (dashboards, reports, prototypes) decoupled from any single harness or model vendor.",
+      "tags": [
+        "artifacts",
+        "mcp",
+        "self-hosted",
+        "vendor-neutral"
+      ],
+      "usecase": "Use it to let any MCP or CLI agent publish and run artifacts on your own Postgres and object storage.",
+      "returning": false
+    },
+    {
+      "id": "podyard-2026-12-16",
+      "title": "Podyard",
+      "authors": "Podyard",
+      "source": "Podyard",
+      "url": "https://podyard.dev/",
+      "type": "tool",
+      "dateAdded": "2026-12-16",
+      "summary": "Hosted millisecond sandboxes for agents built on V8 isolates with snapshot, fork, replay, and default-deny networking.",
+      "tags": [
+        "sandbox",
+        "v8-isolate",
+        "fork",
+        "replay"
+      ],
+      "usecase": "Use it to spin many short-lived pods for untrusted code with tape replay when you need sub-container start times.",
+      "returning": false
+    },
+    {
+      "id": "albatross-2026-12-16",
+      "title": "Albatross",
+      "authors": "morganlinton",
+      "source": "GitHub",
+      "url": "https://github.com/morganlinton/Albatross",
+      "type": "tool",
+      "dateAdded": "2026-12-16",
+      "summary": "Terminal-first open coding agent with transparent multi-model routing across local (Ollama, MLX, llama.cpp) and cloud providers.",
+      "tags": [
+        "tui",
+        "multi-model",
+        "local-llm",
+        "coding-agent"
+      ],
+      "usecase": "Use it to drive long /auto goals with budget and deadline controls while keeping routing decisions inspectable.",
+      "returning": false
+    },
+    {
+      "id": "shoreguard-2026-12-16",
+      "title": "ShoreGuard",
+      "authors": "FloHofstetter",
+      "source": "GitHub",
+      "url": "https://github.com/FloHofstetter/shoreguard",
+      "type": "harness",
+      "dateAdded": "2026-12-16",
+      "summary": "Open-source control plane for NVIDIA OpenShell covering sandbox fleets, inference routing, policies, UI, API, and Terraform.",
+      "tags": [
+        "control-plane",
+        "openshell",
+        "policy",
+        "ops"
+      ],
+      "usecase": "Use it to manage OpenShell sandboxes and security policies from a web UI or infrastructure-as-code instead of CLI only.",
+      "returning": false
+    },
+    {
+      "id": "pie-2026-12-16",
+      "title": "pie",
+      "authors": "c4pt0r",
+      "source": "GitHub",
+      "url": "https://github.com/c4pt0r/pie",
+      "type": "tool",
+      "dateAdded": "2026-12-16",
+      "summary": "Rust port of the pi coding-agent harness with sessions, skills, MCP, slash commands, and stateful Loops plus triage inbox.",
+      "tags": [
+        "rust",
+        "coding-agent",
+        "mcp",
+        "cron"
+      ],
+      "usecase": "Use it as a local terminal coding runtime when you want a systems-language rewrite of a pi-style loop.",
+      "returning": false
+    },
+    {
+      "id": "agentcrew-2026-12-16",
+      "title": "AgentCrew",
+      "authors": "YYHDBL",
+      "source": "GitHub",
+      "url": "https://github.com/YYHDBL/AgentCrew",
+      "type": "tool",
+      "dateAdded": "2026-12-16",
+      "summary": "Local-first desktop workspace for agents with approvals, persistent memory, scheduled tasks, and auditable execution on Apple Silicon.",
+      "tags": [
+        "desktop",
+        "approvals",
+        "memory",
+        "local-first"
+      ],
+      "usecase": "Use it to queue multi-step agent work on a Mac desktop with interruptible runs and inspectable audit trails.",
+      "returning": false
+    },
+    {
+      "id": "wakil-2026-12-16",
+      "title": "Wakil",
+      "authors": "treeol",
+      "source": "GitHub",
+      "url": "https://github.com/treeol/wakil",
+      "type": "tool",
+      "dateAdded": "2026-12-16",
+      "summary": "Multi-model terminal-native coding agent with sandboxed tool calls, background jobs, and ask-first safeguards.",
+      "tags": [
+        "terminal",
+        "go",
+        "sandbox",
+        "coding-agent"
+      ],
+      "usecase": "Use it to edit repos and run commands from a Go binary with session memory and gated shell access.",
+      "returning": false
+    },
+    {
+      "id": "hermesclaw-2026-12-16",
+      "title": "HermesClaw",
+      "authors": "TheAiSingularity",
+      "source": "GitHub",
+      "url": "https://github.com/TheAiSingularity/hermesclaw",
+      "type": "repo",
+      "dateAdded": "2026-12-16",
+      "summary": "Community stack that runs Hermes Agent inside OpenShell with hardware-enforced network, filesystem, and syscall policy.",
+      "tags": [
+        "hermes",
+        "openshell",
+        "policy",
+        "clone-and-run"
+      ],
+      "usecase": "Use it to clone a ready Hermes-plus-OpenShell profile when you need kernel-level containment around a full agent stack.",
+      "returning": false
+    },
+    {
+      "id": "fable-method-harness-2026-12-16",
+      "title": "fable-method-harness",
+      "authors": "WenyuChiou",
+      "source": "GitHub",
+      "url": "https://github.com/WenyuChiou/fable-method-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-16",
+      "summary": "Portable planning discipline harness with measured token savings, self-published losses, and fail-then-pass gates for any agent.",
+      "tags": [
+        "discipline",
+        "token-efficiency",
+        "verification",
+        "portable"
+      ],
+      "usecase": "Use it to wrap Codex or Hermes-class agents with classify-first routing and evidence gates that cut tokens on long tasks.",
+      "returning": false
+    },
+    {
+      "id": "mira-2026-12-16",
+      "title": "Mira",
+      "authors": "everruns",
+      "source": "Everruns",
+      "url": "https://everruns.com/mira/",
+      "type": "repo",
+      "dateAdded": "2026-12-16",
+      "summary": "Code-first evaluation framework in the Everruns ecosystem for scoring agent behavior across Rust, Python, and TypeScript.",
+      "tags": [
+        "evals",
+        "benchmark",
+        "multi-language",
+        "harness-adjacent"
+      ],
+      "usecase": "Use it to wire repeatable evals next to durable agent runs instead of one-off leaderboard scripts.",
+      "returning": false
+    },
+    {
+      "id": "yolop-2026-12-16",
+      "title": "Yolop",
+      "authors": "everruns",
+      "source": "Everruns",
+      "url": "https://everruns.com/yolop/",
+      "type": "tool",
+      "dateAdded": "2026-12-16",
+      "summary": "Hackable, forkable terminal coding agent built on the Everruns Rust stack for experimental harness work.",
+      "tags": [
+        "coding-agent",
+        "rust",
+        "experimental",
+        "forkable"
+      ],
+      "usecase": "Use it to fork a minimal coding agent loop you can reshape while keeping Everruns durability primitives nearby.",
+      "returning": false
+    },
+    {
+      "id": "harnessagent-v2-adds-durable-execution-2026-12-16",
+      "title": "HarnessAgent v2 adds durable execution",
+      "authors": "Vercel",
+      "source": "Vercel Changelog",
+      "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+      "type": "release",
+      "dateAdded": "2026-12-16",
+      "summary": "AI SDK HarnessAgent v2 ships native durable Worlds so agent runs recover across crashes and processes, with adapters for multiple coding harnesses plus MCP and tool-approval policies. Multitenancy keeps sessions isolated while sandboxes can resume by id.",
+      "tags": [
+        "durable-execution",
+        "vercel",
+        "ai-sdk",
+        "release"
+      ]
+    },
+    {
+      "id": "github-introduces-agent-host-protocol-for-cross-device-ai-agent-sessions-2026-12-16",
+      "title": "GitHub Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+      "authors": "Leela Kumili",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/",
+      "type": "article",
+      "dateAdded": "2026-12-16",
+      "summary": "GitHub open-sourced Agent Host Protocol so agent sessions outlive a single editor and continue across desktop, mobile, and cloud clients. The writeup covers the new harness stack built on the Copilot SDK and multi-language AHP libraries.",
+      "tags": [
+        "protocol",
+        "github",
+        "sessions",
+        "cross-device"
+      ]
+    },
+    {
+      "id": "the-thinner-the-harness-the-heavier-the-library-2026-12-16",
+      "title": "The thinner the harness, the heavier the library",
+      "authors": "Jonathan M. Berg",
+      "source": "DEV Community",
+      "url": "https://dev.to/jonathanmberg/the-thinner-the-harness-the-heavier-the-library-4lk2",
+      "type": "article",
+      "dateAdded": "2026-12-16",
+      "summary": "Essay on FreeHand-style minimal harnesses outscoring heavy tool menus on frontier models, and why shared libraries above the harness must carry skills and memory when harnesses become swappable. It argues that what compounds is the work product, not the loop shell.",
+      "tags": [
+        "essay",
+        "minimal-harness",
+        "skills",
+        "memory"
+      ]
+    },
     {
       "id": "trellis-2026-12-16",
       "title": "Trellis",
@@ -10507,279 +10779,6 @@
         "snapshots"
       ],
       "usecase": "Use it to give agents persistent interactive shells and files on hardware you control without public ports.",
-      "returning": false
-    },
-    {
-      "id": "docker-cloud-sandboxes-launch-hosted-microvms-for-coding-agents-2026-10-06",
-      "title": "Docker Cloud Sandboxes launch hosted microVMs for coding agents",
-      "authors": "Docker",
-      "source": "Docker / WindowsForum",
-      "url": "https://windowsforum.com/news/docker-cloud-sandboxes-launch-hosted-microvms-for-ai-coding-agents.445887/",
-      "type": "release",
-      "dateAdded": "2026-10-06",
-      "summary": "Docker extended its local Sandboxes product to managed cloud microVMs billed by the second, letting developers move agent sessions between laptop and cloud with one command. Kits ship for multiple coding agents and enforce declared authority at launch.",
-      "tags": [
-        "docker",
-        "microvm",
-        "cloud",
-        "release"
-      ]
-    },
-    {
-      "id": "sidekernel-open-source-microvm-sandbox-for-ai-coding-agents-on-macos-2026-10-06",
-      "title": "SideKernel: open-source microVM sandbox for AI coding agents on macOS",
-      "authors": "Cagri Sarigoz",
-      "source": "BizStack",
-      "url": "https://bizstack.tech/sidekernel-open-source-microvm-sandbox-for-ai-coding-agents-on-macos/",
-      "type": "article",
-      "dateAdded": "2026-10-06",
-      "summary": "SideKernel addresses survey-found usability barriers that keep most developers from sandboxing agents on Mac. It scores high on capability tests among local microVM options designed specifically for coding-agent isolation.",
-      "tags": [
-        "macos",
-        "microvm",
-        "usability",
-        "survey"
-      ]
-    },
-    {
-      "id": "why-ai-agents-need-sandboxes-the-6-core-benefits-of-microvm-isolation-2026-10-06",
-      "title": "Why AI Agents Need Sandboxes: The 6 Core Benefits of MicroVM Isolation",
-      "authors": "Tanvir Kour",
-      "source": "Collabnix",
-      "url": "https://collabnix.com/why-ai-agents-need-sandboxes-the-6-core-benefits-of-microvm-isolation/",
-      "type": "article",
-      "dateAdded": "2026-10-06",
-      "summary": "The piece argues that production agents require hypervisor-level isolation rather than shared-kernel containers to contain blast radius. It details benefits including nested Docker, egress control and reproducible workspaces that containers cannot match.",
-      "tags": [
-        "microvm",
-        "isolation",
-        "security",
-        "benefits"
-      ]
-    },
-    {
-      "id": "microvm-0xthierry-2026-10-04",
-      "title": "microvm (0xthierry)",
-      "authors": "0xthierry",
-      "source": "GitHub",
-      "url": "https://github.com/0xthierry/microvm",
-      "type": "repo",
-      "dateAdded": "2026-10-04",
-      "summary": "Local Firecracker microVM tool for running isolated coding agents and dev workloads from Dockerfiles.",
-      "tags": [
-        "Firecracker",
-        "local",
-        "microVM",
-        "isolation"
-      ],
-      "usecase": "Use it to give any CLI coding agent a real VM boundary on your laptop with persistent disks and controlled networking.",
-      "returning": false
-    },
-    {
-      "id": "ai-agent-eval-harness-agentv-2026-10-04",
-      "title": "ai-agent-eval-harness (AgentV)",
-      "authors": "najeed",
-      "source": "GitHub",
-      "url": "https://github.com/najeed/ai-agent-eval-harness",
-      "type": "harness",
-      "dateAdded": "2026-10-04",
-      "summary": "MultiAgentOps verification OS and evaluation harness with industrial scenarios, mutation testing and tool sandbox.",
-      "tags": [
-        "eval",
-        "verification",
-        "harness",
-        "enterprise"
-      ],
-      "usecase": "Use it to verify enterprise agent workflows across thousands of industry scenarios before production.",
-      "returning": false
-    },
-    {
-      "id": "agent-sandbox-sheerwill-2026-10-04",
-      "title": "Agent Sandbox (SheerWill)",
-      "authors": "SheerWill007",
-      "source": "GitHub",
-      "url": "https://github.com/SheerWill007/Agent-Sandbox",
-      "type": "repo",
-      "dateAdded": "2026-10-04",
-      "summary": "Firecracker microVM sandbox with MCP, TypeScript SDK, jailer isolation and network namespaces.",
-      "tags": [
-        "Firecracker",
-        "MCP",
-        "microVM",
-        "self-host"
-      ],
-      "usecase": "Use it to run agent code in hardware-isolated VMs with native MCP tool surface on your infra.",
-      "returning": false
-    },
-    {
-      "id": "kagent-2026-10-04",
-      "title": "kagent",
-      "authors": "kagent-dev",
-      "source": "GitHub",
-      "url": "https://github.com/kagent-dev/kagent",
-      "type": "tool",
-      "dateAdded": "2026-10-04",
-      "summary": "Kubernetes-native agent platform with sandbox workflows, templates and group agent commands.",
-      "tags": [
-        "kubernetes",
-        "sandbox",
-        "CLI",
-        "agent"
-      ],
-      "usecase": "Use it to discover and run agents plus standalone sandboxes under one CLI on a cluster.",
-      "returning": false
-    },
-    {
-      "id": "agentos-2026-10-x-desktop-and-gateway-updates-2026-10-04",
-      "title": "AgentOS 2026.10.x desktop and gateway updates",
-      "authors": "use-agent-os",
-      "source": "GitHub Releases",
-      "url": "https://github.com/use-agent-os/agent-os/releases",
-      "type": "release",
-      "dateAdded": "2026-10-04",
-      "summary": "AgentOS shipped Run modes popovers, menu-bar gateway status, Touch ID approvals and stronger credential redaction across Mac and Windows builds. The cadence shows a local-first agent OS hardening trading and skill surfaces in daily drops.",
-      "tags": [
-        "AgentOS",
-        "desktop",
-        "release",
-        "local-first"
-      ]
-    },
-    {
-      "id": "kern-2026-10-03",
-      "title": "Kern",
-      "authors": "getkern",
-      "source": "GitHub",
-      "url": "https://github.com/getkern/kern",
-      "type": "tool",
-      "dateAdded": "2026-10-03",
-      "summary": "Daemonless rootless container runtime and sandbox that starts real OCI boxes in a few milliseconds for agent tool calls and LLM-generated code, with MCP bindings.",
-      "tags": [
-        "sandbox",
-        "container",
-        "mcp",
-        "daemonless"
-      ],
-      "usecase": "Use it to execute untrusted agent code in kernel-enforced namespaces and cgroups with zero resident memory when idle.",
-      "returning": false
-    },
-    {
-      "id": "opencode-harness-2026-10-03",
-      "title": "OpenCode Harness",
-      "authors": "samarailly51-pixel",
-      "source": "GitHub",
-      "url": "https://github.com/samarailly51-pixel/opencode-harness",
-      "type": "harness",
-      "dateAdded": "2026-10-03",
-      "summary": "Clean-room model-agnostic harness that standardizes task execution, tool calling, traces, and evaluation reports for coding agents.",
-      "tags": [
-        "clean-room",
-        "eval",
-        "harness"
-      ],
-      "usecase": "Use it to run and benchmark Claude Code-class agents across providers with consistent eval output.",
-      "returning": false
-    },
-    {
-      "id": "agentic-harness-skills-2026-10-03",
-      "title": "agentic-harness (skills)",
-      "authors": "codejunkie99",
-      "source": "GitHub",
-      "url": "https://github.com/codejunkie99/agent-harness",
-      "type": "repo",
-      "dateAdded": "2026-10-03",
-      "summary": "File-based drop-in operating system of skills and workflows for any file-aware coding agent across SaaS, CLI, MCP, and mobile.",
-      "tags": [
-        "skills",
-        "workflow",
-        "file-based"
-      ],
-      "usecase": "Use it to give Claude Code or similar agents a durable spec-to-release cycle with verification gates.",
-      "returning": false
-    },
-    {
-      "id": "ecc-2026-10-03",
-      "title": "ECC",
-      "authors": "affaan-m",
-      "source": "GitHub",
-      "url": "https://github.com/affaan-m/ECC",
-      "type": "harness",
-      "dateAdded": "2026-10-03",
-      "summary": "Cross-harness operating system of skills, rules, hooks, and MCP conventions that works across multiple coding agents.",
-      "tags": [
-        "skills",
-        "cross-harness",
-        "os"
-      ],
-      "usecase": "Use it to install a shared skill pack and control pane so Claude Code, Codex, and others share the same workflows.",
-      "returning": false
-    },
-    {
-      "id": "freestyle-2026-10-03",
-      "title": "Freestyle",
-      "authors": "Freestyle",
-      "source": "freestyle.sh",
-      "url": "https://freestyle.sh",
-      "type": "tool",
-      "dateAdded": "2026-10-03",
-      "summary": "Cloud sandboxes purpose-built for coding agents with full Linux, hardware virtualization, fast starts, and memory-level forking.",
-      "tags": [
-        "sandbox",
-        "vm",
-        "fork"
-      ],
-      "usecase": "Use it to give agents EC2-like environments that fork in under 400 ms while preserving running state.",
-      "returning": false
-    },
-    {
-      "id": "cordum-edge-2026-10-03",
-      "title": "Cordum Edge",
-      "authors": "cordum-io",
-      "source": "GitHub",
-      "url": "https://github.com/cordum-io",
-      "type": "tool",
-      "dateAdded": "2026-10-03",
-      "summary": "Local firewall and sandbox layer that contains AI coding agents with policy enforcement outside the model.",
-      "tags": [
-        "firewall",
-        "sandbox",
-        "policy"
-      ],
-      "usecase": "Use it to wrap any coding agent so destructive actions hit a local policy gate first.",
-      "returning": false
-    },
-    {
-      "id": "ponytail-2026-10-03",
-      "title": "Ponytail",
-      "authors": "DietrichGebert",
-      "source": "GitHub",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "type": "repo",
-      "dateAdded": "2026-10-03",
-      "summary": "Skill pack that forces coding agents into lazy-senior-dev mode (YAGNI, reuse, minimal code) across multiple harnesses.",
-      "tags": [
-        "skills",
-        "style",
-        "minimal"
-      ],
-      "usecase": "Use it to inject a consistent minimalism policy into DeepSeek Harness or other plugin hosts.",
-      "returning": false
-    },
-    {
-      "id": "assay-2026-10-03",
-      "title": "Assay",
-      "authors": "awss1i",
-      "source": "GitHub",
-      "url": "https://github.com/awss1i/assay",
-      "type": "tool",
-      "dateAdded": "2026-10-03",
-      "summary": "Deterministic QA CLI that drives web pages with Playwright to find self-contradictions without needing written tests or an LLM.",
-      "tags": [
-        "qa",
-        "eval",
-        "playwright"
-      ],
-      "usecase": "Use it as a post-edit stop hook inside any coding harness to catch UI bugs cheaply.",
       "returning": false
     }
   ]

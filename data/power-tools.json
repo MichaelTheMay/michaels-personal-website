@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-16",
-  "count": 759,
+  "count": 772,
   "tools": [
     {
       "slug": "agent-sandbox-platform",
@@ -16,6 +16,27 @@
         "lease",
         "kubernetes",
         "sdk"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentcrew",
+      "title": "AgentCrew",
+      "authors": "YYHDBL",
+      "source": "GitHub",
+      "url": "https://github.com/YYHDBL/AgentCrew",
+      "type": "tool",
+      "summary": "Local-first desktop workspace for agents with approvals, persistent memory, scheduled tasks, and auditable execution on Apple Silicon.",
+      "usecase": "Use it to queue multi-step agent work on a Mac desktop with interruptible runs and inspectable audit trails.",
+      "tags": [
+        "desktop",
+        "approvals",
+        "memory",
+        "local-first"
       ],
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
@@ -45,6 +66,48 @@
       ]
     },
     {
+      "slug": "albatross",
+      "title": "Albatross",
+      "authors": "morganlinton",
+      "source": "GitHub",
+      "url": "https://github.com/morganlinton/Albatross",
+      "type": "tool",
+      "summary": "Terminal-first open coding agent with transparent multi-model routing across local (Ollama, MLX, llama.cpp) and cloud providers.",
+      "usecase": "Use it to drive long /auto goals with budget and deadline controls while keeping routing decisions inspectable.",
+      "tags": [
+        "tui",
+        "multi-model",
+        "local-llm",
+        "coding-agent"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "bashkit",
+      "title": "Bashkit",
+      "authors": "everruns",
+      "source": "GitHub",
+      "url": "https://github.com/everruns/bashkit",
+      "type": "repo",
+      "summary": "In-process virtual Bash interpreter and filesystem sandbox for multi-tenant agent environments, written in Rust with strong default denial.",
+      "usecase": "Use it to give agents a POSIX shell without spawning host processes or granting real FS or network by default.",
+      "tags": [
+        "sandbox",
+        "bash",
+        "wasm-adjacent",
+        "rust"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
       "slug": "boxlite-embedded-microvm-patterns",
       "title": "BoxLite / embedded microVM patterns",
       "authors": "community / Indie Hackers refs",
@@ -57,6 +120,69 @@
         "embedded",
         "microvm",
         "cost"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "dropshelf",
+      "title": "Dropshelf",
+      "authors": "dropshelf",
+      "source": "GitHub",
+      "url": "https://github.com/dropshelf/dropshelf",
+      "type": "tool",
+      "summary": "Self-hosted artifact shelf for agent outputs (dashboards, reports, prototypes) decoupled from any single harness or model vendor.",
+      "usecase": "Use it to let any MCP or CLI agent publish and run artifacts on your own Postgres and object storage.",
+      "tags": [
+        "artifacts",
+        "mcp",
+        "self-hosted",
+        "vendor-neutral"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "everruns",
+      "title": "Everruns",
+      "authors": "Mykhailo Chalyi and contributors",
+      "source": "GitHub",
+      "url": "https://github.com/everruns/everruns",
+      "type": "harness",
+      "summary": "Open-source Rust framework and durable agent platform with control plane, agentd data plane, rooms, and multi-channel delivery.",
+      "usecase": "Use it to embed durable agent loops in Rust or self-host a multi-tenant platform that survives process kills mid-run.",
+      "tags": [
+        "rust",
+        "durable-execution",
+        "control-plane",
+        "self-hosted"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "fable-method-harness",
+      "title": "fable-method-harness",
+      "authors": "WenyuChiou",
+      "source": "GitHub",
+      "url": "https://github.com/WenyuChiou/fable-method-harness",
+      "type": "harness",
+      "summary": "Portable planning discipline harness with measured token savings, self-published losses, and fail-then-pass gates for any agent.",
+      "usecase": "Use it to wrap Codex or Hermes-class agents with classify-first routing and evidence gates that cut tokens on long tasks.",
+      "tags": [
+        "discipline",
+        "token-efficiency",
+        "verification",
+        "portable"
       ],
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
@@ -85,6 +211,27 @@
       ]
     },
     {
+      "slug": "hermesclaw",
+      "title": "HermesClaw",
+      "authors": "TheAiSingularity",
+      "source": "GitHub",
+      "url": "https://github.com/TheAiSingularity/hermesclaw",
+      "type": "repo",
+      "summary": "Community stack that runs Hermes Agent inside OpenShell with hardware-enforced network, filesystem, and syscall policy.",
+      "usecase": "Use it to clone a ready Hermes-plus-OpenShell profile when you need kernel-level containment around a full agent stack.",
+      "tags": [
+        "hermes",
+        "openshell",
+        "policy",
+        "clone-and-run"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
       "slug": "learn-claude-code",
       "title": "learn-claude-code",
       "authors": "shareAI-lab",
@@ -97,6 +244,27 @@
         "educational",
         "nano-harness",
         "bash"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "mira",
+      "title": "Mira",
+      "authors": "everruns",
+      "source": "Everruns",
+      "url": "https://everruns.com/mira/",
+      "type": "repo",
+      "summary": "Code-first evaluation framework in the Everruns ecosystem for scoring agent behavior across Rust, Python, and TypeScript.",
+      "usecase": "Use it to wire repeatable evals next to durable agent runs instead of one-off leaderboard scripts.",
+      "tags": [
+        "evals",
+        "benchmark",
+        "multi-language",
+        "harness-adjacent"
       ],
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
@@ -166,6 +334,69 @@
       ]
     },
     {
+      "slug": "pie",
+      "title": "pie",
+      "authors": "c4pt0r",
+      "source": "GitHub",
+      "url": "https://github.com/c4pt0r/pie",
+      "type": "tool",
+      "summary": "Rust port of the pi coding-agent harness with sessions, skills, MCP, slash commands, and stateful Loops plus triage inbox.",
+      "usecase": "Use it as a local terminal coding runtime when you want a systems-language rewrite of a pi-style loop.",
+      "tags": [
+        "rust",
+        "coding-agent",
+        "mcp",
+        "cron"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "podyard",
+      "title": "Podyard",
+      "authors": "Podyard",
+      "source": "Podyard",
+      "url": "https://podyard.dev/",
+      "type": "tool",
+      "summary": "Hosted millisecond sandboxes for agents built on V8 isolates with snapshot, fork, replay, and default-deny networking.",
+      "usecase": "Use it to spin many short-lived pods for untrusted code with tape replay when you need sub-container start times.",
+      "tags": [
+        "sandbox",
+        "v8-isolate",
+        "fork",
+        "replay"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "shoreguard",
+      "title": "ShoreGuard",
+      "authors": "FloHofstetter",
+      "source": "GitHub",
+      "url": "https://github.com/FloHofstetter/shoreguard",
+      "type": "harness",
+      "summary": "Open-source control plane for NVIDIA OpenShell covering sandbox fleets, inference routing, policies, UI, API, and Terraform.",
+      "usecase": "Use it to manage OpenShell sandboxes and security policies from a web UI or infrastructure-as-code instead of CLI only.",
+      "tags": [
+        "control-plane",
+        "openshell",
+        "policy",
+        "ops"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
       "slug": "trellis",
       "title": "Trellis",
       "authors": "mindfold-ai",
@@ -181,6 +412,48 @@
         "agentic-coding"
       ],
       "firstSeen": "2026-09-14",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "wakil",
+      "title": "Wakil",
+      "authors": "treeol",
+      "source": "GitHub",
+      "url": "https://github.com/treeol/wakil",
+      "type": "tool",
+      "summary": "Multi-model terminal-native coding agent with sandboxed tool calls, background jobs, and ask-first safeguards.",
+      "usecase": "Use it to edit repos and run commands from a Go binary with session memory and gated shell access.",
+      "tags": [
+        "terminal",
+        "go",
+        "sandbox",
+        "coding-agent"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "yolop",
+      "title": "Yolop",
+      "authors": "everruns",
+      "source": "Everruns",
+      "url": "https://everruns.com/yolop/",
+      "type": "tool",
+      "summary": "Hackable, forkable terminal coding agent built on the Everruns Rust stack for experimental harness work.",
+      "usecase": "Use it to fork a minimal coding agent loop you can reshape while keeping Everruns durability primitives nearby.",
+      "tags": [
+        "coding-agent",
+        "rust",
+        "experimental",
+        "forkable"
+      ],
+      "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
       "algorithms": [
         "digest"
