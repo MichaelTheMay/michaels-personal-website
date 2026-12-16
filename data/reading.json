@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "issues": [
+    {
+      "date": "2026-12-16",
+      "title": "MicroVM sandboxes and clone-ready harnesses that outrun closed loops",
+      "blurb": "Today's picks center on local-first microVMs, self-hosted control planes, and observability-driven harness evolution. Power users get clone-and-run isolation, durable sessions, and meta-loops they can wire without vendor lock-in."
+    },
     {
       "date": "2026-12-15",
       "title": "MicroVM sandboxes and systems-language harnesses power users actually clone",
@@ -330,14 +335,165 @@
       "date": "2026-10-03",
       "title": "Daemonless sandboxes and universal control planes for coding agents",
       "blurb": "Today's picks center on clone-and-run isolation layers, Rust and plugin harnesses, and HTTP adapters that let power users wire any model loop into real execution without household IDEs. Fresh sandboxes and orchestration runtimes dominate, emphasizing kernel boundaries, session normalization, and remote control over brand-name chatbots."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Declarative sandboxes and control planes that keep agent loops alive",
-      "blurb": "Today's picks center on Kubernetes-native sandboxes, local microVMs, durable goal kernels, and fleet orchestrators that power users actually wire under their agents. Isolation, warm pools, and cross-session state beat chat wrappers."
     }
   ],
   "items": [
+    {
+      "id": "trellis-2026-12-16",
+      "title": "Trellis",
+      "authors": "mindfold-ai",
+      "source": "GitHub",
+      "url": "https://github.com/mindfold-ai/Trellis",
+      "type": "harness",
+      "dateAdded": "2026-12-16",
+      "summary": "Repo-persisted engineering framework that injects specs, tasks, and memory so any coding agent follows team standards across platforms.",
+      "tags": [
+        "workflow",
+        "memory",
+        "multi-platform",
+        "specs"
+      ],
+      "usecase": "Use it to turn ad-hoc agent sessions into structured plan-implement-verify-finish loops with shared project memory.",
+      "returning": false
+    },
+    {
+      "id": "omega-2026-12-16",
+      "title": "Omega",
+      "authors": "Future AGI",
+      "source": "GitHub / docs",
+      "url": "https://futureagi.com/blog/introducing-omega-1-0-open-source-agent-harness/",
+      "type": "harness",
+      "dateAdded": "2026-12-16",
+      "summary": "Apache-2.0 modular TypeScript/Python runtime for long-running agent teams with speculative CoW sandboxes and governance.",
+      "tags": [
+        "runtime",
+        "cow-sandbox",
+        "governance",
+        "oss"
+      ],
+      "usecase": "Use it to deploy fail-closed agent teams with approval gates, living memory, and sub-100ms sandboxes from laptop to K8s.",
+      "returning": false
+    },
+    {
+      "id": "learn-claude-code-2026-12-16",
+      "title": "learn-claude-code",
+      "authors": "shareAI-lab",
+      "source": "GitHub",
+      "url": "https://github.com/shareAI-lab/learn-claude-code",
+      "type": "repo",
+      "dateAdded": "2026-12-16",
+      "summary": "Step-by-step nano harness built from empty loop to full coding agent, teaching tools, context, and permissions.",
+      "tags": [
+        "educational",
+        "nano-harness",
+        "bash"
+      ],
+      "usecase": "Use it to study and fork a minimal bash-centric harness that demystifies production agent loops.",
+      "returning": false
+    },
+    {
+      "id": "agent-sandbox-platform-2026-12-16",
+      "title": "agent-sandbox-platform",
+      "authors": "geminixiang",
+      "source": "GitHub",
+      "url": "https://github.com/geminixiang/agent-sandbox-platform",
+      "type": "harness",
+      "dateAdded": "2026-12-16",
+      "summary": "Standalone sandbox control plane and lightweight SDK that issues temporary leases over Kubernetes agent-sandbox.",
+      "tags": [
+        "control-plane",
+        "lease",
+        "kubernetes",
+        "sdk"
+      ],
+      "usecase": "Use it to hide K8s/gVisor details behind a lease API so agents claim isolated workspaces without owning pods.",
+      "returning": false
+    },
+    {
+      "id": "completion-gate-harness-2026-12-16",
+      "title": "completion-gate harness",
+      "authors": "moortekweb-art",
+      "source": "GitHub",
+      "url": "https://github.com/moortekweb-art/agentic-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-16",
+      "summary": "Self-hosted completion gate that forces independent verification and durable evidence before an agent can claim done.",
+      "tags": [
+        "verification",
+        "gate",
+        "evidence"
+      ],
+      "usecase": "Use it to wrap existing coding agents so tests, lint, or builds must pass before verified-done is reported.",
+      "returning": false
+    },
+    {
+      "id": "omk-2026-12-16",
+      "title": "OMK",
+      "authors": "dmae97",
+      "source": "GitHub",
+      "url": "https://github.com/dmae97/omk",
+      "type": "tool",
+      "dateAdded": "2026-12-16",
+      "summary": "Open-source multi-agent coding CLI written in TypeScript with mid-session model switch and harness-enforced test-passing stops.",
+      "tags": [
+        "cli",
+        "multi-agent",
+        "typescript"
+      ],
+      "usecase": "Use it to run multi-agent terminal coding sessions that only stop when tests pass under your chosen models.",
+      "returning": false
+    },
+    {
+      "id": "harbor-2026-12-16",
+      "title": "Harbor",
+      "authors": "laude-institute / community",
+      "source": "GitHub / docs",
+      "url": "https://github.com/laude-institute",
+      "type": "harness",
+      "dateAdded": "2026-12-16",
+      "summary": "Generalized harness for evaluating and improving agents at scale, paired with Terminal-Bench style datasets.",
+      "tags": [
+        "eval",
+        "benchmark",
+        "harness"
+      ],
+      "usecase": "Use it to run large-scale agent evals inside sandboxes and feed traces back into harness improvement loops.",
+      "returning": false
+    },
+    {
+      "id": "nexau-ahe-components-2026-12-16",
+      "title": "NexAU / AHE components",
+      "authors": "hzhua / china-qijizhifeng",
+      "source": "GitHub",
+      "url": "https://github.com/hzhua/nexau",
+      "type": "repo",
+      "dateAdded": "2026-12-16",
+      "summary": "File-level orthogonal harness components (prompts, tools, middleware, skills) that AHE evolves under git tracking.",
+      "tags": [
+        "components",
+        "git-tracked",
+        "evolution"
+      ],
+      "usecase": "Use it as the auditable substrate when you want every harness edit to be revertible and component-scoped.",
+      "returning": false
+    },
+    {
+      "id": "boxlite-embedded-microvm-patterns-2026-12-16",
+      "title": "BoxLite / embedded microVM patterns",
+      "authors": "community / Indie Hackers refs",
+      "source": "various",
+      "url": "https://microsandbox.dev/",
+      "type": "tool",
+      "dateAdded": "2026-12-16",
+      "summary": "Patterns and libraries for embedding microVMs so agents get hardware isolation at near-zero idle cost on existing hardware.",
+      "tags": [
+        "embedded",
+        "microvm",
+        "cost"
+      ],
+      "usecase": "Use it to prototype $0/h agent sandboxes that clone in tens of milliseconds on metal you already own.",
+      "returning": false
+    },
     {
       "id": "jcode-2026-12-15",
       "title": "jcode",
@@ -10624,174 +10780,6 @@
         "playwright"
       ],
       "usecase": "Use it as a post-edit stop hook inside any coding harness to catch UI bugs cheaply.",
-      "returning": false
-    },
-    {
-      "id": "relay-2026-10-03",
-      "title": "Relay",
-      "authors": "rsathwik07",
-      "source": "relayevals.com",
-      "url": "https://relayevals.com",
-      "type": "harness",
-      "dateAdded": "2026-10-03",
-      "summary": "Recovery-and-verify harness that loops coding agents on failing checks inside fresh sandboxes until tests pass, then opens a clean PR.",
-      "tags": [
-        "recovery",
-        "verify",
-        "sandbox"
-      ],
-      "usecase": "Use it to turn flaky agent runs into reliable diffs by retaining failure lessons across retries.",
-      "returning": false
-    },
-    {
-      "id": "loopx-2026-10-02",
-      "title": "LoopX",
-      "authors": "loopx-project",
-      "source": "GitHub",
-      "url": "https://github.com/loopx-project/loopx",
-      "type": "harness",
-      "dateAdded": "2026-10-02",
-      "summary": "Local-first control plane with durable state kernel for long-horizon agents and teams, goals, evidence, heartbeats, and cross-runtime handoffs.",
-      "tags": [
-        "control-plane",
-        "long-horizon",
-        "durable-state",
-        "heartbeat",
-        "local-first"
-      ],
-      "usecase": "Use it to keep multi-day coding or research goals alive across sessions with claims, leases, reward memory, and recoverable peer ownership.",
-      "returning": false
-    },
-    {
-      "id": "paperclip-2026-10-02",
-      "title": "Paperclip",
-      "authors": "paperclipai",
-      "source": "GitHub",
-      "url": "https://github.com/paperclipai/paperclip",
-      "type": "harness",
-      "dateAdded": "2026-10-02",
-      "summary": "Open-source app and server for managing teams of AI agents at work with org charts, budgets, goals, adapters, and cost tracking.",
-      "tags": [
-        "orchestration",
-        "multi-agent",
-        "governance",
-        "dashboard",
-        "adapters"
-      ],
-      "usecase": "Use it to hire heterogeneous agents as employees, assign company goals, and track handoffs and spend from one dashboard.",
-      "returning": false
-    },
-    {
-      "id": "cli-anything-2026-10-02",
-      "title": "CLI-Anything",
-      "authors": "HKUDS",
-      "source": "GitHub",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "type": "repo",
-      "dateAdded": "2026-10-02",
-      "summary": "Hub and harnesses that wrap existing CLI software into agent-native interfaces with per-app agent-harness modules and plugins.",
-      "tags": [
-        "cli",
-        "agent-native",
-        "skills",
-        "harness",
-        "plugins"
-      ],
-      "usecase": "Use it to expose Blender, GIMP, Ollama, n8n or dozens of other tools as structured agent skills without rewriting the apps.",
-      "returning": false
-    },
-    {
-      "id": "agentvm-2026-10-02",
-      "title": "AgentVM",
-      "authors": "deepclause",
-      "source": "GitHub",
-      "url": "https://github.com/deepclause/agentvm",
-      "type": "repo",
-      "dateAdded": "2026-10-02",
-      "summary": "Lightweight Node.js WASM-based Alpine Linux VM for agents with shell, networking, firewall and persistence for isolated command execution.",
-      "tags": [
-        "wasm",
-        "linux-vm",
-        "sandbox",
-        "nodejs",
-        "alpine"
-      ],
-      "usecase": "Use it to run agent shell commands inside a worker-thread Linux VM with DHCP, port forwards and snapshottable state.",
-      "returning": false
-    },
-    {
-      "id": "harbor-2026-10-02",
-      "title": "Harbor",
-      "authors": "various / Terminal-Bench related",
-      "source": "GitHub",
-      "url": "https://github.com/laude-institute/harbor",
-      "type": "harness",
-      "dateAdded": "2026-10-02",
-      "summary": "Generalized harness for evaluating and improving agents at scale, paired with terminal benchmarks.",
-      "tags": [
-        "eval-harness",
-        "terminal-bench",
-        "scale",
-        "improvement"
-      ],
-      "usecase": "Use it to run large-scale agent rollouts against Terminal-Bench style tasks with consistent isolation and scoring.",
-      "returning": false
-    },
-    {
-      "id": "mitos-2026-10-02",
-      "title": "Mitos",
-      "authors": "snapshot-fork microVM projects",
-      "source": "GitHub",
-      "url": "https://github.com/mitos-ai/mitos",
-      "type": "tool",
-      "dateAdded": "2026-10-02",
-      "summary": "Snapshot-fork microVM sandboxes that give agent sessions clean isolated starting states with declarative lifecycle and parallel execution.",
-      "tags": [
-        "microvm",
-        "snapshot",
-        "fork",
-        "sandbox",
-        "parallel"
-      ],
-      "usecase": "Use it to fork agent sandboxes from snapshots so each trial starts clean and can run in parallel without shared state.",
-      "returning": false
-    },
-    {
-      "id": "autobox-2026-10-02",
-      "title": "Autobox",
-      "authors": "freakynit",
-      "source": "GitHub",
-      "url": "https://github.com/freakynit/autobox",
-      "type": "tool",
-      "dateAdded": "2026-10-02",
-      "summary": "Low-friction sandbox that attaches per-tool permissions and instant clonefile repo copies so agents can destroy a writable tree then sync back.",
-      "tags": [
-        "sandbox",
-        "permissions",
-        "clonefile",
-        "macos",
-        "low-friction"
-      ],
-      "usecase": "Use it on M-series Macs to let hesitant teams get best-effort isolation without full VM setup friction.",
-      "returning": false
-    },
-    {
-      "id": "agent-lightning-2026-10-02",
-      "title": "Agent Lightning",
-      "authors": "Microsoft",
-      "source": "GitHub",
-      "url": "https://github.com/microsoft/agent-lightning",
-      "type": "harness",
-      "dateAdded": "2026-10-02",
-      "summary": "Training-oriented harness with optimization loops over agent rollouts for policy improvement rather than one-shot scoring.",
-      "tags": [
-        "training",
-        "evals",
-        "optimization",
-        "microsoft",
-        "rollouts"
-      ],
-      "usecase": "Use it to close the loop from agent trajectories back into better behavior via APO-style training.",
       "returning": false
     }
   ]

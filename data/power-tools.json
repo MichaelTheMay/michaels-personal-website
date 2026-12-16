@@ -1,7 +1,191 @@
 {
-  "lastUpdated": "2026-12-15",
-  "count": 752,
+  "lastUpdated": "2026-12-16",
+  "count": 759,
   "tools": [
+    {
+      "slug": "agent-sandbox-platform",
+      "title": "agent-sandbox-platform",
+      "authors": "geminixiang",
+      "source": "GitHub",
+      "url": "https://github.com/geminixiang/agent-sandbox-platform",
+      "type": "harness",
+      "summary": "Standalone sandbox control plane and lightweight SDK that issues temporary leases over Kubernetes agent-sandbox.",
+      "usecase": "Use it to hide K8s/gVisor details behind a lease API so agents claim isolated workspaces without owning pods.",
+      "tags": [
+        "control-plane",
+        "lease",
+        "kubernetes",
+        "sdk"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentic-harness",
+      "title": "Agentic Harness",
+      "authors": "moortekweb-art",
+      "source": "GitHub",
+      "url": "https://github.com/moortekweb-art/agentic-harness",
+      "type": "harness",
+      "summary": "Self-hosted completion gate that forces independent verification and durable evidence before an agent can claim done.",
+      "usecase": "Use it to wrap existing coding agents so tests, lint, or builds must pass before verified-done is reported.",
+      "tags": [
+        "verification",
+        "gate",
+        "completion",
+        "self-hosted"
+      ],
+      "firstSeen": "2026-09-06",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "boxlite-embedded-microvm-patterns",
+      "title": "BoxLite / embedded microVM patterns",
+      "authors": "community / Indie Hackers refs",
+      "source": "various",
+      "url": "https://microsandbox.dev/",
+      "type": "tool",
+      "summary": "Patterns and libraries for embedding microVMs so agents get hardware isolation at near-zero idle cost on existing hardware.",
+      "usecase": "Use it to prototype $0/h agent sandboxes that clone in tens of milliseconds on metal you already own.",
+      "tags": [
+        "embedded",
+        "microvm",
+        "cost"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "laude-institute",
+      "title": "Harbor",
+      "authors": "laude-institute / community",
+      "source": "GitHub / docs",
+      "url": "https://github.com/laude-institute",
+      "type": "harness",
+      "summary": "Generalized harness for evaluating and improving agents at scale, paired with Terminal-Bench style datasets.",
+      "usecase": "Use it to run large-scale agent evals inside sandboxes and feed traces back into harness improvement loops.",
+      "tags": [
+        "eval",
+        "benchmark",
+        "harness"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "learn-claude-code",
+      "title": "learn-claude-code",
+      "authors": "shareAI-lab",
+      "source": "GitHub",
+      "url": "https://github.com/shareAI-lab/learn-claude-code",
+      "type": "repo",
+      "summary": "Step-by-step nano harness built from empty loop to full coding agent, teaching tools, context, and permissions.",
+      "usecase": "Use it to study and fork a minimal bash-centric harness that demystifies production agent loops.",
+      "tags": [
+        "educational",
+        "nano-harness",
+        "bash"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "nexau",
+      "title": "NexAU / AHE components",
+      "authors": "hzhua / china-qijizhifeng",
+      "source": "GitHub",
+      "url": "https://github.com/hzhua/nexau",
+      "type": "repo",
+      "summary": "File-level orthogonal harness components (prompts, tools, middleware, skills) that AHE evolves under git tracking.",
+      "usecase": "Use it as the auditable substrate when you want every harness edit to be revertible and component-scoped.",
+      "tags": [
+        "components",
+        "git-tracked",
+        "evolution"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "introducing-omega-1-0-open-source-agent-harness",
+      "title": "Omega",
+      "authors": "Future AGI",
+      "source": "GitHub / docs",
+      "url": "https://futureagi.com/blog/introducing-omega-1-0-open-source-agent-harness/",
+      "type": "harness",
+      "summary": "Apache-2.0 modular TypeScript/Python runtime for long-running agent teams with speculative CoW sandboxes and governance.",
+      "usecase": "Use it to deploy fail-closed agent teams with approval gates, living memory, and sub-100ms sandboxes from laptop to K8s.",
+      "tags": [
+        "runtime",
+        "cow-sandbox",
+        "governance",
+        "oss"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "omk",
+      "title": "OMK",
+      "authors": "dmae97",
+      "source": "GitHub",
+      "url": "https://github.com/dmae97/omk",
+      "type": "tool",
+      "summary": "Open-source multi-agent coding CLI written in TypeScript with mid-session model switch and harness-enforced test-passing stops.",
+      "usecase": "Use it to run multi-agent terminal coding sessions that only stop when tests pass under your chosen models.",
+      "tags": [
+        "cli",
+        "multi-agent",
+        "typescript"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "trellis",
+      "title": "Trellis",
+      "authors": "mindfold-ai",
+      "source": "GitHub",
+      "url": "https://github.com/mindfold-ai/Trellis",
+      "type": "harness",
+      "summary": "Repo-persisted engineering framework that injects specs, tasks, and memory so any coding agent follows team standards across platforms.",
+      "usecase": "Use it to turn ad-hoc agent sessions into structured plan-implement-verify-finish loops with shared project memory.",
+      "tags": [
+        "specs",
+        "memory",
+        "multi-platform",
+        "agentic-coding"
+      ],
+      "firstSeen": "2026-09-14",
+      "lastSeen": "2026-12-16",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-fault-harness",
       "title": "agent-fault-harness",
@@ -12491,27 +12675,6 @@
       ]
     },
     {
-      "slug": "trellis",
-      "title": "Trellis",
-      "authors": "mindfold-ai",
-      "source": "GitHub",
-      "url": "https://github.com/mindfold-ai/Trellis",
-      "type": "harness",
-      "summary": "Repo-native engineering harness that persists specs, task PRDs, journals, and multi-platform agent hooks so sessions stop starting from zero.",
-      "usecase": "Use it to inject scoped conventions and task context into any coding agent across a monorepo team.",
-      "tags": [
-        "specs",
-        "memory",
-        "multi-platform",
-        "agentic-coding"
-      ],
-      "firstSeen": "2026-09-14",
-      "lastSeen": "2026-09-14",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "vibesdk",
       "title": "vibesdk",
       "authors": "cloudflare",
@@ -14572,27 +14735,6 @@
       ],
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-09-07",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agentic-harness",
-      "title": "Agentic Harness",
-      "authors": "moortekweb-art",
-      "source": "GitHub",
-      "url": "https://github.com/moortekweb-art/agentic-harness",
-      "type": "harness",
-      "summary": "Self-hosted completion gate that wraps coding agents with independent verification, durable evidence, CLI, and local GUI before reporting done.",
-      "usecase": "Use it to force an external check and report.md before any agent can claim a goal is finished across compatible CLIs.",
-      "tags": [
-        "verification",
-        "gate",
-        "completion",
-        "self-hosted"
-      ],
-      "firstSeen": "2026-09-06",
-      "lastSeen": "2026-09-06",
       "algorithms": [
         "digest"
       ]
