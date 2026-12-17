@@ -1,7 +1,201 @@
 {
-  "lastUpdated": "2026-12-16",
-  "count": 772,
+  "lastUpdated": "2026-12-17",
+  "count": 777,
   "tools": [
+    {
+      "slug": "agent-execution-harness",
+      "title": "agent-execution-harness",
+      "authors": "lordaeternus",
+      "source": "GitHub",
+      "url": "https://github.com/lordaeternus/agent-execution-harness",
+      "type": "harness",
+      "summary": "Evidence-backed execution OS for coding agents: plan gates, declared file touch sets, verification, durable memory, and honest done claims across runtimes.",
+      "usecase": "Use it to force weaker or frontier agents through plan-verify-evidence loops before they mark work complete.",
+      "tags": [
+        "evidence",
+        "verification",
+        "plan",
+        "memory"
+      ],
+      "firstSeen": "2026-09-13",
+      "lastSeen": "2026-12-17",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness",
+      "title": "agent-harness (0xenzyme)",
+      "authors": "0xenzyme",
+      "source": "GitHub",
+      "url": "https://github.com/0xenzyme/agent-harness",
+      "type": "harness",
+      "summary": "Adapter-driven control plane that turns roadmaps into milestones, goals, tasks, run DAGs, gates, verification, and state sync for coding agents.",
+      "usecase": "Use it to keep multi-session coding work on accepted outcomes with explicit delivery gates across adapters.",
+      "tags": [
+        "control-plane",
+        "dag",
+        "verification",
+        "adapter"
+      ],
+      "firstSeen": "2026-09-23",
+      "lastSeen": "2026-12-17",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness",
+      "title": "agent-harness (jamesernet)",
+      "authors": "jamesernet",
+      "source": "GitHub",
+      "url": "https://github.com/jamesernet/agent-harness",
+      "type": "harness",
+      "summary": "Portable versioned rules, skills, standards, and safety checks you install into provider accounts while projects keep local policy.",
+      "usecase": "Use it to version shared agent behavior and delegate worktrees between Claude Code and Codex with drift inspection.",
+      "tags": [
+        "skills",
+        "rules",
+        "portable",
+        "delegation",
+        "safety"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentwerk",
+      "title": "agentwerk",
+      "authors": "canvascomputing",
+      "source": "GitHub",
+      "url": "https://github.com/canvascomputing/agentwerk",
+      "type": "repo",
+      "summary": "Minimal Rust agentic loop library for building efficient harnesses with tasks, knowledge stores, events, and planner/coder patterns.",
+      "usecase": "Use it to scaffold a thin coding or research harness in Rust without adopting a heavy framework.",
+      "tags": [
+        "rust",
+        "minimal-loop",
+        "library",
+        "knowledge",
+        "events"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "arcbox",
+      "title": "ArcBox",
+      "authors": "arcboxlabs",
+      "source": "GitHub",
+      "url": "https://github.com/arcboxlabs/arcbox",
+      "type": "tool",
+      "summary": "Rust local-first container and microVM runtime for macOS with disposable agent sandboxes, Docker-compatible engine, and nested Firecracker-style isolation.",
+      "usecase": "Use it to boot coding agents inside their own kernel on Apple Silicon without a cloud control plane.",
+      "tags": [
+        "microvm",
+        "sandbox",
+        "macos",
+        "rust"
+      ],
+      "firstSeen": "2026-09-30",
+      "lastSeen": "2026-12-17",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "277c58052994d6882ad8a61c757908de",
+      "title": "fail-closed harness gist",
+      "authors": "anilatambharii",
+      "source": "GitHub Gist",
+      "url": "https://gist.github.com/anilatambharii/277c58052994d6882ad8a61c757908de",
+      "type": "repo",
+      "summary": "Minimal stdlib Python reference harness: default-deny egress, halt on refusal, action watcher, decoy tripwire, and hash-chained audit log.",
+      "usecase": "Use it to copy four fail-closed rules into your own loop before adding network-layer enforcement.",
+      "tags": [
+        "fail-closed",
+        "audit",
+        "egress",
+        "reference",
+        "python"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "forkd",
+      "title": "forkd",
+      "authors": "deeplethe",
+      "source": "GitHub",
+      "url": "https://github.com/deeplethe/forkd",
+      "type": "repo",
+      "summary": "Firecracker CoW microVM runtime that forks warm parents in ~100ms and BRANCHes live agent VMs so parallel strategies share primed memory.",
+      "usecase": "Use it to fan out N coding-agent strategies from one warmed snapshot without cold-booting each trial.",
+      "tags": [
+        "microvm",
+        "fork",
+        "kvm",
+        "snapshot"
+      ],
+      "firstSeen": "2026-09-30",
+      "lastSeen": "2026-12-17",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "hazmat",
+      "title": "Hazmat",
+      "authors": "Denis Redozubov",
+      "source": "GitHub",
+      "url": "https://github.com/dredozubov/hazmat",
+      "type": "tool",
+      "summary": "macOS OS-level containment for coding agents: dedicated agent user, Seatbelt, pf firewall, DNS blocks, backups, and TLA+ verified controls.",
+      "usecase": "Use it to run full-autonomy agents on a real repo without granting your login user or host secrets.",
+      "tags": [
+        "macos",
+        "seatbelt",
+        "containment",
+        "firewall",
+        "security"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "werk-file-stages",
+      "title": "Werk (file stages)",
+      "authors": "João Paulo Santos / jonaspauleta",
+      "source": "getwerk.dev",
+      "url": "https://getwerk.dev",
+      "type": "harness",
+      "summary": "Zero-dependency Python CLI and plain Markdown stage folders with CONTEXT contracts, check scripts, and pre-tool guards for multi-harness coding agents.",
+      "usecase": "Use it to make agents advance through inspectable spec-plan-build-verify stages instead of self-certifying in chat.",
+      "tags": [
+        "stages",
+        "guardrails",
+        "markdown",
+        "zero-dep",
+        "workflow"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-sandbox-platform",
       "title": "agent-sandbox-platform",
@@ -10304,27 +10498,6 @@
       ]
     },
     {
-      "slug": "arcbox",
-      "title": "ArcBox",
-      "authors": "arcboxlabs",
-      "source": "GitHub",
-      "url": "https://github.com/arcboxlabs/arcbox",
-      "type": "tool",
-      "summary": "Pure-Rust macOS runtime offering Docker drop-in, nested Firecracker sandboxes for agents, full Linux/macOS VMs, and sub-200ms boots.",
-      "usecase": "Use it to run coding agents inside disposable microVMs on Apple Silicon with the same API as cloud sandboxes.",
-      "tags": [
-        "microvm",
-        "sandbox",
-        "macos",
-        "rust"
-      ],
-      "firstSeen": "2026-09-30",
-      "lastSeen": "2026-09-30",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "cleanroom",
       "title": "Cleanroom",
       "authors": "buildkite",
@@ -10337,27 +10510,6 @@
         "microvm",
         "policy",
         "ci",
-        "snapshot"
-      ],
-      "firstSeen": "2026-09-30",
-      "lastSeen": "2026-09-30",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "forkd",
-      "title": "forkd",
-      "authors": "deeplethe",
-      "source": "GitHub",
-      "url": "https://github.com/deeplethe/forkd",
-      "type": "repo",
-      "summary": "KVM microVM fork engine that spawns 100 CoW children from a warm parent in ~100ms for agent tree search or RL.",
-      "usecase": "Use it to branch live agent environments for parallel exploration without cold boots or full image reloads.",
-      "tags": [
-        "microvm",
-        "fork",
-        "kvm",
         "snapshot"
       ],
       "firstSeen": "2026-09-30",
@@ -11102,27 +11254,6 @@
         "sandbox",
         "policy",
         "cli"
-      ],
-      "firstSeen": "2026-09-23",
-      "lastSeen": "2026-09-23",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agent-harness",
-      "title": "agent-harness (0xenzyme)",
-      "authors": "0xenzyme",
-      "source": "GitHub",
-      "url": "https://github.com/0xenzyme/agent-harness",
-      "type": "harness",
-      "summary": "Adapter-driven control plane that turns roadmaps into goals, tasks, run DAGs, gates, verification, and state sync for coding agents.",
-      "usecase": "Use it to let a host agent drive scoped execution and evidence collection without routing every step manually.",
-      "tags": [
-        "control-plane",
-        "dag",
-        "verification",
-        "adapter"
       ],
       "firstSeen": "2026-09-23",
       "lastSeen": "2026-09-23",
@@ -13003,27 +13134,6 @@
         "task-graph",
         "checkpoint",
         "workspace"
-      ],
-      "firstSeen": "2026-09-13",
-      "lastSeen": "2026-09-13",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agent-execution-harness",
-      "title": "agent-execution-harness",
-      "authors": "lordaeternus",
-      "source": "GitHub",
-      "url": "https://github.com/lordaeternus/agent-execution-harness",
-      "type": "harness",
-      "summary": "Evidence-backed execution harness that forces plans, gates, artifacts, codebase memory, learning loops, and verified claims before an agent can say done.",
-      "usecase": "Use it to wrap any coding agent so every task produces auditable evidence, finish checks, and compact learning notes without extra token bloat.",
-      "tags": [
-        "evidence",
-        "verification",
-        "plan",
-        "memory"
       ],
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-09-13",

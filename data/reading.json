@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "issues": [
+    {
+      "date": "2026-12-17",
+      "title": "MicroVM isolation and evidence-first harnesses under the agent loop",
+      "blurb": "Today's picks cluster around hardware-backed sandboxes you can clone and run, plus thin control planes that force plans, gates, and audit before an agent can claim done. Power users get isolation, CoW fan-out, and fail-closed containment without another closed IDE."
+    },
     {
       "date": "2026-12-16",
       "title": "Durable sandboxes and self-evolving harnesses power users actually clone",
@@ -315,19 +320,231 @@
       "date": "2026-10-08",
       "title": "Local microVMs and clone-run harnesses that put isolation under every agent loop",
       "blurb": "Power users are wiring hardware-isolated microVMs, forkable sandboxes, and lightweight control planes directly into coding loops instead of trusting host processes or closed IDEs. Today's picks emphasize clone-and-run repos with recent pushes, systems-language runtimes, and eval isolation that actually survive untrusted tool calls."
-    },
-    {
-      "date": "2026-10-07",
-      "title": "MicroVM sandboxes and policy engines that keep agents out of YOLO mode",
-      "blurb": "Power users are cloning self-hostable microVM runtimes, OS-isolation boxes, and harness SDKs that enforce deny-by-default policies and credential brokering. The through-line is hardware or kernel boundaries plus semantic control planes that let coding agents run free without owning the host."
-    },
-    {
-      "date": "2026-10-06",
-      "title": "MicroVM isolation layers that let power users own the agent loop",
-      "blurb": "Today's picks center on cloneable microVM runtimes, Rust and Python harness SDKs, and minimal coding agents that power users can wire into custom eval and control loops without closed IDEs. Fresh sandboxes and self-hosted control planes dominate over brand-name terminals."
     }
   ],
   "items": [
+    {
+      "id": "arcbox-2026-12-17",
+      "title": "ArcBox",
+      "authors": "ArcBox Labs",
+      "source": "GitHub",
+      "url": "https://github.com/arcboxlabs/arcbox",
+      "type": "tool",
+      "dateAdded": "2026-12-17",
+      "summary": "Rust local-first container and microVM runtime for macOS with disposable agent sandboxes, Docker-compatible engine, and nested Firecracker-style isolation.",
+      "tags": [
+        "microvm",
+        "macos",
+        "sandbox",
+        "rust",
+        "local-first"
+      ],
+      "usecase": "Use it to boot coding agents inside their own kernel on Apple Silicon without a cloud control plane.",
+      "returning": false
+    },
+    {
+      "id": "forkd-2026-12-17",
+      "title": "forkd",
+      "authors": "deeplethe",
+      "source": "GitHub",
+      "url": "https://github.com/deeplethe/forkd",
+      "type": "tool",
+      "dateAdded": "2026-12-17",
+      "summary": "Firecracker CoW microVM runtime that forks warm parents in ~100ms and BRANCHes live agent VMs so parallel strategies share primed memory.",
+      "tags": [
+        "firecracker",
+        "cow",
+        "fan-out",
+        "sandbox",
+        "rust"
+      ],
+      "usecase": "Use it to fan out N coding-agent strategies from one warmed snapshot without cold-booting each trial.",
+      "returning": false
+    },
+    {
+      "id": "agent-execution-harness-2026-12-17",
+      "title": "Agent Execution Harness",
+      "authors": "lordaeternus",
+      "source": "GitHub",
+      "url": "https://github.com/lordaeternus/agent-execution-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-17",
+      "summary": "Evidence-backed execution OS for coding agents: plan gates, declared file touch sets, verification, durable memory, and honest done claims across runtimes.",
+      "tags": [
+        "evidence",
+        "gates",
+        "memory",
+        "verification",
+        "npm"
+      ],
+      "usecase": "Use it to force weaker or frontier agents through plan-verify-evidence loops before they mark work complete.",
+      "returning": false
+    },
+    {
+      "id": "hazmat-2026-12-17",
+      "title": "Hazmat",
+      "authors": "Denis Redozubov",
+      "source": "GitHub",
+      "url": "https://github.com/dredozubov/hazmat",
+      "type": "tool",
+      "dateAdded": "2026-12-17",
+      "summary": "macOS OS-level containment for coding agents: dedicated agent user, Seatbelt, pf firewall, DNS blocks, backups, and TLA+ verified controls.",
+      "tags": [
+        "macos",
+        "seatbelt",
+        "containment",
+        "firewall",
+        "security"
+      ],
+      "usecase": "Use it to run full-autonomy agents on a real repo without granting your login user or host secrets.",
+      "returning": false
+    },
+    {
+      "id": "agentwerk-2026-12-17",
+      "title": "agentwerk",
+      "authors": "canvascomputing",
+      "source": "GitHub",
+      "url": "https://github.com/canvascomputing/agentwerk",
+      "type": "repo",
+      "dateAdded": "2026-12-17",
+      "summary": "Minimal Rust agentic loop library for building efficient harnesses with tasks, knowledge stores, events, and planner/coder patterns.",
+      "tags": [
+        "rust",
+        "minimal-loop",
+        "library",
+        "knowledge",
+        "events"
+      ],
+      "usecase": "Use it to scaffold a thin coding or research harness in Rust without adopting a heavy framework.",
+      "returning": false
+    },
+    {
+      "id": "0xenzyme-agent-harness-2026-12-17",
+      "title": "0xenzyme Agent Harness",
+      "authors": "0xenzyme",
+      "source": "GitHub",
+      "url": "https://github.com/0xenzyme/agent-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-17",
+      "summary": "Adapter-driven control plane that turns roadmaps into milestones, goals, tasks, run DAGs, gates, verification, and state sync for coding agents.",
+      "tags": [
+        "control-plane",
+        "dag",
+        "gates",
+        "adapters",
+        "delivery"
+      ],
+      "usecase": "Use it to keep multi-session coding work on accepted outcomes with explicit delivery gates across adapters.",
+      "returning": false
+    },
+    {
+      "id": "werk-file-stages-2026-12-17",
+      "title": "Werk (file stages)",
+      "authors": "João Paulo Santos / jonaspauleta",
+      "source": "getwerk.dev",
+      "url": "https://getwerk.dev",
+      "type": "harness",
+      "dateAdded": "2026-12-17",
+      "summary": "Zero-dependency Python CLI and plain Markdown stage folders with CONTEXT contracts, check scripts, and pre-tool guards for multi-harness coding agents.",
+      "tags": [
+        "stages",
+        "guardrails",
+        "markdown",
+        "zero-dep",
+        "workflow"
+      ],
+      "usecase": "Use it to make agents advance through inspectable spec-plan-build-verify stages instead of self-certifying in chat.",
+      "returning": false
+    },
+    {
+      "id": "agent-harness-jamesernet-2026-12-17",
+      "title": "agent-harness (jamesernet)",
+      "authors": "jamesernet",
+      "source": "GitHub",
+      "url": "https://github.com/jamesernet/agent-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-17",
+      "summary": "Portable versioned rules, skills, standards, and safety checks you install into provider accounts while projects keep local policy.",
+      "tags": [
+        "skills",
+        "rules",
+        "portable",
+        "delegation",
+        "safety"
+      ],
+      "usecase": "Use it to version shared agent behavior and delegate worktrees between Claude Code and Codex with drift inspection.",
+      "returning": false
+    },
+    {
+      "id": "fail-closed-harness-gist-2026-12-17",
+      "title": "fail-closed harness gist",
+      "authors": "anilatambharii",
+      "source": "GitHub Gist",
+      "url": "https://gist.github.com/anilatambharii/277c58052994d6882ad8a61c757908de",
+      "type": "repo",
+      "dateAdded": "2026-12-17",
+      "summary": "Minimal stdlib Python reference harness: default-deny egress, halt on refusal, action watcher, decoy tripwire, and hash-chained audit log.",
+      "tags": [
+        "fail-closed",
+        "audit",
+        "egress",
+        "reference",
+        "python"
+      ],
+      "usecase": "Use it to copy four fail-closed rules into your own loop before adding network-layer enforcement.",
+      "returning": false
+    },
+    {
+      "id": "rust-anything-record-and-replay-harness-for-agent-driven-rust-migrations-2026-12-17",
+      "title": "Rust Anything: record-and-replay harness for agent-driven Rust migrations",
+      "authors": "Olimpiu Pop",
+      "source": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/",
+      "type": "release",
+      "dateAdded": "2026-12-17",
+      "summary": "Open-source verification harness and MCP server captures live behavior across twelve languages, then blocks deploy until a Rust rewrite matches every recorded case. Coding agents generate the port while the harness owns profiling, FFI bridges, and differential gates.",
+      "tags": [
+        "rust",
+        "eval",
+        "mcp",
+        "migration",
+        "verification"
+      ]
+    },
+    {
+      "id": "werk-file-based-stages-and-guardrails-for-coding-agents-2026-12-17",
+      "title": "Werk: file-based stages and guardrails for coding agents",
+      "authors": "João Paulo Santos",
+      "source": "Hacker News / getwerk.dev",
+      "url": "https://news.ycombinator.com/item?id=50923179",
+      "type": "article",
+      "dateAdded": "2026-12-17",
+      "summary": "Launch writeup for a zero-dependency workspace of Markdown stages, check scripts, and pre-tool hooks that block agents from rewriting proof artifacts. Workspaces stay plain files if you uninstall, and hooks refresh session state across harnesses.",
+      "tags": [
+        "workflow",
+        "guardrails",
+        "hn",
+        "stages",
+        "coding-agent"
+      ]
+    },
+    {
+      "id": "can-an-ai-agent-escape-its-sandbox-what-happened-and-what-stops-it-2026-12-17",
+      "title": "Can an AI agent escape its sandbox? What happened and what stops it",
+      "authors": "Lizard",
+      "source": "lizard.build",
+      "url": "https://lizard.build/blog/ai-sandbox-escape",
+      "type": "article",
+      "dateAdded": "2026-12-17",
+      "summary": "Engineering post on 2026 lab sandbox escapes, arguing most breaks were open network paths plus credential leakage rather than pure model cleverness. It maps practical controls: kernel boundaries, deny-default egress, and keeping long-lived secrets out of the guest.",
+      "tags": [
+        "security",
+        "sandbox",
+        "egress",
+        "microvm",
+        "ops"
+      ]
+    },
     {
       "id": "everruns-2026-12-16",
       "title": "Everruns",
@@ -10567,219 +10784,6 @@
         "minimal",
         "extensible"
       ]
-    },
-    {
-      "id": "show-hn-rashomon-independent-execution-record-for-coding-agents-2026-10-08",
-      "title": "Show HN: Rashomon independent execution record for coding agents",
-      "authors": "altrace-dev-role",
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=49968377",
-      "type": "release",
-      "dateAdded": "2026-10-08",
-      "summary": "Rashomon records shell tool test and subagent events independently of the agent transcript so cheats like test-only edits become visible. It ships as a Claude Code plugin and CLI that builds timelines without storing prompts or file contents.",
-      "tags": [
-        "execution-record",
-        "audit",
-        "coding-agent",
-        "verification"
-      ]
-    },
-    {
-      "id": "strands-box-2026-10-07",
-      "title": "Strands Box",
-      "authors": "strands-agents / AWS",
-      "source": "GitHub",
-      "url": "https://github.com/strands-agents/box",
-      "type": "tool",
-      "dateAdded": "2026-10-07",
-      "summary": "OS-isolation sandbox with default-deny Dogwood semantic policies, credential injection, and event-history aware rules for any agent harness.",
-      "tags": [
-        "sandbox",
-        "policy",
-        "dogwood",
-        "macos",
-        "os-isolation"
-      ],
-      "usecase": "Use it to confine any coding agent on macOS Apple silicon under temporal and argument-aware policies without secrets entering the box.",
-      "returning": false
-    },
-    {
-      "id": "matchlock-2026-10-07",
-      "title": "Matchlock",
-      "authors": "jingkaihe",
-      "source": "GitHub",
-      "url": "https://github.com/jingkaihe/matchlock",
-      "type": "tool",
-      "dateAdded": "2026-10-07",
-      "summary": "CLI for ephemeral Firecracker/Virtualization.framework microVMs with network allowlisting and host-side MITM secret injection.",
-      "tags": [
-        "microvm",
-        "firecracker",
-        "secrets",
-        "cli",
-        "macos"
-      ],
-      "usecase": "Use it to run any coding agent in a disposable Linux VM where API keys stay on the host and only allowed hosts are reachable.",
-      "returning": false
-    },
-    {
-      "id": "createos-sandbox-sdk-2026-10-07",
-      "title": "CreateOS Sandbox SDK",
-      "authors": "NodeOps-app",
-      "source": "GitHub",
-      "url": "https://github.com/NodeOps-app/createos-sandbox-sdk",
-      "type": "tool",
-      "dateAdded": "2026-10-07",
-      "summary": "TypeScript SDK for CreateOS microVM sandboxes with pause-to-snapshot, fork branching, private networking and typed errors.",
-      "tags": [
-        "sdk",
-        "microvm",
-        "typescript",
-        "fork",
-        "snapshot"
-      ],
-      "usecase": "Use it to launch stateful agent sandboxes, expose ports, manage disks and fork parallel branches from a golden snapshot.",
-      "returning": false
-    },
-    {
-      "id": "anolisa-2026-10-07",
-      "title": "ANOLISA",
-      "authors": "community",
-      "source": "GitHub",
-      "url": "https://github.com/topics/agent-runtime",
-      "type": "harness",
-      "dateAdded": "2026-10-07",
-      "summary": "Agentic OS with runtime, security, observability and tokenless compression for lower cost long-horizon agents.",
-      "tags": [
-        "agentic-os",
-        "runtime",
-        "security",
-        "observability"
-      ],
-      "usecase": "Use it to run agents under an OS-like layer that compresses context and enforces runtime security without extra tokens.",
-      "returning": false
-    },
-    {
-      "id": "openagentcore-2026-10-07",
-      "title": "OpenAgentCore",
-      "authors": "MiniMax-AI",
-      "source": "GitHub",
-      "url": "https://github.com/MiniMax-AI/OpenAgentCore",
-      "type": "harness",
-      "dateAdded": "2026-10-07",
-      "summary": "Self-hosted open implementation of the OpenAI Agents API with multiple native harnesses and sandbox support.",
-      "tags": [
-        "agents-api",
-        "self-hosted",
-        "harness",
-        "sandbox"
-      ],
-      "usecase": "Use it to run Agents API compatible sessions on your own infrastructure with pluggable harnesses and sandboxes.",
-      "returning": false
-    },
-    {
-      "id": "aws-launches-open-source-strands-box-sandbox-2026-10-07",
-      "title": "AWS launches open-source Strands Box sandbox",
-      "authors": "Brandon Vigliarolo",
-      "source": "The Register",
-      "url": "https://www.theregister.com/ai-and-ml/2026/10/07/aws-launches-open-source-ai-agent-sandbox-to-prevent-yolo-mode-disasters/5301687",
-      "type": "release",
-      "dateAdded": "2026-10-07",
-      "summary": "AWS open-sourced Strands Box, an OS-isolation sandbox with Dogwood semantic policies and credential injection to stop agents running in YOLO mode. It currently targets macOS Apple silicon with Linux planned, and works with any harness.",
-      "tags": [
-        "aws",
-        "sandbox",
-        "strands",
-        "policy",
-        "release"
-      ]
-    },
-    {
-      "id": "sandbox-forking-completes-the-agent-governance-stack-2026-10-07",
-      "title": "Sandbox Forking Completes the Agent Governance Stack",
-      "authors": "Forkast",
-      "source": "Forkast News",
-      "url": "https://forkast.news/sandbox-forking-completes-the-agent-governance-stack/",
-      "type": "article",
-      "dateAdded": "2026-10-07",
-      "summary": "DigitalOcean Agent Droplets, Uber permission gateways, Daytona CoW forking and Cloudflare isolates all shipped the same week, making per-agent microVM or isolate forks the default governance primitive. Forking cost near zero shifts the default to disposable boundaries for every hop.",
-      "tags": [
-        "forking",
-        "microvm",
-        "governance",
-        "article"
-      ]
-    },
-    {
-      "id": "sandboxed-coding-environments-containers-vs-microvms-vs-os-level-isolators-2026-10-07",
-      "title": "Sandboxed Coding Environments: Containers vs MicroVMs vs OS-Level Isolators",
-      "authors": "AgentPatterns.ai",
-      "source": "AgentPatterns",
-      "url": "https://agentpatterns.ai/security/sandbox-runtime-comparison/",
-      "type": "article",
-      "dateAdded": "2026-10-07",
-      "summary": "Practical comparison of the three isolation families for coding agents, trading startup latency against escape blast radius. Recommends Firecracker microVMs for production untrusted code and bubblewrap or Seatbelt for local dev with migration notes.",
-      "tags": [
-        "comparison",
-        "microvm",
-        "containers",
-        "security",
-        "article"
-      ]
-    },
-    {
-      "id": "kuasar-sandbox-2026-10-06",
-      "title": "Kuasar Sandbox",
-      "authors": "kuasar-sandbox",
-      "source": "GitHub",
-      "url": "https://github.com/kuasar-sandbox/kuasar-sandbox",
-      "type": "repo",
-      "dateAdded": "2026-10-06",
-      "summary": "Production microVM platform with independent guest kernels, snapshot templates, pause/resume, on-demand loading and single-to-cluster deployment for agents and RL.",
-      "tags": [
-        "microvm",
-        "high-density",
-        "rl",
-        "cluster"
-      ],
-      "usecase": "Use it to run high-density agent or serverless workloads with KVM isolation and stateful lifecycle control.",
-      "returning": false
-    },
-    {
-      "id": "agentic-harness-engineering-2026-10-06",
-      "title": "Agentic Harness Engineering",
-      "authors": "yzs-lab",
-      "source": "GitHub",
-      "url": "https://github.com/yzs-lab/agentic-harness-engineering",
-      "type": "repo",
-      "dateAdded": "2026-10-06",
-      "summary": "Observability-driven system that automatically evolves coding-agent harness components while holding the base model fixed, lifting Terminal-Bench scores.",
-      "tags": [
-        "evolution",
-        "observability",
-        "eval",
-        "meta-harness"
-      ],
-      "usecase": "Use it to run evaluate-analyze-improve loops that produce transferable frozen harnesses for SWE-bench and other models.",
-      "returning": false
-    },
-    {
-      "id": "agent-house-2026-10-06",
-      "title": "agent-house",
-      "authors": "mariobm",
-      "source": "GitHub",
-      "url": "https://github.com/mariobm/agent-house",
-      "type": "tool",
-      "dateAdded": "2026-10-06",
-      "summary": "Self-hostable stateful Linux microVMs for coding agents with client on Mac/Linux and server-side isolation plus snapshots.",
-      "tags": [
-        "microvm",
-        "self-host",
-        "persistent",
-        "snapshots"
-      ],
-      "usecase": "Use it to give agents persistent interactive shells and files on hardware you control without public ports.",
-      "returning": false
     }
   ]
 }
