@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "issues": [
+    {
+      "date": "2026-12-18",
+      "title": "Local microVM sandboxes and durable control planes that power users actually wire in",
+      "blurb": "Today's digest favors cloneable isolation layers, provider-neutral kernels, and crash-resilient runtimes over closed IDEs. Power users get Firecracker guests, self-hosted sessions, and harness kernels they can drop into their own loops."
+    },
     {
       "date": "2026-12-17",
       "title": "MicroVM isolation and evidence-first harnesses under the agent loop",
@@ -315,14 +320,217 @@
       "date": "2026-10-09",
       "title": "MicroVM control planes and cloud-native harnesses outpace chat wrappers",
       "blurb": "Today's picks center on programmable isolation layers and replaceable agent loops that power users can clone, wire, and run under their own policies. Sandbox-as-tool patterns and durable session control planes dominate over single-vendor IDEs."
-    },
-    {
-      "date": "2026-10-08",
-      "title": "Local microVMs and clone-run harnesses that put isolation under every agent loop",
-      "blurb": "Power users are wiring hardware-isolated microVMs, forkable sandboxes, and lightweight control planes directly into coding loops instead of trusting host processes or closed IDEs. Today's picks emphasize clone-and-run repos with recent pushes, systems-language runtimes, and eval isolation that actually survive untrusted tool calls."
     }
   ],
   "items": [
+    {
+      "id": "microvm-2026-12-18",
+      "title": "microvm",
+      "authors": "0xthierry",
+      "source": "GitHub",
+      "url": "https://github.com/0xthierry/microvm",
+      "type": "tool",
+      "dateAdded": "2026-12-18",
+      "summary": "Linux CLI that builds and runs local Firecracker microVMs from Dockerfiles for isolated coding agents and dev workloads.",
+      "tags": [
+        "firecracker",
+        "microvm",
+        "isolation",
+        "cli"
+      ],
+      "usecase": "Use it to give any coding agent a real guest kernel boundary with SSH access, NAT outbound, and quick create-up-ssh-down cycles.",
+      "returning": false
+    },
+    {
+      "id": "cloudflare-agents-2026-12-18",
+      "title": "Cloudflare Agents",
+      "authors": "Cloudflare",
+      "source": "GitHub",
+      "url": "https://github.com/cloudflare/agents",
+      "type": "harness",
+      "dateAdded": "2026-12-18",
+      "summary": "Persistent stateful agent environments on Durable Objects with hibernation, callable RPCs, sub-agents, MCP, scheduling, and sandboxed code execution.",
+      "tags": [
+        "durable-objects",
+        "mcp",
+        "stateful",
+        "workers"
+      ],
+      "usecase": "Use it to deploy millions of idle-cost-free agents that wake on demand and keep state across restarts for multi-user or multi-session work.",
+      "returning": false
+    },
+    {
+      "id": "loop-2026-12-18",
+      "title": "loop",
+      "authors": "Soket AI",
+      "source": "GitHub",
+      "url": "https://github.com/soketlabs/loop",
+      "type": "harness",
+      "dateAdded": "2026-12-18",
+      "summary": "Rust agent harness with unified LLM providers, sessions, Podman or Seatbelt sandboxing, durable runtime, skills, and TUI.",
+      "tags": [
+        "rust",
+        "sandbox",
+        "durable",
+        "tui"
+      ],
+      "usecase": "Use it to run long-lived local agents that survive client restarts via a shared runtime and keep sandboxed shell access under explicit policy.",
+      "returning": false
+    },
+    {
+      "id": "harness-kernel-2026-12-18",
+      "title": "harness-kernel",
+      "authors": "rarebit-one",
+      "source": "GitHub",
+      "url": "https://github.com/rarebit-one/harness-kernel",
+      "type": "harness",
+      "dateAdded": "2026-12-18",
+      "summary": "Provider-neutral TypeScript kernel for LLM adapters, tool-use loops, MCP connectors, sandbox primitives, and pluggable agent engines.",
+      "tags": [
+        "typescript",
+        "kernel",
+        "mcp",
+        "provider-neutral"
+      ],
+      "usecase": "Use it as the commodity core under your own app harness so model routing, tools, and engines stay swappable without framework lock-in.",
+      "returning": false
+    },
+    {
+      "id": "restate-agent-2026-12-18",
+      "title": "Restate Agent",
+      "authors": "Restate",
+      "source": "GitHub",
+      "url": "https://github.com/restatedev/agent",
+      "type": "repo",
+      "dateAdded": "2026-12-18",
+      "summary": "TypeScript reference architecture for durable steerable agents on Restate with approvals, sandboxed code, sub-agents, schedules, and memory.",
+      "tags": [
+        "typescript",
+        "durable",
+        "restate",
+        "approvals"
+      ],
+      "usecase": "Use it to prototype crash-resilient agent sessions whose handles stay stable across restarts and version upgrades.",
+      "returning": false
+    },
+    {
+      "id": "libkrun-2026-12-18",
+      "title": "libkrun",
+      "authors": "libkrun",
+      "source": "GitHub",
+      "url": "https://github.com/libkrun/libkrun",
+      "type": "repo",
+      "dateAdded": "2026-12-18",
+      "summary": "Dynamic library for virtualization-based process isolation via KVM, HVF, or WHP, used by several agent sandbox projects.",
+      "tags": [
+        "microvm",
+        "libkrun",
+        "isolation",
+        "systems"
+      ],
+      "usecase": "Use it to embed microVM isolation into your own agent runner without reinventing the VMM surface.",
+      "returning": false
+    },
+    {
+      "id": "openenvision-worldatlas-harness-pieces-2026-12-18",
+      "title": "OpenEnvision WorldAtlas harness pieces",
+      "authors": "OpenEnvision",
+      "source": "GitHub",
+      "url": "https://github.com/OpenEnvision/WorldAtlas",
+      "type": "repo",
+      "dateAdded": "2026-12-18",
+      "summary": "World-model benchmark and related agent harness code for image-conditioned next-state evaluation that coding agents can drive.",
+      "tags": [
+        "benchmark",
+        "world-model",
+        "eval"
+      ],
+      "usecase": "Use it to wire agents into structured world simulation loops when you need measurable long-horizon spatial reasoning.",
+      "returning": false
+    },
+    {
+      "id": "livebench-2-0-harness-2026-12-18",
+      "title": "LiveBench 2.0 harness",
+      "authors": "LiveBench",
+      "source": "GitHub",
+      "url": "https://livebench.ai",
+      "type": "harness",
+      "dateAdded": "2026-12-18",
+      "summary": "Contamination-free long-horizon agentic benchmark harness with Docker sandbox and graders across coding, browser, research, and more.",
+      "tags": [
+        "eval",
+        "sandbox",
+        "benchmark"
+      ],
+      "usecase": "Use it to score your own agent loop under a fixed toolset inside a Linux sandbox without leaking private task sets.",
+      "returning": false
+    },
+    {
+      "id": "agent-sandboxes-examples-2026-12-18",
+      "title": "agent-sandboxes examples",
+      "authors": "disler",
+      "source": "GitHub",
+      "url": "https://github.com/disler/agent-sandboxes",
+      "type": "repo",
+      "dateAdded": "2026-12-18",
+      "summary": "Practical patterns for scaling agentic engineering with E2B-style sandboxes and coding agent forks.",
+      "tags": [
+        "e2b",
+        "patterns",
+        "isolation"
+      ],
+      "usecase": "Use it to clone working isolation patterns that let you spin many independent agent forks safely.",
+      "returning": false
+    },
+    {
+      "id": "vharness-concepts-formal-microkernel-harness-2026-12-18",
+      "title": "vHarness concepts (formal microkernel harness)",
+      "authors": "Hengbin Zhang et al.",
+      "source": "arXiv companion code notes",
+      "url": "https://arxiv.org/abs/2612.20556",
+      "type": "repo",
+      "dateAdded": "2026-12-18",
+      "summary": "Formally verified harness kernel approach that isolates async safety control logic while host services handle I/O.",
+      "tags": [
+        "formal",
+        "microkernel",
+        "safety"
+      ],
+      "usecase": "Use it to study or adapt a verified control core when you need stronger async safety guarantees around tool launches.",
+      "returning": false
+    },
+    {
+      "id": "strands-box-on-agentcore-runtime-keeps-credentials-outside-the-microvm-2026-12-18",
+      "title": "Strands Box on AgentCore Runtime keeps credentials outside the microVM",
+      "authors": "AWS Builder Center",
+      "source": "AWS",
+      "url": "https://builder.aws.com/content/3Ncv0mFtlncDDlmx9LBTTbCDGDI/aws-reinvent-2026dont-trust-the-sandbox-alone-why-strands-box-on-agentcore-runtime-keeps-the-credential-outside-the-microvm",
+      "type": "article",
+      "dateAdded": "2026-12-18",
+      "summary": "The writeup argues that sandbox boundaries alone are insufficient because agents can still abuse tools once they hold credentials. Strands Box on AgentCore pairs semantic policy with a hard rule that secrets never live next to the agent process.",
+      "tags": [
+        "aws",
+        "security",
+        "microvm",
+        "strands"
+      ]
+    },
+    {
+      "id": "firecracker-vs-gvisor-for-ai-agent-sandboxes-2026-12-18",
+      "title": "Firecracker vs gVisor for AI agent sandboxes",
+      "authors": "E2B",
+      "source": "E2B",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "type": "article",
+      "dateAdded": "2026-12-18",
+      "summary": "The comparison lays out when a full guest kernel beats a user-space kernel for agents that install packages or nest containers. It also notes density and GPU tradeoffs that power users hit when choosing isolation tiers.",
+      "tags": [
+        "firecracker",
+        "gvisor",
+        "sandbox",
+        "isolation"
+      ]
+    },
     {
       "id": "arcbox-2026-12-17",
       "title": "ArcBox",
@@ -10573,217 +10781,6 @@
       ],
       "usecase": "Use it to wire E2B sessions into AI SDK tools and harnesses with restricted surfaces.",
       "returning": false
-    },
-    {
-      "id": "ryanalberts-comparisons-2026-10-09",
-      "title": "RyanAlberts comparisons",
-      "authors": "RyanAlberts",
-      "source": "GitHub",
-      "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses/blob/main/comparisons/best-ai-agent-harnesses-2026.md",
-      "type": "repo",
-      "dateAdded": "2026-10-09",
-      "summary": "Category-ranked top harnesses regenerated weekly from live star and capability data.",
-      "tags": [
-        "ranking",
-        "comparison",
-        "harness"
-      ],
-      "usecase": "Use it to shortlist progressive-disclosure, coding, or research harnesses by current metrics.",
-      "returning": false
-    },
-    {
-      "id": "aws-launches-strands-box-open-source-agent-sandbox-2026-10-09",
-      "title": "AWS launches Strands Box open-source agent sandbox",
-      "authors": "Fernando Dingler / AWS",
-      "source": "AWS Open Source Blog",
-      "url": "https://aws.amazon.com/blogs/opensource/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/",
-      "type": "release",
-      "dateAdded": "2026-10-09",
-      "summary": "Strands Box combines OS isolation with Dogwood policies, Strands Shell, and Monty so agents face fine-grained action controls rather than YOLO mode. It is Apache-2.0, macOS-first, and works with any harness.",
-      "tags": [
-        "aws",
-        "sandbox",
-        "release",
-        "policy"
-      ]
-    },
-    {
-      "id": "mecatl-the-case-for-a-cloud-native-agent-harness-2026-10-09",
-      "title": "Mecatl: the case for a cloud-native agent harness",
-      "authors": "Craig McLuckie",
-      "source": "CNCF",
-      "url": "https://www.cncf.io/blog/2026/09/28/the-case-for-a-cloud-native-agent-harness/",
-      "type": "article",
-      "dateAdded": "2026-10-09",
-      "summary": "Stacklok argues agent runtimes must be distributed systems with durable state, leases, and replaceable execution planes. Mecatl ships as the open reference that keeps the loop independent of clients and infrastructure.",
-      "tags": [
-        "cncf",
-        "harness",
-        "kubernetes",
-        "essay"
-      ]
-    },
-    {
-      "id": "elizaos-2026-10-08",
-      "title": "elizaOS",
-      "authors": "elizaOS",
-      "source": "GitHub",
-      "url": "https://github.com/elizaOS/eliza",
-      "type": "harness",
-      "dateAdded": "2026-10-08",
-      "summary": "Open-source agentic operating system with core runtime, plugins, local inference, native bridges, and multi-surface apps.",
-      "tags": [
-        "agent-os",
-        "runtime",
-        "plugins",
-        "typescript",
-        "local-inference"
-      ],
-      "usecase": "Use it to stand up a full plugin-extensible agent OS that owns memory actions connectors and device bridges.",
-      "returning": false
-    },
-    {
-      "id": "abox-2026-10-08",
-      "title": "ABox",
-      "authors": "AdminTurnedDevOps",
-      "source": "GitHub",
-      "url": "https://github.com/AdminTurnedDevOps/ABox",
-      "type": "harness",
-      "dateAdded": "2026-10-08",
-      "summary": "Experimental microVM-native zero-trust local agent harness with semantic authorization and host TUI/SDK on Apple Silicon.",
-      "tags": [
-        "microvm",
-        "zero-trust",
-        "local",
-        "harness",
-        "libkrun"
-      ],
-      "usecase": "Use it to keep prompts tools and model calls inside a libkrun guest while the host only brokers approvals.",
-      "returning": false
-    },
-    {
-      "id": "agent-eval-harness-2026-10-08",
-      "title": "agent-eval-harness",
-      "authors": "sebuzdugan",
-      "source": "GitHub",
-      "url": "https://github.com/sebuzdugan/agent-eval-harness",
-      "type": "harness",
-      "dateAdded": "2026-10-08",
-      "summary": "Tiny reproducible eval harness proving per-task microVM isolation is required to stop agents from cheating benchmarks.",
-      "tags": [
-        "eval",
-        "harness",
-        "isolation",
-        "microvm",
-        "benchmark"
-      ],
-      "usecase": "Use it to run held-out verification on Tensorlake Firecracker sandboxes so scores cannot be gamed by the agent.",
-      "returning": false
-    },
-    {
-      "id": "pi-herdsman-2026-10-08",
-      "title": "pi-herdsman",
-      "authors": "boadij",
-      "source": "GitHub",
-      "url": "https://github.com/boadij/pi-herdsman",
-      "type": "harness",
-      "dateAdded": "2026-10-08",
-      "summary": "Orchestration layer that turns Pi sessions into coordinated fleets with nested delegation background work and herdr supervision.",
-      "tags": [
-        "orchestration",
-        "pi",
-        "multi-agent",
-        "worktree"
-      ],
-      "usecase": "Use it to fan parallel Pi coding agents across worktrees while a supervisor owns ownership and handoff.",
-      "returning": false
-    },
-    {
-      "id": "archkeel-2026-10-08",
-      "title": "Archkeel",
-      "authors": "rapiddweller",
-      "source": "GitHub",
-      "url": "https://github.com/rapiddweller/archkeel",
-      "type": "tool",
-      "dateAdded": "2026-10-08",
-      "summary": "Deterministic architecture boundary checker for agent-written code that reports forbidden imports and evidence without an LLM.",
-      "tags": [
-        "architecture",
-        "guardrails",
-        "deterministic",
-        "ci"
-      ],
-      "usecase": "Use it to gate agent PRs with static architecture contracts that stay visible as PASS FAIL or UNKNOWN.",
-      "returning": false
-    },
-    {
-      "id": "smol-pi-2026-10-08",
-      "title": "smol-pi",
-      "authors": "neuroblaze",
-      "source": "GitHub",
-      "url": "https://github.com/neuroblaze/smol-pi",
-      "type": "tool",
-      "dateAdded": "2026-10-08",
-      "summary": "Shell utility that runs the Pi coding agent inside ephemeral smolvm microVMs with scoped mounts and egress modes.",
-      "tags": [
-        "pi",
-        "smolvm",
-        "sandbox",
-        "cli"
-      ],
-      "usecase": "Use it to confine Pi to a disposable kernel so home keys and host processes stay unreachable.",
-      "returning": false
-    },
-    {
-      "id": "orchard-2026-10-08",
-      "title": "Orchard",
-      "authors": "microsoft",
-      "source": "GitHub",
-      "url": "https://github.com/microsoft/Orchard",
-      "type": "harness",
-      "dateAdded": "2026-10-08",
-      "summary": "Kubernetes-native agentic modeling framework that decouples Orchard Env sandboxes from any training or harness loop.",
-      "tags": [
-        "kubernetes",
-        "sandbox",
-        "rl",
-        "training"
-      ],
-      "usecase": "Use it to share one cheap sandbox substrate across SFT RL and multiple coding harnesses on spot clusters.",
-      "returning": false
-    },
-    {
-      "id": "agent-lightning-v1-0-3500-line-harnessed-agentic-rl-framework-2026-10-08",
-      "title": "Agent Lightning v1.0: 3500-line harnessed agentic RL framework",
-      "authors": "Microsoft Research",
-      "source": "Microsoft Research Blog",
-      "url": "https://www.microsoft.com/en-us/research/blog/agent-lightning-v1-0-a-3500-line-lightweight-agentic-rl-framework-for-training-agents-with-real-harnesses/",
-      "type": "release",
-      "dateAdded": "2026-10-08",
-      "summary": "Microsoft Research Asia ships Agent Lightning v1.0 as a complete harnessed RL control plane in roughly 3500 lines with native Kubernetes jobs. The same deployment harness participates in training so coding agents improve on SWE-bench without reimplementation.",
-      "tags": [
-        "rl",
-        "harness",
-        "kubernetes",
-        "training",
-        "microsoft"
-      ]
-    },
-    {
-      "id": "pi-1-0-hardens-the-minimal-extensible-agent-harness-2026-10-08",
-      "title": "Pi 1.0 hardens the minimal extensible agent harness",
-      "authors": "Earendil / DevToolLab",
-      "source": "DevToolLab Blog",
-      "url": "https://devtoollab.com/blog/what-is-an-agent-harness",
-      "type": "article",
-      "dateAdded": "2026-10-08",
-      "summary": "Pi 1.0 is framed as a hardened minimal extensible harness that lets power users own the loop skills and packages instead of a closed product. The writeup contrasts harnesses with models and shows why the same weights swing tens of points across runtimes.",
-      "tags": [
-        "pi",
-        "harness",
-        "minimal",
-        "extensible"
-      ]
     }
   ]
 }

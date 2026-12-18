@@ -1,7 +1,213 @@
 {
-  "lastUpdated": "2026-12-17",
-  "count": 777,
+  "lastUpdated": "2026-12-18",
+  "count": 785,
   "tools": [
+    {
+      "slug": "agent-sandboxes",
+      "title": "agent-sandboxes examples",
+      "authors": "disler",
+      "source": "GitHub",
+      "url": "https://github.com/disler/agent-sandboxes",
+      "type": "repo",
+      "summary": "Practical patterns for scaling agentic engineering with E2B-style sandboxes and coding agent forks.",
+      "usecase": "Use it to clone working isolation patterns that let you spin many independent agent forks safely.",
+      "tags": [
+        "e2b",
+        "patterns",
+        "isolation"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agents",
+      "title": "Cloudflare Agents",
+      "authors": "cloudflare",
+      "source": "GitHub",
+      "url": "https://github.com/cloudflare/agents",
+      "type": "tool",
+      "summary": "Persistent stateful agent environments on Durable Objects with hibernation, callable RPCs, sub-agents, MCP, scheduling, and sandboxed code execution.",
+      "usecase": "Use it to deploy millions of idle-cost-free agents that wake on demand and keep state across restarts for multi-user or multi-session work.",
+      "tags": [
+        "durable-objects",
+        "edge",
+        "mcp",
+        "workflows"
+      ],
+      "firstSeen": "2026-09-17",
+      "lastSeen": "2026-12-18",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harness-kernel",
+      "title": "harness-kernel",
+      "authors": "rarebit-one",
+      "source": "GitHub",
+      "url": "https://github.com/rarebit-one/harness-kernel",
+      "type": "harness",
+      "summary": "Provider-neutral TypeScript kernel for LLM adapters, tool-use loops, MCP connectors, sandbox primitives, and pluggable agent engines.",
+      "usecase": "Use it as the commodity core under your own app harness so model routing, tools, and engines stay swappable without framework lock-in.",
+      "tags": [
+        "typescript",
+        "kernel",
+        "mcp",
+        "provider-neutral"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "libkrun",
+      "title": "libkrun",
+      "authors": "libkrun",
+      "source": "GitHub",
+      "url": "https://github.com/libkrun/libkrun",
+      "type": "repo",
+      "summary": "Dynamic library for virtualization-based process isolation via KVM, HVF, or WHP, used by several agent sandbox projects.",
+      "usecase": "Use it to embed microVM isolation into your own agent runner without reinventing the VMM surface.",
+      "tags": [
+        "microvm",
+        "libkrun",
+        "isolation",
+        "systems"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "livebench-2-0-harness",
+      "title": "LiveBench 2.0 harness",
+      "authors": "LiveBench",
+      "source": "GitHub",
+      "url": "https://livebench.ai",
+      "type": "harness",
+      "summary": "Contamination-free long-horizon agentic benchmark harness with Docker sandbox and graders across coding, browser, research, and more.",
+      "usecase": "Use it to score your own agent loop under a fixed toolset inside a Linux sandbox without leaking private task sets.",
+      "tags": [
+        "eval",
+        "sandbox",
+        "benchmark"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "loop",
+      "title": "loop",
+      "authors": "Soket AI",
+      "source": "GitHub",
+      "url": "https://github.com/soketlabs/loop",
+      "type": "harness",
+      "summary": "Rust agent harness with unified LLM providers, sessions, Podman or Seatbelt sandboxing, durable runtime, skills, and TUI.",
+      "usecase": "Use it to run long-lived local agents that survive client restarts via a shared runtime and keep sandboxed shell access under explicit policy.",
+      "tags": [
+        "rust",
+        "sandbox",
+        "durable",
+        "tui"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "microvm",
+      "title": "microvm (0xthierry)",
+      "authors": "0xthierry",
+      "source": "GitHub",
+      "url": "https://github.com/0xthierry/microvm",
+      "type": "repo",
+      "summary": "Linux CLI that builds and runs local Firecracker microVMs from Dockerfiles for isolated coding agents and dev workloads.",
+      "usecase": "Use it to give any coding agent a real guest kernel boundary with SSH access, NAT outbound, and quick create-up-ssh-down cycles.",
+      "tags": [
+        "Firecracker",
+        "local",
+        "microVM",
+        "isolation"
+      ],
+      "firstSeen": "2026-10-04",
+      "lastSeen": "2026-12-18",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "worldatlas",
+      "title": "OpenEnvision WorldAtlas harness pieces",
+      "authors": "OpenEnvision",
+      "source": "GitHub",
+      "url": "https://github.com/OpenEnvision/WorldAtlas",
+      "type": "repo",
+      "summary": "World-model benchmark and related agent harness code for image-conditioned next-state evaluation that coding agents can drive.",
+      "usecase": "Use it to wire agents into structured world simulation loops when you need measurable long-horizon spatial reasoning.",
+      "tags": [
+        "benchmark",
+        "world-model",
+        "eval"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent",
+      "title": "Restate Agent",
+      "authors": "Restate",
+      "source": "GitHub",
+      "url": "https://github.com/restatedev/agent",
+      "type": "repo",
+      "summary": "TypeScript reference architecture for durable steerable agents on Restate with approvals, sandboxed code, sub-agents, schedules, and memory.",
+      "usecase": "Use it to prototype crash-resilient agent sessions whose handles stay stable across restarts and version upgrades.",
+      "tags": [
+        "typescript",
+        "durable",
+        "restate",
+        "approvals"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "2612.20556",
+      "title": "vHarness concepts (formal microkernel harness)",
+      "authors": "Hengbin Zhang et al.",
+      "source": "arXiv companion code notes",
+      "url": "https://arxiv.org/abs/2612.20556",
+      "type": "repo",
+      "summary": "Formally verified harness kernel approach that isolates async safety control logic while host services handle I/O.",
+      "usecase": "Use it to study or adapt a verified control core when you need stronger async safety guarantees around tool launches.",
+      "tags": [
+        "formal",
+        "microkernel",
+        "safety"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-execution-harness",
       "title": "agent-execution-harness",
@@ -9912,27 +10118,6 @@
       ]
     },
     {
-      "slug": "microvm",
-      "title": "microvm (0xthierry)",
-      "authors": "0xthierry",
-      "source": "GitHub",
-      "url": "https://github.com/0xthierry/microvm",
-      "type": "repo",
-      "summary": "Local Firecracker microVM tool for running isolated coding agents and dev workloads from Dockerfiles.",
-      "usecase": "Use it to give any CLI coding agent a real VM boundary on your laptop with persistent disks and controlled networking.",
-      "tags": [
-        "Firecracker",
-        "local",
-        "microVM",
-        "isolation"
-      ],
-      "firstSeen": "2026-10-04",
-      "lastSeen": "2026-10-04",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "agent-harness",
       "title": "agentic-harness (skills)",
       "authors": "codejunkie99",
@@ -12283,27 +12468,6 @@
         "sandbox",
         "cli",
         "go"
-      ],
-      "firstSeen": "2026-09-17",
-      "lastSeen": "2026-09-17",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agents",
-      "title": "Cloudflare Agents",
-      "authors": "cloudflare",
-      "source": "GitHub",
-      "url": "https://github.com/cloudflare/agents",
-      "type": "tool",
-      "summary": "SDK for persistent stateful agents on Durable Objects with MCP, workflows, voice, browser agents, code mode, and sandboxed execution.",
-      "usecase": "Use it to deploy always-on edge agents that keep state, schedule work, and call tools without a separate control plane.",
-      "tags": [
-        "durable-objects",
-        "edge",
-        "mcp",
-        "workflows"
       ],
       "firstSeen": "2026-09-17",
       "lastSeen": "2026-09-17",
