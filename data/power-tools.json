@@ -1,7 +1,196 @@
 {
-  "lastUpdated": "2026-12-18",
-  "count": 785,
+  "lastUpdated": "2026-12-19",
+  "count": 791,
   "tools": [
+    {
+      "slug": "agent-loop",
+      "title": "agent-loop (PHP)",
+      "authors": "voku",
+      "source": "GitHub",
+      "url": "https://github.com/voku/agent-loop",
+      "type": "harness",
+      "summary": "Provider-independent CLI that governs coding agents with contracts, next-action gates, kanban board, and recall compiler.",
+      "usecase": "Use it to force evidence-based done criteria around Codex, Claude Code, or similar without the harness calling an LLM itself.",
+      "tags": [
+        "contract",
+        "kanban",
+        "governed-loop",
+        "CLI"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentbox",
+      "title": "agentbox (NixOS)",
+      "authors": "gotha",
+      "source": "GitHub",
+      "url": "https://github.com/gotha/agentbox",
+      "type": "repo",
+      "summary": "NixOS-based virtual machine toolkit for reproducible isolated development environments that agents can create and manage.",
+      "usecase": "Use it to mount or clone projects into declarative NixOS VMs so agents execute builds and tests without host side effects.",
+      "tags": [
+        "NixOS",
+        "VM",
+        "reproducible",
+        "skill"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentloop",
+      "title": "AgentLoop",
+      "authors": "aiedwardyi",
+      "source": "GitHub",
+      "url": "https://github.com/aiedwardyi/AgentLoop",
+      "type": "harness",
+      "summary": "Local orchestration daemon for long tasks with fresh worker and critic cycles, file memory, git checkpoints, and dashboard.",
+      "usecase": "Use it to run multi-project coding loops with Codex or Claude Code engines where each cycle starts a clean context process.",
+      "tags": [
+        "orchestration",
+        "critic",
+        "dashboard",
+        "MCP"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "clawk",
+      "title": "clawk",
+      "authors": "clawkwork",
+      "source": "GitHub",
+      "url": "https://github.com/clawkwork/clawk",
+      "type": "tool",
+      "summary": "CLI that boots a disposable Linux VM per project so coding agents run as root inside the guest with network allow-lists and host secrets kept out.",
+      "usecase": "Use it to launch Claude Code, Codex, or other runners in a per-repo microVM with ssh-agent forwarding and one-command destroy-recreate.",
+      "tags": [
+        "sandbox",
+        "microvm",
+        "cli",
+        "isolation"
+      ],
+      "firstSeen": "2026-09-11",
+      "lastSeen": "2026-12-19",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "frontieragent",
+      "title": "FrontierAgent",
+      "authors": "ApodexAI",
+      "source": "GitHub",
+      "url": "https://github.com/ApodexAI/FrontierAgent",
+      "type": "tool",
+      "summary": "Open agent runtime and TUI with stateful ReAct and Agent Team modes, task board, and task-scoped sandboxed file work.",
+      "usecase": "Use it to run long-horizon research or repo work with parallel sub-agents and fail-closed sandbox paths for inputs workspace and outputs.",
+      "tags": [
+        "tui",
+        "multi-agent",
+        "sandbox",
+        "eval"
+      ],
+      "firstSeen": "2026-09-30",
+      "lastSeen": "2026-12-19",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "steel-browser",
+      "title": "Steel Browser",
+      "authors": "steel-dev",
+      "source": "GitHub",
+      "url": "https://github.com/steel-dev/steel-browser",
+      "type": "tool",
+      "summary": "Open-source browser API and sandbox for AI agents with sessions, CDP control, stealth, live view, and agent-first Commands API.",
+      "usecase": "Use it to give any coding or research agent a self-hosted Chrome session with snapshots, refs, and batch commands without building browser infra.",
+      "tags": [
+        "browser",
+        "sandbox",
+        "agents",
+        "cdp"
+      ],
+      "firstSeen": "2026-09-20",
+      "lastSeen": "2026-12-19",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "cli",
+      "title": "Steel CLI",
+      "authors": "steel-dev",
+      "source": "GitHub",
+      "url": "https://github.com/steel-dev/cli",
+      "type": "tool",
+      "summary": "Terminal CLI and skills that give coding agents production browser sessions with stealth, proxies, long sessions, and cloud or self-host backends.",
+      "usecase": "Use it to attach a durable browser to any agent from the shell with markdown-first snapshots and session profiles.",
+      "tags": [
+        "browser",
+        "CLI",
+        "skills",
+        "sessions"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "symphony",
+      "title": "Symphony",
+      "authors": "skorokithakis",
+      "source": "GitHub",
+      "url": "https://github.com/skorokithakis/symphony",
+      "type": "harness",
+      "summary": "Self-hosted web UI and daemon that runs coding agents on tickets inside bubblewrap sandboxes with parallel ticket clones.",
+      "usecase": "Use it to turn tickets into sandboxed agent turns you can answer from phone or desk while several repos work in parallel.",
+      "tags": [
+        "tickets",
+        "bubblewrap",
+        "self-host",
+        "async"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "waku-agent",
+      "title": "waku-agent",
+      "authors": "ShenSeanChen",
+      "source": "GitHub",
+      "url": "https://github.com/ShenSeanChen/waku-agent",
+      "type": "tool",
+      "summary": "Minimal local-first personal agent exposing harness, loop, memory, and eval pillars in readable Python with SQLite memory.",
+      "usecase": "Use it to run and inspect a transparent agent loop on your laptop with semantic episodic memory you can open as a single file.",
+      "tags": [
+        "local-first",
+        "memory",
+        "loop",
+        "eval"
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-sandboxes",
       "title": "agent-sandboxes examples",
@@ -10704,27 +10893,6 @@
       ]
     },
     {
-      "slug": "frontieragent",
-      "title": "FrontierAgent",
-      "authors": "ApodexAI",
-      "source": "GitHub",
-      "url": "https://github.com/ApodexAI/FrontierAgent",
-      "type": "tool",
-      "summary": "Open-source agent runtime and TUI with native ReAct and Agent Team modes, task-scoped sandboxes and separate eval harness.",
-      "usecase": "Use it to run long-horizon research or coding workflows with parallel sub-agents and fail-closed file/shell isolation.",
-      "tags": [
-        "tui",
-        "multi-agent",
-        "sandbox",
-        "eval"
-      ],
-      "firstSeen": "2026-09-30",
-      "lastSeen": "2026-09-30",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "gatewaystack",
       "title": "GatewayStack",
       "authors": "agentic-control-plane",
@@ -12027,27 +12195,6 @@
         "daemon",
         "multi-agent",
         "cli"
-      ],
-      "firstSeen": "2026-09-20",
-      "lastSeen": "2026-09-20",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "steel-browser",
-      "title": "Steel Browser",
-      "authors": "steel-dev",
-      "source": "GitHub",
-      "url": "https://github.com/steel-dev/steel-browser",
-      "type": "tool",
-      "summary": "Open-source browser API and sandbox built for AI agents, with sessions, stealth, proxies, CDP, and self-host or cloud options.",
-      "usecase": "Use it to give any agent reliable web automation without building browser infrastructure or fighting anti-bot measures.",
-      "tags": [
-        "browser",
-        "sandbox",
-        "agents",
-        "cdp"
       ],
       "firstSeen": "2026-09-20",
       "lastSeen": "2026-09-20",
@@ -14051,27 +14198,6 @@
         "hardware",
         "mcp",
         "sandbox"
-      ],
-      "firstSeen": "2026-09-11",
-      "lastSeen": "2026-09-11",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "clawk",
-      "title": "clawk",
-      "authors": "clawkwork",
-      "source": "GitHub",
-      "url": "https://github.com/clawkwork/clawk",
-      "type": "tool",
-      "summary": "CLI that boots a disposable Linux microVM per project so coding agents run with root inside the guest while host files and keys stay unreachable.",
-      "usecase": "Use it to attach Claude Code, Codex, or a shell to a per-repo VM with network allow-lists and resume via attach without Docker.",
-      "tags": [
-        "sandbox",
-        "microvm",
-        "cli",
-        "isolation"
       ],
       "firstSeen": "2026-09-11",
       "lastSeen": "2026-09-11",
