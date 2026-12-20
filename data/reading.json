@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-20",
   "issues": [
+    {
+      "date": "2026-12-20",
+      "title": "Self-hosted microVM sandboxes and thin durable harnesses under any agent loop",
+      "blurb": "Power users are wiring kernel-isolated sandboxes and local-first control planes under their own coding loops instead of waiting on closed IDEs. Today’s list favors clone-and-run runtimes, Rust/Go harnesses, and E2B-compatible microVM planes you can actually operate."
+    },
     {
       "date": "2026-12-19",
       "title": "Open microkernels and microVMs that own the agent control plane",
@@ -315,14 +320,81 @@
       "date": "2026-10-11",
       "title": "Clone-ready microVM substrates and harness loops that power-users wire under any agent",
       "blurb": "Today's digest centers on embeddable, forkable, and policy-enforced microVM runtimes plus thin control planes that give coding agents their own kernels without vendor lock-in. Power users get clone-and-run isolation, snapshot fan-out, and eval isolation they can drop into existing loops."
-    },
-    {
-      "date": "2026-10-10",
-      "title": "MicroVM forks and local harness control planes overtake cloud IDEs",
-      "blurb": "Power users are wiring disposable kernels, credential brokers, and pluggable loops into their own agent cycles. Today’s picks emphasize clone-and-run sandboxes plus self-hosted runtimes that keep secrets and state off the model path."
     }
   ],
   "items": [
+    {
+      "id": "software-factory-2026-12-20",
+      "title": "Software Factory",
+      "authors": "Agentrail",
+      "source": "GitHub",
+      "url": "https://github.com/agentrail-co/software-factory",
+      "type": "harness",
+      "dateAdded": "2026-12-20",
+      "summary": "Local-first control plane that runs coding agents in sandboxes with zero write credentials, offline gates, and exact-commit approvals.",
+      "tags": [
+        "control-plane",
+        "gates",
+        "approvals",
+        "sandbox",
+        "governance"
+      ],
+      "usecase": "Use it to gate agent PRs behind deterministic offline checks and bind human approval to the precise commit under review.",
+      "returning": false
+    },
+    {
+      "id": "agent-harness-lab-2026-12-20",
+      "title": "agent-harness-lab",
+      "authors": "abhishekramkrishna",
+      "source": "GitHub",
+      "url": "https://github.com/abhishekramkrishna/agent-harness-lab",
+      "type": "repo",
+      "dateAdded": "2026-12-20",
+      "summary": "Dependency-free Python lab that builds loops, graphs, and skills then ablates each control to measure failure containment.",
+      "tags": [
+        "ablation",
+        "lab",
+        "Python",
+        "eval",
+        "controls"
+      ],
+      "usecase": "Use it to quantify which harness controls stop which failure modes on small real Python tasks with real tests.",
+      "returning": false
+    },
+    {
+      "id": "openharness-2026-12-20",
+      "title": "openharness",
+      "authors": "autonomous-ai",
+      "source": "GitHub",
+      "url": "https://github.com/autonomous-ai/openharness",
+      "type": "tool",
+      "dateAdded": "2026-12-20",
+      "summary": "Command-center style harness that unifies multiple coding agents and machines under one workspace of tabs and sessions.",
+      "tags": [
+        "multi-harness",
+        "command-center",
+        "skills",
+        "workspace"
+      ],
+      "usecase": "Use it to drive Claude Code, Codex, and other agents from one local board with shared skills and cross-harness handoffs.",
+      "returning": false
+    },
+    {
+      "id": "one-million-sandboxes-in-28-seconds-agent-rl-hits-the-infra-wall-2026-12-20",
+      "title": "One Million Sandboxes in 28 Seconds: Agent RL Hits the Infra Wall",
+      "authors": "n8n Lab News",
+      "source": "n8nlab.io",
+      "url": "https://n8nlab.io/news/agent-sandbox-density-becomes-the-bottleneck",
+      "type": "article",
+      "dateAdded": "2026-12-20",
+      "summary": "Google measured one million concurrent sandboxes launching in under 28 seconds on a standard GKE cluster using its Agent Substrate runtime, then sustained over a million active sandboxes across tens of terabytes of task images. The writeup argues density and control-plane design, not model quality, are the new bottleneck for agent RL and fleets.",
+      "tags": [
+        "sandbox-density",
+        "GKE",
+        "Agent Substrate",
+        "infra"
+      ]
+    },
     {
       "id": "frontieragent-2026-12-19",
       "title": "FrontierAgent",
@@ -10710,76 +10782,6 @@
         "bare-metal"
       ],
       "usecase": "Use it to pack high-density agent sandboxes onto metal for cost-efficient parallel evaluation.",
-      "returning": false
-    },
-    {
-      "id": "mgit-2026-10-11",
-      "title": "mgit",
-      "authors": "hyper-swe",
-      "source": "GitHub",
-      "url": "https://github.com/hyper-swe/mgit",
-      "type": "harness",
-      "dateAdded": "2026-10-11",
-      "summary": "Sandboxed version control where agent work lands in per-task microVMs and only reviewed results reach main git.",
-      "tags": [
-        "git",
-        "microvm",
-        "audit",
-        "coding"
-      ],
-      "usecase": "Use it to let agents commit freely inside isolated VMs while your real repo stays clean until human accept.",
-      "returning": false
-    },
-    {
-      "id": "delonix-runtime-2026-10-11",
-      "title": "delonix-runtime",
-      "authors": "angolardevops",
-      "source": "GitHub",
-      "url": "https://github.com/angolardevops/delonix-runtime",
-      "type": "repo",
-      "dateAdded": "2026-10-11",
-      "summary": "Daemonless rootless-first Rust container and microVM runtime alternative to Docker/Podman.",
-      "tags": [
-        "rust",
-        "rootless",
-        "oci",
-        "microvm"
-      ],
-      "usecase": "Use it as a lightweight local runtime when agents need both OCI containers and microVM isolation without a daemon.",
-      "returning": false
-    },
-    {
-      "id": "agent-harness-vs-framework-vs-runtime-vs-sandbox-explained-2026-10-11",
-      "title": "Agent Harness vs Framework vs Runtime vs Sandbox, Explained",
-      "authors": "Illiana Reed",
-      "source": "camelAI",
-      "url": "https://camelai.com/blog/agent-harness-vs-framework-vs-runtime",
-      "type": "article",
-      "dateAdded": "2026-10-11",
-      "summary": "Clear layer definitions that separate frameworks (build your loop), harnesses (ready-made loops), runtimes (durable agent life) and sandboxes (code isolation). It gives boundary tests so teams stop mixing the four terms.",
-      "tags": [
-        "harness",
-        "framework",
-        "runtime",
-        "taxonomy"
-      ]
-    },
-    {
-      "id": "mi-2026-10-10",
-      "title": "mi",
-      "authors": "av",
-      "source": "GitHub",
-      "url": "https://github.com/av/mi",
-      "type": "harness",
-      "dateAdded": "2026-10-10",
-      "summary": "Minimal self-extending sandboxed agentic harness consisting of a loop, two tools and an LLM that hot-loads new tools from .mjs files.",
-      "tags": [
-        "harness",
-        "minimal",
-        "sandbox",
-        "self-extending"
-      ],
-      "usecase": "Use it to bootstrap a coding agent that can extend its own toolset while running inside an optional Docker sandbox.",
       "returning": false
     }
   ]

@@ -1,7 +1,71 @@
 {
-  "lastUpdated": "2026-12-19",
-  "count": 791,
+  "lastUpdated": "2026-12-20",
+  "count": 793,
   "tools": [
+    {
+      "slug": "agent-harness-lab",
+      "title": "agent-harness-lab",
+      "authors": "abhishekramkrishna",
+      "source": "GitHub",
+      "url": "https://github.com/abhishekramkrishna/agent-harness-lab",
+      "type": "repo",
+      "summary": "Dependency-free Python lab that builds loops, graphs, and skills then ablates each control to measure failure containment.",
+      "usecase": "Use it to quantify which harness controls stop which failure modes on small real Python tasks with real tests.",
+      "tags": [
+        "ablation",
+        "lab",
+        "Python",
+        "eval",
+        "controls"
+      ],
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "openharness",
+      "title": "openharness",
+      "authors": "autonomous-ai",
+      "source": "GitHub",
+      "url": "https://github.com/autonomous-ai/openharness",
+      "type": "harness",
+      "summary": "Command-center style harness that unifies multiple coding agents and machines under one workspace of tabs and sessions.",
+      "usecase": "Use it to drive Claude Code, Codex, and other agents from one local board with shared skills and cross-harness handoffs.",
+      "tags": [
+        "multi-agent",
+        "orchestration",
+        "tui"
+      ],
+      "firstSeen": "2026-09-30",
+      "lastSeen": "2026-12-20",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "software-factory",
+      "title": "Software Factory",
+      "authors": "Agentrail",
+      "source": "GitHub",
+      "url": "https://github.com/agentrail-co/software-factory",
+      "type": "harness",
+      "summary": "Local-first control plane that runs coding agents in sandboxes with zero write credentials, offline gates, and exact-commit approvals.",
+      "usecase": "Use it to gate agent PRs behind deterministic offline checks and bind human approval to the precise commit under review.",
+      "tags": [
+        "control-plane",
+        "gates",
+        "approvals",
+        "sandbox",
+        "governance"
+      ],
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-loop",
       "title": "agent-loop (PHP)",
@@ -10926,26 +10990,6 @@
         "memory",
         "learning",
         "agent"
-      ],
-      "firstSeen": "2026-09-30",
-      "lastSeen": "2026-09-30",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "openharness",
-      "title": "openharness",
-      "authors": "autonomous-ai",
-      "source": "GitHub",
-      "url": "https://github.com/autonomous-ai/openharness",
-      "type": "harness",
-      "summary": "Command-center harness that runs multiple coding agents and craft-specific tools side-by-side across local and remote machines.",
-      "usecase": "Use it to orchestrate code plus CAD, circuits or music agents from one board with per-craft harness.json definitions.",
-      "tags": [
-        "multi-agent",
-        "orchestration",
-        "tui"
       ],
       "firstSeen": "2026-09-30",
       "lastSeen": "2026-09-30",
