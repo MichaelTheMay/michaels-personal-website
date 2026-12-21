@@ -1,7 +1,255 @@
 {
-  "lastUpdated": "2026-12-20",
-  "count": 793,
+  "lastUpdated": "2026-12-21",
+  "count": 803,
   "tools": [
+    {
+      "slug": "agent-harness",
+      "title": "0xbadhash agent-harness",
+      "authors": "0xbadhash",
+      "source": "GitHub",
+      "url": "https://github.com/0xbadhash/agent-harness",
+      "type": "harness",
+      "summary": "Skill and script pack that installs a ship pipeline (spec, TDD, review, PR score, release) beside any product repo.",
+      "usecase": "Use it to drop reusable SKILL.md workflows and deterministic ship-flow gates into a repo so agents follow the same FSM every run.",
+      "tags": [
+        "skills",
+        "ship-pipeline",
+        "FSM"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "brood-box",
+      "title": "Brood Box",
+      "authors": "Stacklok",
+      "source": "GitHub",
+      "url": "https://github.com/stacklok/brood-box",
+      "type": "tool",
+      "summary": "CLI that runs coding agents inside libkrun microVMs on a CoW workspace snapshot with per-file diff review before changes flush to the host.",
+      "usecase": "Use it to boot Claude Code, Codex, or custom agents in hardware-isolated VMs and approve diffs only after the VM stops.",
+      "tags": [
+        "libkrun",
+        "microVM",
+        "diff-review",
+        "MCP"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "certo",
+      "title": "Certo",
+      "authors": "alessioricco",
+      "source": "GitHub",
+      "url": "https://github.com/alessioricco/Certo",
+      "type": "harness",
+      "summary": "Model-agnostic coding harness that picks a model per task, escalates on failure, and verifies with your own tests.",
+      "usecase": "Use it to route hard tasks up a model ladder and gate completion on local test evidence rather than the model saying done.",
+      "tags": [
+        "model-routing",
+        "verification",
+        "TypeScript"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "cleanroom",
+      "title": "Cleanroom",
+      "authors": "buildkite",
+      "source": "GitHub",
+      "url": "https://github.com/buildkite/cleanroom",
+      "type": "tool",
+      "summary": "Policy-controlled microVM sandboxes that bake warm spores from cleanroom.yaml with deny-by-default network policy and host-side credential mediation.",
+      "usecase": "Use it to bake reproducible microVM snapshots of a repo policy, then fork CoW children for parallel agent or CI runs without secrets in the guest.",
+      "tags": [
+        "microvm",
+        "policy",
+        "ci",
+        "snapshot"
+      ],
+      "firstSeen": "2026-09-30",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "fence",
+      "title": "Fence",
+      "authors": "fencesandbox",
+      "source": "GitHub",
+      "url": "https://github.com/fencesandbox/fence",
+      "type": "tool",
+      "summary": "Lightweight container-free sandbox CLI that blocks network by default and restricts filesystem and commands for semi-trusted agent and build workloads.",
+      "usecase": "Use it to run package installs, builds, or agent shells with domain allowlists and path rules without spinning up Docker.",
+      "tags": [
+        "sandbox",
+        "bubblewrap",
+        "macOS",
+        "Linux"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "go-microvm",
+      "title": "go-microvm",
+      "authors": "Stacklok",
+      "source": "GitHub",
+      "url": "https://github.com/stacklok/go-microvm",
+      "type": "repo",
+      "summary": "Go library and runner that boots OCI container images as libkrun microVMs with ports, virtio-fs, and egress controls.",
+      "usecase": "Use it to embed hardware-isolated OCI guests in your own agent control plane without rewriting images as full VMs.",
+      "tags": [
+        "libkrun",
+        "OCI",
+        "Go",
+        "isolation"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "handwork",
+      "title": "Handwork",
+      "authors": "Connor Love",
+      "source": "GitHub",
+      "url": "https://github.com/loveconnor/handwork",
+      "type": "tool",
+      "summary": "Zig-written coding agent harness with a native agent loop, terminal UI, managed long-running command sessions, and JS/WASM embedding surfaces.",
+      "usecase": "Use it to drive file edit and shell tools from a fast native Zig runtime while embedding the same loop in Node apps.",
+      "tags": [
+        "Zig",
+        "systems",
+        "TUI",
+        "embeddable"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "mecatl",
+      "title": "Mecatl",
+      "authors": "stacklok",
+      "source": "GitHub",
+      "url": "https://github.com/stacklok/mecatl",
+      "type": "harness",
+      "summary": "Cloud-native agent harness with a portable loop engine that runs as CLI, service, Kubernetes workload, or embedded library under OIDC and tool authority.",
+      "usecase": "Use it to deploy the same governed agent loop from laptop to mecak8s with headless reviewers and per-tool authority.",
+      "tags": [
+        "harness",
+        "kubernetes",
+        "cloud-native",
+        "permissions"
+      ],
+      "firstSeen": "2026-10-09",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "sdd-riper",
+      "title": "sdd-riper",
+      "authors": "huisezhiyin",
+      "source": "GitHub",
+      "url": "https://github.com/huisezhiyin/sdd-riper",
+      "type": "harness",
+      "summary": "Lightweight Rust harness for checkpointed, spec-driven coding loops with durable progress across restarts.",
+      "usecase": "Use it to keep long coding tasks checkpointed so a crash mid-run resumes from the last verified stage instead of replaying everything.",
+      "tags": [
+        "Rust",
+        "checkpoints",
+        "spec-driven"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "signetai",
+      "title": "SignetAI",
+      "authors": "Signet-AI",
+      "source": "GitHub",
+      "url": "https://github.com/Signet-AI/signetai",
+      "type": "tool",
+      "summary": "TypeScript layer to sync memories, transcripts, and knowledge across different agent harnesses.",
+      "usecase": "Use it to share session memory and transcripts between multiple harnesses so switching CLIs does not wipe context.",
+      "tags": [
+        "memory",
+        "multi-harness",
+        "TypeScript"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "submilli-runtime",
+      "title": "Submilli Runtime",
+      "authors": "Submilli",
+      "source": "GitHub",
+      "url": "https://github.com/submilli/submilli-runtime",
+      "type": "harness",
+      "summary": "WASM code-mode runtime with semantic Blueprints, Packages that hold credentials, default-deny permissions, and durable run recovery.",
+      "usecase": "Use it to let agents submit TypeScript programs that call your APIs only through rule-checked Packages so secrets never reach generated code.",
+      "tags": [
+        "WASM",
+        "code-mode",
+        "permissions",
+        "durable"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent",
+      "title": "Zig agent runtime",
+      "authors": "ZSeven-W",
+      "source": "GitHub",
+      "url": "https://github.com/ZSeven-W/agent",
+      "type": "repo",
+      "summary": "Zero-dependency Zig agent runtime with tool loop, agent teams, NAPI bridge, permission chain, and Anthropic/OpenAI/Ollama providers.",
+      "usecase": "Use it to embed multi-turn tool agents in Zig or Node via NAPI without pulling a heavyweight framework.",
+      "tags": [
+        "Zig",
+        "NAPI",
+        "multi-agent",
+        "permissions"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-harness-lab",
       "title": "agent-harness-lab",
@@ -9905,27 +10153,6 @@
       ]
     },
     {
-      "slug": "mecatl",
-      "title": "Mecatl",
-      "authors": "stacklok",
-      "source": "GitHub",
-      "url": "https://github.com/stacklok/mecatl",
-      "type": "harness",
-      "summary": "Cloud-native open-source agent harness with provider-agnostic loop, durable state, permissions, gRPC/HTTP APIs, and optional local microVM execution.",
-      "usecase": "Use it to run the same agent loop locally or on Kubernetes with Redis-backed sessions and deny-dominant permissions.",
-      "tags": [
-        "harness",
-        "kubernetes",
-        "cloud-native",
-        "permissions"
-      ],
-      "firstSeen": "2026-10-09",
-      "lastSeen": "2026-10-09",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "prime-sandboxes-microvms-agentic-rl",
       "title": "Prime Sandboxes",
       "authors": "Prime Intellect",
@@ -10928,27 +11155,6 @@
         "git",
         "verification",
         "cli"
-      ],
-      "firstSeen": "2026-09-30",
-      "lastSeen": "2026-09-30",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "cleanroom",
-      "title": "Cleanroom",
-      "authors": "buildkite",
-      "source": "GitHub",
-      "url": "https://github.com/buildkite/cleanroom",
-      "type": "tool",
-      "summary": "Policy-to-microVM compiler that bakes warm spores with deps installed, provenance and deny-by-default network for repo workloads.",
-      "usecase": "Use it to turn cleanroom.yaml into reproducible agent sandboxes that fork from hot snapshots for CI or local runs.",
-      "tags": [
-        "microvm",
-        "policy",
-        "ci",
-        "snapshot"
       ],
       "firstSeen": "2026-09-30",
       "lastSeen": "2026-09-30",

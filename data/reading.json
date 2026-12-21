@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "issues": [
+    {
+      "date": "2026-12-21",
+      "title": "MicroVM isolation and thin control planes that keep secrets outside the guest",
+      "blurb": "Today's picks center on sandboxes and harnesses that treat isolation as infrastructure: Firecracker and libkrun guests, deny-by-default egress, host-side credential brokers, and clone-and-run runtimes a power user can wire into an agent loop without another closed IDE."
+    },
     {
       "date": "2026-12-20",
       "title": "Self-hosted microVM sandboxes and thin durable harnesses under any agent loop",
@@ -315,14 +320,268 @@
       "date": "2026-10-13",
       "title": "Self-hosted microVM sandboxes and harness control planes that power-users actually clone",
       "blurb": "Today's crop centers on clone-and-run isolation layers, local-first runtimes, and observability-driven harness evolution. Power users get hardware boundaries, credential brokering, and session hopping without the banned household CLIs or closed IDEs."
-    },
-    {
-      "date": "2026-10-11",
-      "title": "Clone-ready microVM substrates and harness loops that power-users wire under any agent",
-      "blurb": "Today's digest centers on embeddable, forkable, and policy-enforced microVM runtimes plus thin control planes that give coding agents their own kernels without vendor lock-in. Power users get clone-and-run isolation, snapshot fan-out, and eval isolation they can drop into existing loops."
     }
   ],
   "items": [
+    {
+      "id": "cleanroom-2026-12-21",
+      "title": "Cleanroom",
+      "authors": "Buildkite",
+      "source": "GitHub",
+      "url": "https://github.com/buildkite/cleanroom",
+      "type": "tool",
+      "dateAdded": "2026-12-21",
+      "summary": "Policy-controlled microVM sandboxes that bake warm spores from cleanroom.yaml with deny-by-default network policy and host-side credential mediation.",
+      "tags": [
+        "microVM",
+        "Firecracker",
+        "policy",
+        "CI"
+      ],
+      "usecase": "Use it to bake reproducible microVM snapshots of a repo policy, then fork CoW children for parallel agent or CI runs without secrets in the guest.",
+      "returning": false
+    },
+    {
+      "id": "fence-2026-12-21",
+      "title": "Fence",
+      "authors": "fencesandbox",
+      "source": "GitHub",
+      "url": "https://github.com/fencesandbox/fence",
+      "type": "tool",
+      "dateAdded": "2026-12-21",
+      "summary": "Lightweight container-free sandbox CLI that blocks network by default and restricts filesystem and commands for semi-trusted agent and build workloads.",
+      "tags": [
+        "sandbox",
+        "bubblewrap",
+        "macOS",
+        "Linux"
+      ],
+      "usecase": "Use it to run package installs, builds, or agent shells with domain allowlists and path rules without spinning up Docker.",
+      "returning": false
+    },
+    {
+      "id": "brood-box-2026-12-21",
+      "title": "Brood Box",
+      "authors": "Stacklok",
+      "source": "GitHub",
+      "url": "https://github.com/stacklok/brood-box",
+      "type": "tool",
+      "dateAdded": "2026-12-21",
+      "summary": "CLI that runs coding agents inside libkrun microVMs on a CoW workspace snapshot with per-file diff review before changes flush to the host.",
+      "tags": [
+        "libkrun",
+        "microVM",
+        "diff-review",
+        "MCP"
+      ],
+      "usecase": "Use it to boot Claude Code, Codex, or custom agents in hardware-isolated VMs and approve diffs only after the VM stops.",
+      "returning": false
+    },
+    {
+      "id": "go-microvm-2026-12-21",
+      "title": "go-microvm",
+      "authors": "Stacklok",
+      "source": "GitHub",
+      "url": "https://github.com/stacklok/go-microvm",
+      "type": "repo",
+      "dateAdded": "2026-12-21",
+      "summary": "Go library and runner that boots OCI container images as libkrun microVMs with ports, virtio-fs, and egress controls.",
+      "tags": [
+        "libkrun",
+        "OCI",
+        "Go",
+        "isolation"
+      ],
+      "usecase": "Use it to embed hardware-isolated OCI guests in your own agent control plane without rewriting images as full VMs.",
+      "returning": false
+    },
+    {
+      "id": "submilli-runtime-2026-12-21",
+      "title": "Submilli Runtime",
+      "authors": "Submilli",
+      "source": "GitHub",
+      "url": "https://github.com/submilli/submilli-runtime",
+      "type": "harness",
+      "dateAdded": "2026-12-21",
+      "summary": "WASM code-mode runtime with semantic Blueprints, Packages that hold credentials, default-deny permissions, and durable run recovery.",
+      "tags": [
+        "WASM",
+        "code-mode",
+        "permissions",
+        "durable"
+      ],
+      "usecase": "Use it to let agents submit TypeScript programs that call your APIs only through rule-checked Packages so secrets never reach generated code.",
+      "returning": false
+    },
+    {
+      "id": "mecatl-2026-12-21",
+      "title": "Mecatl",
+      "authors": "Stacklok",
+      "source": "GitHub",
+      "url": "https://github.com/stacklok/mecatl",
+      "type": "harness",
+      "dateAdded": "2026-12-21",
+      "summary": "Cloud-native agent harness with a portable loop engine that runs as CLI, service, Kubernetes workload, or embedded library under OIDC and tool authority.",
+      "tags": [
+        "Kubernetes",
+        "OIDC",
+        "governance",
+        "Python"
+      ],
+      "usecase": "Use it to deploy the same governed agent loop from laptop to mecak8s with headless reviewers and per-tool authority.",
+      "returning": false
+    },
+    {
+      "id": "handwork-2026-12-21",
+      "title": "Handwork",
+      "authors": "Connor Love",
+      "source": "GitHub",
+      "url": "https://github.com/loveconnor/handwork",
+      "type": "tool",
+      "dateAdded": "2026-12-21",
+      "summary": "Zig-written coding agent harness with a native agent loop, terminal UI, managed long-running command sessions, and JS/WASM embedding surfaces.",
+      "tags": [
+        "Zig",
+        "systems",
+        "TUI",
+        "embeddable"
+      ],
+      "usecase": "Use it to drive file edit and shell tools from a fast native Zig runtime while embedding the same loop in Node apps.",
+      "returning": false
+    },
+    {
+      "id": "zig-agent-runtime-2026-12-21",
+      "title": "Zig agent runtime",
+      "authors": "ZSeven-W",
+      "source": "GitHub",
+      "url": "https://github.com/ZSeven-W/agent",
+      "type": "repo",
+      "dateAdded": "2026-12-21",
+      "summary": "Zero-dependency Zig agent runtime with tool loop, agent teams, NAPI bridge, permission chain, and Anthropic/OpenAI/Ollama providers.",
+      "tags": [
+        "Zig",
+        "NAPI",
+        "multi-agent",
+        "permissions"
+      ],
+      "usecase": "Use it to embed multi-turn tool agents in Zig or Node via NAPI without pulling a heavyweight framework.",
+      "returning": false
+    },
+    {
+      "id": "sdd-riper-2026-12-21",
+      "title": "sdd-riper",
+      "authors": "huisezhiyin",
+      "source": "GitHub",
+      "url": "https://github.com/huisezhiyin/sdd-riper",
+      "type": "harness",
+      "dateAdded": "2026-12-21",
+      "summary": "Lightweight Rust harness for checkpointed, spec-driven coding loops with durable progress across restarts.",
+      "tags": [
+        "Rust",
+        "checkpoints",
+        "spec-driven"
+      ],
+      "usecase": "Use it to keep long coding tasks checkpointed so a crash mid-run resumes from the last verified stage instead of replaying everything.",
+      "returning": false
+    },
+    {
+      "id": "signetai-2026-12-21",
+      "title": "SignetAI",
+      "authors": "Signet-AI",
+      "source": "GitHub",
+      "url": "https://github.com/Signet-AI/signetai",
+      "type": "tool",
+      "dateAdded": "2026-12-21",
+      "summary": "TypeScript layer to sync memories, transcripts, and knowledge across different agent harnesses.",
+      "tags": [
+        "memory",
+        "multi-harness",
+        "TypeScript"
+      ],
+      "usecase": "Use it to share session memory and transcripts between multiple harnesses so switching CLIs does not wipe context.",
+      "returning": false
+    },
+    {
+      "id": "certo-2026-12-21",
+      "title": "Certo",
+      "authors": "alessioricco",
+      "source": "GitHub",
+      "url": "https://github.com/alessioricco/Certo",
+      "type": "harness",
+      "dateAdded": "2026-12-21",
+      "summary": "Model-agnostic coding harness that picks a model per task, escalates on failure, and verifies with your own tests.",
+      "tags": [
+        "model-routing",
+        "verification",
+        "TypeScript"
+      ],
+      "usecase": "Use it to route hard tasks up a model ladder and gate completion on local test evidence rather than the model saying done.",
+      "returning": false
+    },
+    {
+      "id": "0xbadhash-agent-harness-2026-12-21",
+      "title": "0xbadhash agent-harness",
+      "authors": "0xbadhash",
+      "source": "GitHub",
+      "url": "https://github.com/0xbadhash/agent-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-21",
+      "summary": "Skill and script pack that installs a ship pipeline (spec, TDD, review, PR score, release) beside any product repo.",
+      "tags": [
+        "skills",
+        "ship-pipeline",
+        "FSM"
+      ],
+      "usecase": "Use it to drop reusable SKILL.md workflows and deterministic ship-flow gates into a repo so agents follow the same FSM every run.",
+      "returning": false
+    },
+    {
+      "id": "your-ai-agent-does-not-deserve-root-access-2026-12-21",
+      "title": "Your AI agent does not deserve root access",
+      "authors": "Stacklok",
+      "source": "Stacklok Blog",
+      "url": "https://stacklok.com/blog/your-ai-agent-doesnt-deserve-root-access/",
+      "type": "article",
+      "dateAdded": "2026-12-21",
+      "summary": "Stacklok explains go-microvm, waggle, and Brood Box as a stack that boots OCI images as libkrun microVMs, proxies MCP tools, and runs coding agents against CoW workspace snapshots with review before flush. The writeup argues hardware isolation plus egress and credential design beats shared-kernel containers for untrusted agent code.",
+      "tags": [
+        "microVM",
+        "libkrun",
+        "security",
+        "engineering"
+      ]
+    },
+    {
+      "id": "a-stripped-down-freehand-harness-beat-the-model-makers-own-tools-in-all-11-tests-2026-12-21",
+      "title": "A stripped-down Freehand harness beat the model makers own tools in all 11 tests",
+      "authors": "MACCUS",
+      "source": "MACCUS",
+      "url": "https://maccus.fr/en/freehand-agent-harness/",
+      "type": "article",
+      "dateAdded": "2026-12-21",
+      "summary": "Magazine-style summary of Microsoft Research Freehand: a ~200-word prompt, one bash tool, editable memory, and a meter that outscored first-party Codex, Claude Code, and Gemini CLI harnesses on score and cost across 11 settings. It frames the bitter lesson for harness design: stronger models want fewer preset workflows.",
+      "tags": [
+        "Freehand",
+        "harness-design",
+        "benchmarks"
+      ]
+    },
+    {
+      "id": "deepseek-coding-agent-adds-code-review-and-telegram-bot-support-2026-12-21",
+      "title": "DeepSeek coding agent adds code review and Telegram bot support",
+      "authors": "TPRO Team",
+      "source": "Tech Prolonged",
+      "url": "https://techprolonged.com/2026/12/deepseeks-coding-agent-adds-code-review-and-telegram-bot-support/",
+      "type": "release",
+      "dateAdded": "2026-12-21",
+      "summary": "DeepSeek Harness 0.3.0 RC adds an in-app pull request review page, connectors for Notion, Linear, Feishu and DingTalk, and an experimental messaging plugin for Telegram, QQ, Feishu and Lark. MCP configs can be imported from other harnesses, with voice input and a Linux AppImage also landing in the train.",
+      "tags": [
+        "DeepSeek",
+        "release",
+        "messaging",
+        "code-review"
+      ]
+    },
     {
       "id": "software-factory-2026-12-20",
       "title": "Software Factory",
@@ -10520,268 +10779,6 @@
         "python"
       ],
       "usecase": "Use it to pin a shared offline-checked contract so multiple backends stay compatible on launch and cancel semantics.",
-      "returning": false
-    },
-    {
-      "id": "aws-strands-box-open-source-agent-sandbox-reaches-developer-preview-2026-10-13",
-      "title": "AWS Strands Box open-source agent sandbox reaches developer preview",
-      "authors": "Mirko Zorz / AWS",
-      "source": "Help Net Security",
-      "url": "https://www.helpnetsecurity.com/2026/10/12/aws-strands-box-open-source-ai-agent-sandbox/",
-      "type": "release",
-      "dateAdded": "2026-10-13",
-      "summary": "AWS shipped Strands Box, an OS-level Seatbelt sandbox for macOS (Linux coming) that routes every shell, Python, MCP, and network action through Dogwood policy checkpoints. Agents can no longer YOLO; rules can condition later actions on earlier outcomes such as rate limits or test-pass gates.",
-      "tags": [
-        "aws",
-        "sandbox",
-        "policy",
-        "macos"
-      ]
-    },
-    {
-      "id": "local-sandboxing-for-github-copilot-generally-available-2026-10-13",
-      "title": "Local sandboxing for GitHub Copilot generally available",
-      "authors": "GitHub",
-      "source": "GitHub Changelog",
-      "url": "https://github.blog/changelog/2026-10-07-local-sandboxing-for-github-copilot-now-generally-available/",
-      "type": "release",
-      "dateAdded": "2026-10-13",
-      "summary": "GitHub made local sandboxing GA across Copilot CLI, the app, and VS Code Agent Host, powered by Microsoft Execution Containers. Policies now restrict filesystem, network, credentials, and MCP at the OS level independently of the model in use.",
-      "tags": [
-        "github",
-        "copilot",
-        "sandbox",
-        "mxc"
-      ]
-    },
-    {
-      "id": "nvx-2026-10-11",
-      "title": "NVX",
-      "authors": "Microsoft Research / Azure Research",
-      "source": "GitHub",
-      "url": "https://github.com/microsoft/nvx",
-      "type": "repo",
-      "dateAdded": "2026-10-11",
-      "summary": "Ultra-light cross-platform micro-VM sandbox built on OpenVMM for untrusted agentic workloads with hardware isolation.",
-      "tags": [
-        "microvm",
-        "research",
-        "sandbox",
-        "openvmm"
-      ],
-      "usecase": "Use it to spin hardware-isolated Linux guests for agent code execution on KVM, MSHV or Windows Hypervisor Platform without a full hypervisor stack.",
-      "returning": false
-    },
-    {
-      "id": "boxlite-2026-10-11",
-      "title": "BoxLite",
-      "authors": "boxlite-ai",
-      "source": "GitHub",
-      "url": "https://github.com/boxlite-ai/boxlite",
-      "type": "tool",
-      "dateAdded": "2026-10-11",
-      "summary": "Daemonless embeddable micro-VM runtime that runs OCI images inside hardware-isolated Boxes with secret brokering and egress allow-lists.",
-      "tags": [
-        "microvm",
-        "embeddable",
-        "oci",
-        "sandbox"
-      ],
-      "usecase": "Use it to give any coding agent a persistent, kernel-isolated workspace that boots fast and never leaks host credentials.",
-      "returning": false
-    },
-    {
-      "id": "agentenv-2026-10-11",
-      "title": "AgentENV",
-      "authors": "kvcache-ai",
-      "source": "GitHub",
-      "url": "https://github.com/kvcache-ai/AgentENV",
-      "type": "harness",
-      "dateAdded": "2026-10-11",
-      "summary": "Distributed Firecracker platform for massive-scale agent environments with sub-50 ms snapshot resume and fork support.",
-      "tags": [
-        "firecracker",
-        "distributed",
-        "rl",
-        "snapshot"
-      ],
-      "usecase": "Use it to run thousands of parallel agent rollouts or RL environments with cheap idle snapshots and on-demand image loading.",
-      "returning": false
-    },
-    {
-      "id": "sporevm-2026-10-11",
-      "title": "SporeVM",
-      "authors": "sporevm",
-      "source": "GitHub",
-      "url": "https://github.com/sporevm/sporevm",
-      "type": "repo",
-      "dateAdded": "2026-10-11",
-      "summary": "Forkable aarch64 (and experimental x86) Linux microVMs with fast save, restore, CoW fan-out and managed networking.",
-      "tags": [
-        "microvm",
-        "fork",
-        "snapshot",
-        "arm64"
-      ],
-      "usecase": "Use it to warm one parent VM then fork hundreds of agent children that share memory pages for parallel coding tasks.",
-      "returning": false
-    },
-    {
-      "id": "nibrun-2026-10-11",
-      "title": "nibrun",
-      "authors": "ilbertt",
-      "source": "GitHub",
-      "url": "https://github.com/ilbertt/nibrun",
-      "type": "tool",
-      "dateAdded": "2026-10-11",
-      "summary": "One-click Firecracker microVM hosting for single-binary apps with persistent disk and sleep/wake.",
-      "tags": [
-        "firecracker",
-        "binary",
-        "deploy",
-        "microvm"
-      ],
-      "usecase": "Use it to let an agent compile and deploy a tiny service binary into its own isolated microVM in one skill call.",
-      "returning": false
-    },
-    {
-      "id": "openvmm-2026-10-11",
-      "title": "OpenVMM",
-      "authors": "Microsoft",
-      "source": "GitHub",
-      "url": "https://github.com/microsoft/openvmm",
-      "type": "repo",
-      "dateAdded": "2026-10-11",
-      "summary": "Modular cross-platform Rust VMM that underpins NVX and OpenHCL for lightweight guest isolation.",
-      "tags": [
-        "vmm",
-        "rust",
-        "hypervisor",
-        "research"
-      ],
-      "usecase": "Use it to build or extend custom microVM runtimes when you need a clean Rust VMM base for agent sandboxes.",
-      "returning": false
-    },
-    {
-      "id": "katakate-k7-2026-10-11",
-      "title": "Katakate k7",
-      "authors": "Katakate",
-      "source": "GitHub",
-      "url": "https://github.com/Katakate/k7",
-      "type": "repo",
-      "dateAdded": "2026-10-11",
-      "summary": "Kata Containers plus Firecracker microVM stack packaged for K3s agent workloads.",
-      "tags": [
-        "kata",
-        "firecracker",
-        "k8s",
-        "sandbox"
-      ],
-      "usecase": "Use it to run agent sandboxes as Kata/Firecracker pods on a lightweight Kubernetes cluster with allow-list egress.",
-      "returning": false
-    },
-    {
-      "id": "arrakis-2026-10-11",
-      "title": "Arrakis",
-      "authors": "abshkbh",
-      "source": "GitHub",
-      "url": "https://github.com/abshkbh/arrakis",
-      "type": "repo",
-      "dateAdded": "2026-10-11",
-      "summary": "Self-hosted Cloud Hypervisor microVM platform with checkpoint-restore for agent code execution.",
-      "tags": [
-        "cloud-hypervisor",
-        "checkpoint",
-        "self-host"
-      ],
-      "usecase": "Use it to host long-running agent sessions that can snapshot and resume without losing filesystem state.",
-      "returning": false
-    },
-    {
-      "id": "vibe-2026-10-11",
-      "title": "Vibe",
-      "authors": "lynaghk",
-      "source": "GitHub",
-      "url": "https://github.com/lynaghk/vibe",
-      "type": "repo",
-      "dateAdded": "2026-10-11",
-      "summary": "Lightweight microVM-oriented sandbox tooling aimed at secure agent code paths.",
-      "tags": [
-        "microvm",
-        "sandbox",
-        "security"
-      ],
-      "usecase": "Use it to prototype hardware-isolated execution environments for untrusted LLM-generated scripts.",
-      "returning": false
-    },
-    {
-      "id": "volant-2026-10-11",
-      "title": "Volant",
-      "authors": "0xchasercat",
-      "source": "GitHub",
-      "url": "https://github.com/0xchasercat/volant",
-      "type": "repo",
-      "dateAdded": "2026-10-11",
-      "summary": "Experimental microVM runtime focused on agent isolation boundaries.",
-      "tags": [
-        "microvm",
-        "experimental",
-        "isolation"
-      ],
-      "usecase": "Use it to explore alternative VMM surfaces when standard Firecracker or libkrun paths are constrained.",
-      "returning": false
-    },
-    {
-      "id": "lingcage-2026-10-11",
-      "title": "lingcage",
-      "authors": "lingcage",
-      "source": "GitHub",
-      "url": "https://github.com/lingcage/lingcage",
-      "type": "repo",
-      "dateAdded": "2026-10-11",
-      "summary": "Rust KVM VMM that cages agents inside cloned microVMs with multi-arch support.",
-      "tags": [
-        "kvm",
-        "clone",
-        "rust",
-        "vmm"
-      ],
-      "usecase": "Use it to boot once then clone per-sandbox microVMs for dense agent fleets on x86, aarch64 or riscv.",
-      "returning": false
-    },
-    {
-      "id": "nimbus-2026-10-11",
-      "title": "Nimbus",
-      "authors": "AshishKumar4",
-      "source": "GitHub",
-      "url": "https://github.com/AshishKumar4/Nimbus",
-      "type": "tool",
-      "dateAdded": "2026-10-11",
-      "summary": "Free unlimited POSIX sandboxes on Cloudflare Workers using WASM and Durable Objects.",
-      "tags": [
-        "wasm",
-        "cloudflare",
-        "edge",
-        "sandbox"
-      ],
-      "usecase": "Use it to give agents disposable POSIX environments at the edge without managing VMs yourself.",
-      "returning": false
-    },
-    {
-      "id": "dicer-2026-10-11",
-      "title": "dicer",
-      "authors": "konradasb",
-      "source": "GitHub",
-      "url": "https://github.com/konradasb/dicer",
-      "type": "repo",
-      "dateAdded": "2026-10-11",
-      "summary": "Tool that slices bare-metal hosts into thousands of Firecracker or Cloud Hypervisor microVMs.",
-      "tags": [
-        "firecracker",
-        "density",
-        "bare-metal"
-      ],
-      "usecase": "Use it to pack high-density agent sandboxes onto metal for cost-efficient parallel evaluation.",
       "returning": false
     }
   ]
