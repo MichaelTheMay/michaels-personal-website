@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "issues": [
+    {
+      "date": "2026-12-22",
+      "title": "MicroVM sandboxes and thin open harnesses power users actually clone",
+      "blurb": "Today's list tracks hardware-isolated runtimes, local-first control planes, and offline harness cores that drop under any agent loop. Power users get clone-and-run isolation and durable session control without closed IDEs."
+    },
     {
       "date": "2026-12-21",
       "title": "MicroVM isolation and thin control planes that keep secrets outside the guest",
@@ -315,14 +320,179 @@
       "date": "2026-10-14",
       "title": "Secret-brokered microVMs and kernel jails that keep agent hands off host keys",
       "blurb": "Today's power-user stack clusters around isolation that the agent cannot reason about: hardware microVMs, Landlock/Seatbelt jails, and host-side credential proxies. Clone-and-run sandboxes and thin harnesses dominate because they let you wire untrusted loops without handing over SSH keys or production tokens."
-    },
-    {
-      "date": "2026-10-13",
-      "title": "Self-hosted microVM sandboxes and harness control planes that power-users actually clone",
-      "blurb": "Today's crop centers on clone-and-run isolation layers, local-first runtimes, and observability-driven harness evolution. Power users get hardware boundaries, credential brokering, and session hopping without the banned household CLIs or closed IDEs."
     }
   ],
   "items": [
+    {
+      "id": "wrapvm-2026-12-22",
+      "title": "wrapvm",
+      "authors": "tobi",
+      "source": "GitHub",
+      "url": "https://github.com/tobi/wrapvm",
+      "type": "repo",
+      "dateAdded": "2026-12-22",
+      "summary": "Self-contained Arch Linux desktop microVM image with XFCE, Chrome CDP, agent-browser/desktop skills, and smolvm launcher.",
+      "tags": [
+        "desktop",
+        "computer-use",
+        "Arch",
+        "smolvm"
+      ],
+      "usecase": "Use it to boot a full desktop computer-use environment for agents that need browser and AT-SPI without host pollution.",
+      "returning": false
+    },
+    {
+      "id": "reve-2026-12-22",
+      "title": "Reve",
+      "authors": "tobi",
+      "source": "GitHub",
+      "url": "https://github.com/tobi/reve",
+      "type": "tool",
+      "dateAdded": "2026-12-22",
+      "summary": "Durable Ruby/Rust coding agent where the directory is the agent and every command runs inside a mandatory microsandbox microVM.",
+      "tags": [
+        "directory-as-agent",
+        "mandatory-sandbox",
+        "Rust"
+      ],
+      "usecase": "Use it to treat a portable directory as a complete agent identity that refuses to run if the embedded microVM cannot boot.",
+      "returning": false
+    },
+    {
+      "id": "agent-harness-rabbithole-2026-12-22",
+      "title": "agent-harness (rabbithole)",
+      "authors": "rabbitholedotdev",
+      "source": "GitHub",
+      "url": "https://github.com/rabbitholedotdev/agent-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-22",
+      "summary": "Offline Rust harness with Python baseline sharing tool loops, SQLite leases, cancel/resume, FTS5 memory, and parity benchmarks.",
+      "tags": [
+        "Rust",
+        "offline",
+        "leases",
+        "evals"
+      ],
+      "usecase": "Use it to prototype deterministic offline agent trajectories, budgets, and crash recovery before wiring real tools.",
+      "returning": false
+    },
+    {
+      "id": "omniharness-2026-12-22",
+      "title": "OmniHarness",
+      "authors": "archimedes-run",
+      "source": "GitHub",
+      "url": "https://github.com/archimedes-run/omniHarness",
+      "type": "harness",
+      "dateAdded": "2026-12-22",
+      "summary": "Self-hosted super-agent workspace forked from DeerFlow with policy engine, Docker sandboxes, subagents, memory, and messaging channels.",
+      "tags": [
+        "super-agent",
+        "policy",
+        "subagents",
+        "self-hosted"
+      ],
+      "usecase": "Use it to run long-horizon research and coding teams that ask before acting and keep evidence of every tool call.",
+      "returning": false
+    },
+    {
+      "id": "agent-sandbox-os-2026-12-22",
+      "title": "agent-sandbox-os",
+      "authors": "dhanababum",
+      "source": "GitHub",
+      "url": "https://github.com/dhanababum/agent-sandbox-os",
+      "type": "repo",
+      "dateAdded": "2026-12-22",
+      "summary": "AWS Lambda MicroVM backed sandboxes with Python SDK, CLI, and MCP server for disposable agent Linux machines.",
+      "tags": [
+        "Lambda",
+        "Firecracker",
+        "MCP",
+        "AWS"
+      ],
+      "usecase": "Use it to provision per-session Firecracker guests from templates that tear down after agent work completes.",
+      "returning": false
+    },
+    {
+      "id": "tasking-agent-2026-12-22",
+      "title": "tasking-agent",
+      "authors": "FeynmanZhou",
+      "source": "GitHub",
+      "url": "https://github.com/FeynmanZhou/tasking-agent",
+      "type": "tool",
+      "dateAdded": "2026-12-22",
+      "summary": "Web coding-agent workbench on Deep Agents Code that swaps local hands for CubeSandbox MicroVMs without rewriting the loop.",
+      "tags": [
+        "CubeSandbox",
+        "LangGraph",
+        "brain-hands"
+      ],
+      "usecase": "Use it to keep the brain on the host while every shell and file action lands in an isolated microVM per session.",
+      "returning": false
+    },
+    {
+      "id": "agent-sandbox-runtime-2026-12-22",
+      "title": "agent-sandbox-runtime",
+      "authors": "ixchio",
+      "source": "GitHub",
+      "url": "https://github.com/ixchio/agent-sandbox-runtime",
+      "type": "harness",
+      "dateAdded": "2026-12-22",
+      "summary": "Self-correcting Docker-sandboxed runtime that generates, executes, catches failures, and rewrites code in a locked loop.",
+      "tags": [
+        "self-healing",
+        "Docker",
+        "offline"
+      ],
+      "usecase": "Use it to close the generate-execute-fix cycle for untrusted code with resource caps and no network.",
+      "returning": false
+    },
+    {
+      "id": "create-agent-harness-2026-12-22",
+      "title": "create-agent-harness",
+      "authors": "npm package authors",
+      "source": "npm/GitHub patterns",
+      "url": "https://www.npmjs.com/package/create-agent-harness",
+      "type": "tool",
+      "dateAdded": "2026-12-22",
+      "summary": "Repo infrastructure layer that installs AGENTS.md, .agents workflows, memory, and deterministic verify gates for any coding agent.",
+      "tags": [
+        "workflow",
+        "gates",
+        "AGENTS.md"
+      ],
+      "usecase": "Use it to turn an existing repo into a shared engineering system that forces plan-verify-review before agents finish.",
+      "returning": false
+    },
+    {
+      "id": "my-2026-in-agents-2026-12-22",
+      "title": "My 2026 in Agents",
+      "authors": "Christian Dupuis",
+      "source": "Docker Blog",
+      "url": "https://www.docker.com/blog/my-2026-in-agents/",
+      "type": "article",
+      "dateAdded": "2026-12-22",
+      "summary": "Docker recounts shipping microVM sandboxes, Sandbox Kits as OCI images, and built-in inference so agents never hold real tokens. The piece argues isolation is now commodity and the real work is versioned identities, network policy, and reproducible setups.",
+      "tags": [
+        "Docker",
+        "sandboxes",
+        "governance"
+      ]
+    },
+    {
+      "id": "beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes-2026-12-22",
+      "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "authors": "Abdel Sghiouar",
+      "source": "CNCF Blog",
+      "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
+      "type": "article",
+      "dateAdded": "2026-12-22",
+      "summary": "CNCF Sandbox project Agent Substrate multiplexes idle agents onto warm worker pools with gVisor or Kata microVMs and sub-500 ms resume. It separates infrastructure CRDs from actor state so platform teams keep density while agents stay isolated.",
+      "tags": [
+        "Kubernetes",
+        "density",
+        "microVM"
+      ]
+    },
     {
       "id": "cleanroom-2026-12-21",
       "title": "Cleanroom",
@@ -10607,178 +10777,6 @@
         "coding-agent"
       ],
       "usecase": "Use it to boot a full-toolchain guest VM on Apple Silicon that keeps your editor on the host while the agent works isolated.",
-      "returning": false
-    },
-    {
-      "id": "fence-2026-10-14",
-      "title": "Fence",
-      "authors": "Use-Tusk",
-      "source": "GitHub",
-      "url": "https://github.com/Use-Tusk/fence",
-      "type": "tool",
-      "dateAdded": "2026-10-14",
-      "summary": "Lightweight CLI sandbox that applies OS-native network and filesystem restrictions without a heavy runtime.",
-      "tags": [
-        "cli",
-        "os-native",
-        "filesystem",
-        "network"
-      ],
-      "usecase": "Use it to quickly constrain an agent process to approved paths and hosts before it touches the rest of the machine.",
-      "returning": false
-    },
-    {
-      "id": "landrun-2026-10-14",
-      "title": "Landrun",
-      "authors": "Zouuup",
-      "source": "GitHub",
-      "url": "https://github.com/Zouuup/landrun",
-      "type": "tool",
-      "dateAdded": "2026-10-14",
-      "summary": "Landlock-based sandboxing helper that applies kernel filesystem and network rules without requiring root.",
-      "tags": [
-        "landlock",
-        "unprivileged",
-        "linux"
-      ],
-      "usecase": "Use it to drop unprivileged Landlock policies around agent-generated processes on modern Linux kernels.",
-      "returning": false
-    },
-    {
-      "id": "introducing-chainguard-workspaces-2026-10-14",
-      "title": "Introducing Chainguard Workspaces",
-      "authors": "Tyler Paxton, Elsie Phillips",
-      "source": "Chainguard",
-      "url": "https://www.chainguard.dev/unchained/introducing-chainguard-workspaces",
-      "type": "release",
-      "dateAdded": "2026-10-14",
-      "summary": "Chainguard ships beta Workspaces that give each developer and coding agent a hardened microVM built from zero-CVE packages. Credentials stay outside the guest and are injected by a host-side proxy while warm snapshot pools keep start times short.",
-      "tags": [
-        "microvm",
-        "chainguard",
-        "workspaces",
-        "credential-proxy"
-      ]
-    },
-    {
-      "id": "ai-jail-v2-9-0-2026-10-14",
-      "title": "ai-jail v2.9.0",
-      "authors": "akitaonrails",
-      "source": "GitHub Releases",
-      "url": "https://github.com/akitaonrails/ai-jail/releases",
-      "type": "release",
-      "dateAdded": "2026-10-14",
-      "summary": "The OS sandbox CLI adds --forward-port for selective loopback relay without full network, improves Devin pre-auth handling, and restores Codex under macOS Seatbelt. Backward compatible with existing .ai-jail configs.",
-      "tags": [
-        "ai-jail",
-        "release",
-        "seatbelt",
-        "sandbox"
-      ]
-    },
-    {
-      "id": "what-does-it-mean-to-sandbox-an-ai-coding-agent-2026-10-14",
-      "title": "What Does It Mean to Sandbox an AI Coding Agent?",
-      "authors": "Amod Gupta",
-      "source": "Endor Labs",
-      "url": "https://www.endorlabs.com/learn/what-does-it-mean-to-sandbox-an-ai-coding-agent",
-      "type": "article",
-      "dateAdded": "2026-10-14",
-      "summary": "The piece argues that an agent sandbox must isolate the act of authoring itself, not just the finished code, because agents read files, install packages, and call APIs in one continuous loop. It ranks OS-level enforcement above container shared-kernel setups and walks through real exfiltration cases that succeeded when guardrails lived only inside the agent.",
-      "tags": [
-        "essay",
-        "sandbox-threat-model",
-        "os-isolation"
-      ]
-    },
-    {
-      "id": "tarit-2026-10-13",
-      "title": "Tarit",
-      "authors": "instavm",
-      "source": "GitHub",
-      "url": "https://github.com/instavm/tarit",
-      "type": "harness",
-      "dateAdded": "2026-10-13",
-      "summary": "Rust-vmm based hypervisor plus multi-node orchestrator for ephemeral agent and RL sandboxes with warm pools and snapshots.",
-      "tags": [
-        "hypervisor",
-        "microvm",
-        "orchestrator",
-        "rl"
-      ],
-      "usecase": "Use it to self-host a Firecracker alternative control plane with 35ms acquire times for bursty agent workloads.",
-      "returning": false
-    },
-    {
-      "id": "superserve-2026-10-13",
-      "title": "Superserve",
-      "authors": "superserve-ai",
-      "source": "GitHub",
-      "url": "https://github.com/superserve-ai/superserve",
-      "type": "harness",
-      "dateAdded": "2026-10-13",
-      "summary": "Firecracker microVM infrastructure with long-running sessions, COW forks, credential broker, and TypeScript/Python SDKs.",
-      "tags": [
-        "firecracker",
-        "sandbox",
-        "sdk",
-        "persistent"
-      ],
-      "usecase": "Use it to give autonomous agents persistent isolated VMs that snapshot and fork without 24-hour kill limits.",
-      "returning": false
-    },
-    {
-      "id": "agentdock-2026-10-13",
-      "title": "AgentDock",
-      "authors": "uvwt",
-      "source": "GitHub",
-      "url": "https://github.com/uvwt/agentdock",
-      "type": "tool",
-      "dateAdded": "2026-10-13",
-      "summary": "Secure MCP runtime that lets agents operate local machines, servers, and containers under explicit permission boundaries.",
-      "tags": [
-        "mcp",
-        "runtime",
-        "multi-device",
-        "self-hosted"
-      ],
-      "usecase": "Use it to give any chat agent controlled multi-device file, shell, Git, and browser access without model inference.",
-      "returning": false
-    },
-    {
-      "id": "adnanmasood-agent-fabric-2026-10-13",
-      "title": "adnanmasood/agent-fabric",
-      "authors": "adnanmasood",
-      "source": "GitHub",
-      "url": "https://github.com/adnanmasood/agent-fabric",
-      "type": "harness",
-      "dateAdded": "2026-10-13",
-      "summary": "Enterprise-style agent harness control plane sample with planning, sandboxed execution, A2A delegation, approvals, memory, and budgets.",
-      "tags": [
-        "control-plane",
-        "enterprise",
-        "a2a",
-        "governance"
-      ],
-      "usecase": "Use it as a cloneable reference to wrap an OpenAI Agents SDK loop with governance and FastMCP enterprise tools.",
-      "returning": false
-    },
-    {
-      "id": "chrobakpiotr-agent-harness-2026-10-13",
-      "title": "chrobakpiotr/agent-harness",
-      "authors": "chrobakpiotr",
-      "source": "GitHub",
-      "url": "https://github.com/chrobakpiotr/agent-harness",
-      "type": "repo",
-      "dateAdded": "2026-10-13",
-      "summary": "Reusable execution contract for spec-driven agents covering request/result documents, validators, recovery, and telemetry.",
-      "tags": [
-        "contract",
-        "spec-driven",
-        "telemetry",
-        "python"
-      ],
-      "usecase": "Use it to pin a shared offline-checked contract so multiple backends stay compatible on launch and cancel semantics.",
       "returning": false
     }
   ]

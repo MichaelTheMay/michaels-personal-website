@@ -1,7 +1,173 @@
 {
-  "lastUpdated": "2026-12-21",
-  "count": 803,
+  "lastUpdated": "2026-12-22",
+  "count": 808,
   "tools": [
+    {
+      "slug": "agent-harness",
+      "title": "agent-harness (rabbithole)",
+      "authors": "rabbitholedotdev",
+      "source": "GitHub",
+      "url": "https://github.com/rabbitholedotdev/agent-harness",
+      "type": "harness",
+      "summary": "Offline Rust harness with Python baseline sharing tool loops, SQLite leases, cancel/resume, FTS5 memory, and parity benchmarks.",
+      "usecase": "Use it to prototype deterministic offline agent trajectories, budgets, and crash recovery before wiring real tools.",
+      "tags": [
+        "Rust",
+        "offline",
+        "leases",
+        "evals"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-sandbox-os",
+      "title": "agent-sandbox-os",
+      "authors": "dhanababum",
+      "source": "GitHub",
+      "url": "https://github.com/dhanababum/agent-sandbox-os",
+      "type": "tool",
+      "summary": "AWS Lambda MicroVM backed sandboxes with Python SDK, CLI, and MCP server for disposable agent Linux machines.",
+      "usecase": "Use it to provision per-session Firecracker guests from templates that tear down after agent work completes.",
+      "tags": [
+        "microvm",
+        "lambda",
+        "firecracker",
+        "mcp"
+      ],
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2026-12-22",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-sandbox-runtime",
+      "title": "agent-sandbox-runtime",
+      "authors": "ixchio",
+      "source": "GitHub",
+      "url": "https://github.com/ixchio/agent-sandbox-runtime",
+      "type": "repo",
+      "summary": "Self-correcting Docker-sandboxed runtime that generates, executes, catches failures, and rewrites code in a locked loop.",
+      "usecase": "Use it to close the generate-execute-fix cycle for untrusted code with resource caps and no network.",
+      "tags": [
+        "docker",
+        "self-correct",
+        "python",
+        "loop"
+      ],
+      "firstSeen": "2026-09-23",
+      "lastSeen": "2026-12-22",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "create-agent-harness",
+      "title": "create-agent-harness",
+      "authors": "npm package authors",
+      "source": "npm/GitHub patterns",
+      "url": "https://www.npmjs.com/package/create-agent-harness",
+      "type": "tool",
+      "summary": "Repo infrastructure layer that installs AGENTS.md, .agents workflows, memory, and deterministic verify gates for any coding agent.",
+      "usecase": "Use it to turn an existing repo into a shared engineering system that forces plan-verify-review before agents finish.",
+      "tags": [
+        "workflow",
+        "gates",
+        "AGENTS.md"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "omniharness",
+      "title": "OmniHarness",
+      "authors": "archimedes-run",
+      "source": "GitHub",
+      "url": "https://github.com/archimedes-run/omniHarness",
+      "type": "harness",
+      "summary": "Self-hosted super-agent workspace forked from DeerFlow with policy engine, Docker sandboxes, subagents, memory, and messaging channels.",
+      "usecase": "Use it to run long-horizon research and coding teams that ask before acting and keep evidence of every tool call.",
+      "tags": [
+        "super-agent",
+        "policy",
+        "subagents",
+        "self-hosted"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "reve",
+      "title": "Reve",
+      "authors": "tobi",
+      "source": "GitHub",
+      "url": "https://github.com/tobi/reve",
+      "type": "tool",
+      "summary": "Durable Ruby/Rust coding agent where the directory is the agent and every command runs inside a mandatory microsandbox microVM.",
+      "usecase": "Use it to treat a portable directory as a complete agent identity that refuses to run if the embedded microVM cannot boot.",
+      "tags": [
+        "directory-as-agent",
+        "mandatory-sandbox",
+        "Rust"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "tasking-agent",
+      "title": "tasking-agent",
+      "authors": "FeynmanZhou",
+      "source": "GitHub",
+      "url": "https://github.com/FeynmanZhou/tasking-agent",
+      "type": "tool",
+      "summary": "Web coding-agent workbench on Deep Agents Code that swaps local hands for CubeSandbox MicroVMs without rewriting the loop.",
+      "usecase": "Use it to keep the brain on the host while every shell and file action lands in an isolated microVM per session.",
+      "tags": [
+        "console",
+        "deep-agents",
+        "cube",
+        "tracing"
+      ],
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-22",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "wrapvm",
+      "title": "wrapvm",
+      "authors": "tobi",
+      "source": "GitHub",
+      "url": "https://github.com/tobi/wrapvm",
+      "type": "repo",
+      "summary": "Self-contained Arch Linux desktop microVM image with XFCE, Chrome CDP, agent-browser/desktop skills, and smolvm launcher.",
+      "usecase": "Use it to boot a full desktop computer-use environment for agents that need browser and AT-SPI without host pollution.",
+      "tags": [
+        "desktop",
+        "computer-use",
+        "Arch",
+        "smolvm"
+      ],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-harness",
       "title": "0xbadhash agent-harness",
@@ -11400,27 +11566,6 @@
       ]
     },
     {
-      "slug": "agent-sandbox-os",
-      "title": "agent-sandbox-os",
-      "authors": "dhanababum",
-      "source": "GitHub",
-      "url": "https://github.com/dhanababum/agent-sandbox-os",
-      "type": "tool",
-      "summary": "Easy microVM sandboxes for AI agents and untrusted code on AWS Lambda MicroVMs with Python SDK, asb CLI, and MCP server.",
-      "usecase": "Use it to boot a Firecracker sandbox in seconds, exec agent code, forward ports, and suspend/resume long sessions without managing clusters.",
-      "tags": [
-        "microvm",
-        "lambda",
-        "firecracker",
-        "mcp"
-      ],
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-09-28",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "open-harness",
       "title": "open-harness (SDK)",
       "authors": "MaxGfeller",
@@ -11857,27 +12002,6 @@
         "sandbox",
         "policy",
         "cli"
-      ],
-      "firstSeen": "2026-09-23",
-      "lastSeen": "2026-09-23",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agent-sandbox-runtime",
-      "title": "agent-sandbox-runtime",
-      "authors": "ixchio",
-      "source": "GitHub",
-      "url": "https://github.com/ixchio/agent-sandbox-runtime",
-      "type": "repo",
-      "summary": "Self-correcting Docker-sandboxed runtime that generates, executes, catches errors, and iterates until the task passes.",
-      "usecase": "Use it to run generate-execute-repair loops inside locked containers for code tasks.",
-      "tags": [
-        "docker",
-        "self-correct",
-        "python",
-        "loop"
       ],
       "firstSeen": "2026-09-23",
       "lastSeen": "2026-09-23",
@@ -12571,27 +12695,6 @@
         "runtime",
         "permissions",
         "workflows"
-      ],
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-09-19",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "tasking-agent",
-      "title": "tasking-agent",
-      "authors": "FeynmanZhou",
-      "source": "GitHub",
-      "url": "https://github.com/FeynmanZhou/tasking-agent",
-      "type": "tool",
-      "summary": "Web console workbench for Deep Agents Code with pluggable sandboxes (local, Cube MicroVM, Tencent) and normalized event tracing.",
-      "usecase": "Use it to drive and audit a headless coding agent through a three-pane UI with session history, artifacts, and sandbox swaps.",
-      "tags": [
-        "console",
-        "deep-agents",
-        "cube",
-        "tracing"
       ],
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-09-19",
