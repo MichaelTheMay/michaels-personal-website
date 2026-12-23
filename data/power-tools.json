@@ -1,7 +1,213 @@
 {
-  "lastUpdated": "2026-12-22",
-  "count": 808,
+  "lastUpdated": "2026-12-23",
+  "count": 816,
   "tools": [
+    {
+      "slug": "agentlas-os",
+      "title": "Agentlas-OS",
+      "authors": "agentlas-ai",
+      "source": "GitHub",
+      "url": "https://github.com/agentlas-ai/Agentlas-OS",
+      "type": "harness",
+      "summary": "Local-first agent OS with per-task orchestrators for running and coordinating autonomous agents.",
+      "usecase": "Use it to structure multi-task agent workspaces that stay on your hardware with clear ownership boundaries.",
+      "tags": [
+        "os",
+        "local-first",
+        "orchestration"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentrun",
+      "title": "AgentRun",
+      "authors": "Parcha-ai",
+      "source": "GitHub",
+      "url": "https://github.com/Parcha-ai/agentrun",
+      "type": "harness",
+      "summary": "Open-source agent OS layer that adds self-improvement, durable execution, and a control plane on top of existing harnesses and sandboxes.",
+      "usecase": "Use it to wrap any coding harness so runs survive crashes and improve across iterations.",
+      "tags": [
+        "dsl",
+        "workflow",
+        "jev",
+        "pi"
+      ],
+      "firstSeen": "2026-10-01",
+      "lastSeen": "2026-12-23",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "bello",
+      "title": "Bello",
+      "authors": "Makson179",
+      "source": "GitHub",
+      "url": "https://github.com/Makson179/bello",
+      "type": "harness",
+      "summary": "Multi-agent CLI harness that pairs a coder with optional supervisor, reviewer, adversary, and local log distiller across model backends.",
+      "usecase": "Use it to enforce multi-role verification on coding tasks with independent model choices per role.",
+      "tags": [
+        "multi-agent",
+        "cli",
+        "verification"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "llm-sandbox",
+      "title": "llm-sandbox",
+      "authors": "vndee",
+      "source": "GitHub",
+      "url": "https://github.com/vndee/llm-sandbox",
+      "type": "repo",
+      "summary": "Lightweight portable LLM sandbox runtime acting as a code interpreter for untrusted agent-generated code.",
+      "usecase": "Use it to drop a simple isolated execution backend into any agent loop that needs safe code eval.",
+      "tags": [
+        "sandbox",
+        "code-execution",
+        "portable"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "loopx",
+      "title": "LoopX",
+      "authors": "loopx-project",
+      "source": "GitHub",
+      "url": "https://github.com/loopx-project/loopx",
+      "type": "harness",
+      "summary": "Control plane that turns long-horizon goals into verifiable results across Codex, Claude Code, and custom runners with durable state.",
+      "usecase": "Use it to govern 24/7 agent work with approvals, evidence packets, and recovery from SQLite to team scale.",
+      "tags": [
+        "control-plane",
+        "long-horizon",
+        "durable-state",
+        "heartbeat",
+        "local-first"
+      ],
+      "firstSeen": "2026-10-02",
+      "lastSeen": "2026-12-23",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "micro-harness",
+      "title": "microharness",
+      "authors": "micro-harness",
+      "source": "GitHub",
+      "url": "https://github.com/micro-harness/micro-harness",
+      "type": "harness",
+      "summary": "Zero-dependency Python agent harness with stdlib core, SQLite FTS, multi-provider catalog, and swarm delegation at roughly 20-46 MB RAM.",
+      "usecase": "Use it to prototype local agent tooling without dragging in heavy SDKs or vector stores.",
+      "tags": [
+        "python",
+        "minimal",
+        "local",
+        "stdlib"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "openhack",
+      "title": "OpenHack",
+      "authors": "openhackai",
+      "source": "GitHub",
+      "url": "https://github.com/openhackai/OpenHack",
+      "type": "harness",
+      "summary": "Local AI security scanner and Docker-sandboxed pentest harness with isolated engine, browser, and egress proxy containers.",
+      "usecase": "Use it to run offensive security agent workflows inside deny-by-default container isolation.",
+      "tags": [
+        "security",
+        "sandbox",
+        "pentest"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "sage",
+      "title": "Sage",
+      "authors": "ZHangZHengEric",
+      "source": "GitHub",
+      "url": "https://github.com/ZHangZHengEric/Sage",
+      "type": "harness",
+      "summary": "Open-source agent harness with versioned packages, stateful execution, tools, skills, MCP, and task-feedback RSI.",
+      "usecase": "Use it to run stateful agent packages that refine themselves from execution feedback loops.",
+      "tags": [
+        "stateful",
+        "mcp",
+        "skills",
+        "rsi"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "thclaws",
+      "title": "thClaws",
+      "authors": "thClaws",
+      "source": "GitHub",
+      "url": "https://github.com/thClaws/thClaws",
+      "type": "tool",
+      "summary": "Open-source Rust agent harness shipping GUI, CLI, headless, and web surfaces in one binary.",
+      "usecase": "Use it to deploy a single high-performance binary that covers interactive and unattended coding agent modes.",
+      "tags": [
+        "rust",
+        "cli",
+        "gui",
+        "systems"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "weave",
+      "title": "weave",
+      "authors": "grunion-ai",
+      "source": "GitHub",
+      "url": "https://github.com/grunion-ai/weave",
+      "type": "repo",
+      "summary": "Portable work system with connected records, documents, and automations plus native MCP, REST, and CLI for existing agents.",
+      "usecase": "Use it to give agents a durable owned workspace of records and automations they can drive via MCP.",
+      "tags": [
+        "workspace",
+        "mcp",
+        "automation"
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-harness",
       "title": "agent-harness (rabbithole)",
@@ -11076,28 +11282,6 @@
       ]
     },
     {
-      "slug": "loopx",
-      "title": "LoopX",
-      "authors": "loopx-project",
-      "source": "GitHub",
-      "url": "https://github.com/loopx-project/loopx",
-      "type": "harness",
-      "summary": "Local-first control plane with durable state kernel for long-horizon agents and teams, goals, evidence, heartbeats, and cross-runtime handoffs.",
-      "usecase": "Use it to keep multi-day coding or research goals alive across sessions with claims, leases, reward memory, and recoverable peer ownership.",
-      "tags": [
-        "control-plane",
-        "long-horizon",
-        "durable-state",
-        "heartbeat",
-        "local-first"
-      ],
-      "firstSeen": "2026-10-02",
-      "lastSeen": "2026-10-02",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "mitos",
       "title": "Mitos",
       "authors": "snapshot-fork microVM projects",
@@ -11137,27 +11321,6 @@
       ],
       "firstSeen": "2026-10-02",
       "lastSeen": "2026-10-02",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agentrun",
-      "title": "AgentRun",
-      "authors": "Parcha-ai",
-      "source": "GitHub",
-      "url": "https://github.com/Parcha-ai/agentrun",
-      "type": "harness",
-      "summary": "Open DSL and runtime that converts agent traces into reusable workflows mixing tools, code, Jev decisions and agent steps.",
-      "usecase": "Use it to extract repeatable agent work into inspectable workflows that avoid full loops where code or decisions suffice.",
-      "tags": [
-        "dsl",
-        "workflow",
-        "jev",
-        "pi"
-      ],
-      "firstSeen": "2026-10-01",
-      "lastSeen": "2026-10-01",
       "algorithms": [
         "digest"
       ]
