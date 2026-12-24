@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "issues": [
+    {
+      "date": "2026-12-24",
+      "title": "MicroVM density meets policy runtimes for self-hosted agent fleets",
+      "blurb": "Power users are wiring cloneable microVM sandboxes, Kubernetes actor substrates, and kernel-enforced policy harnesses into durable loops. Isolation, credentials outside the guest, and recursive harness improvement now matter more than any single model or IDE."
+    },
     {
       "date": "2026-12-23",
       "title": "Open control planes and microVM substrates take the agent loop offline",
@@ -315,14 +320,235 @@
       "date": "2026-10-17",
       "title": "MicroVM sandboxes and open control planes that let power users own the agent loop",
       "blurb": "Today's picks center on hardware-isolated runtimes, programmable egress, and cloneable harnesses that sit under any model. Power users get disposable kernels, policy outside the agent, and eval loops they can wire themselves instead of waiting on closed IDEs."
-    },
-    {
-      "date": "2026-10-16",
-      "title": "Isolation primitives, memory graphs, and durable control planes for agent loops",
-      "blurb": "Today's picks favor clone-and-run sandboxes, code graphs that feed cited context, and runtimes that keep agents alive across failures. Power users can wire these into safe, long-horizon loops without closed IDEs or household chatbots."
     }
   ],
   "items": [
+    {
+      "id": "kagent-2026-12-24",
+      "title": "kagent",
+      "authors": "kagent-dev",
+      "source": "GitHub",
+      "url": "https://github.com/kagent-dev/kagent",
+      "type": "tool",
+      "dateAdded": "2026-12-24",
+      "summary": "CNCF Kubernetes-native framework for declaring, deploying, and governing AI agents that run on Agent Substrate with harness selection and A2A/MCP surfaces.",
+      "tags": [
+        "kubernetes",
+        "cncf",
+        "agents",
+        "orchestration"
+      ],
+      "usecase": "Use it to treat agents, templates, and harnesses as first-class Kubernetes resources with UI, controller, and sandboxed execution.",
+      "returning": false
+    },
+    {
+      "id": "hermes-agent-2026-12-24",
+      "title": "Hermes Agent",
+      "authors": "NousResearch",
+      "source": "GitHub",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "type": "tool",
+      "dateAdded": "2026-12-24",
+      "summary": "Persistent personal-agent harness with skills, memory, multi-channel gateways, subagents, checkpoints, and desktop/CLI/mobile surfaces that grows with user workflows.",
+      "tags": [
+        "personal-agent",
+        "skills",
+        "memory",
+        "self-hosted"
+      ],
+      "usecase": "Use it to run a long-lived self-hosted agent that acquires skills, persists state, and connects across messaging and local machines.",
+      "returning": false
+    },
+    {
+      "id": "insforge-2026-12-24",
+      "title": "InsForge",
+      "authors": "InsForge",
+      "source": "GitHub",
+      "url": "https://github.com/InsForge/InsForge",
+      "type": "repo",
+      "dateAdded": "2026-12-24",
+      "summary": "Open-source all-in-one backend (auth, Postgres, storage, edge functions, model gateway, compute) exposed to coding agents via MCP and CLI skills.",
+      "tags": [
+        "backend",
+        "mcp",
+        "agentic-coding",
+        "self-hosted"
+      ],
+      "usecase": "Use it to let agents provision and operate full-stack backends end-to-end without leaving the agent loop.",
+      "returning": false
+    },
+    {
+      "id": "agentaps-2026-12-24",
+      "title": "Agentaps",
+      "authors": "domenkozar / cachix",
+      "source": "GitHub",
+      "url": "https://github.com/domenkozar/agentaps",
+      "type": "tool",
+      "dateAdded": "2026-12-24",
+      "summary": "Rust desktop GUI that speaks Agent Client Protocol to drive multiple ACP-compatible coding harnesses side-by-side with diffs, terminals, and session resume.",
+      "tags": [
+        "gui",
+        "acp",
+        "coding-agent",
+        "desktop"
+      ],
+      "usecase": "Use it to orchestrate local or SSH coding agents from one pane while reviewing changes and forking conversations.",
+      "returning": false
+    },
+    {
+      "id": "harnessmith-2026-12-24",
+      "title": "harnessmith",
+      "authors": "surenjanath",
+      "source": "GitHub",
+      "url": "https://github.com/surenjanath/harnessmith",
+      "type": "repo",
+      "dateAdded": "2026-12-24",
+      "summary": "Rust port of Harness² with web UI, local models, guardrail gate, memory, and self-healing runs that keep going when models or servers fail.",
+      "tags": [
+        "rust",
+        "harness2",
+        "local-models",
+        "web-ui"
+      ],
+      "usecase": "Use it to give small local models a recursive harness that tests, votes, and recovers without cloud lock-in.",
+      "returning": false
+    },
+    {
+      "id": "ag-ui-2026-12-24",
+      "title": "AG-UI",
+      "authors": "ag-ui-protocol",
+      "source": "GitHub",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "type": "repo",
+      "dateAdded": "2026-12-24",
+      "summary": "Open event-based Agent-User Interaction protocol (1.0) with typed bi-directional streams, SDKs, and human-in-the-loop interrupts for frontends.",
+      "tags": [
+        "protocol",
+        "frontend",
+        "streaming",
+        "hitl"
+      ],
+      "usecase": "Use it to connect any agent backend to web, mobile, or terminal UIs with a frozen JSON Schema event contract.",
+      "returning": false
+    },
+    {
+      "id": "brickie-2026-12-24",
+      "title": "Brickie",
+      "authors": "hatchet-dev",
+      "source": "GitHub",
+      "url": "https://github.com/hatchet-dev/brickie",
+      "type": "harness",
+      "dateAdded": "2026-12-24",
+      "summary": "Durable sandbox runner for your own Kubernetes cluster built on agent-sandbox with immutable object-store snapshots and Hatchet task retries.",
+      "tags": [
+        "kubernetes",
+        "durable",
+        "snapshot",
+        "hatchet"
+      ],
+      "usecase": "Use it to make every agent sandbox call a retryable, snapshot-forkable Hatchet task with warm pools.",
+      "returning": false
+    },
+    {
+      "id": "hotline-2026-12-24",
+      "title": "Hotline",
+      "authors": "1broseidon",
+      "source": "GitHub",
+      "url": "https://github.com/1broseidon/hotline",
+      "type": "tool",
+      "dateAdded": "2026-12-24",
+      "summary": "Open-source self-hosted multi-agent room that runs ACP harnesses or built-in agents in container desktops with desktop and phone access.",
+      "tags": [
+        "multi-agent",
+        "acp",
+        "self-hosted",
+        "desktop"
+      ],
+      "usecase": "Use it to run named teammate agents with shared inboxes, schedules, and sandboxed computers you control.",
+      "returning": false
+    },
+    {
+      "id": "boxlite-2026-12-24",
+      "title": "BoxLite",
+      "authors": "boxlite-ai",
+      "source": "GitHub",
+      "url": "https://github.com/boxlite-ai/boxlite",
+      "type": "repo",
+      "dateAdded": "2026-12-24",
+      "summary": "Embeddable hardware-isolated micro-VM for agents that runs OCI images, persists state, supports secret injection, and egress allow-lists.",
+      "tags": [
+        "microvm",
+        "oci",
+        "embeddable",
+        "isolation"
+      ],
+      "usecase": "Use it to give local or cloud agents a light micro-VM that survives turns without full VM overhead.",
+      "returning": false
+    },
+    {
+      "id": "greyproxy-2026-12-24",
+      "title": "Greyproxy",
+      "authors": "GreyhavenHQ",
+      "source": "GitHub",
+      "url": "https://github.com/GreyhavenHQ/greyproxy",
+      "type": "tool",
+      "dateAdded": "2026-12-24",
+      "summary": "SOCKS5/DNS/HTTP proxy companion to Greywall with dashboard, rule engine, pending-request approval, and sensitive-header redaction.",
+      "tags": [
+        "proxy",
+        "network-policy",
+        "observability"
+      ],
+      "usecase": "Use it to observe and gate every network call an agent makes while keeping credentials out of logs.",
+      "returning": false
+    },
+    {
+      "id": "docker-sandboxes-gain-built-in-open-weight-inference-and-sbx-plan-2026-12-24",
+      "title": "Docker Sandboxes gain built-in open-weight inference and sbx+ plan",
+      "authors": "Srini Sekaran",
+      "source": "Docker Blog",
+      "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+      "type": "release",
+      "dateAdded": "2026-12-24",
+      "summary": "Docker Sandboxes now route GLM, Kimi, and DeepSeek open-weight models inside the sandbox with zero external API keys and zero data retention. A new sbx+ tier adds always-on cloud sandboxes plus monthly inference credit for long-running agents.",
+      "tags": [
+        "docker",
+        "sandbox",
+        "inference",
+        "release"
+      ]
+    },
+    {
+      "id": "hermes-agent-v1-1-0-marquee-release-ships-after-thousands-of-prs-2026-12-24",
+      "title": "Hermes Agent v1.1.0 Marquee Release ships after thousands of PRs",
+      "authors": "NousResearch",
+      "source": "Hermes changelog / GitHub",
+      "url": "https://hermes-agent.ai/changelog",
+      "type": "release",
+      "dateAdded": "2026-12-24",
+      "summary": "v1.1.0 lands as the Marquee Release with user-directed video, massive commit volume since v1.0, and continued desktop, CLI, Docker, and cloud surfaces. Canary builds and mobile companions keep the self-hosted personal agent loop moving daily.",
+      "tags": [
+        "hermes",
+        "release",
+        "personal-agent"
+      ]
+    },
+    {
+      "id": "openshell-brings-enforceable-kernel-boundaries-to-autonomous-agents-2026-12-24",
+      "title": "OpenShell brings enforceable kernel boundaries to autonomous agents",
+      "authors": "Red Hat Developer",
+      "source": "Red Hat Developer",
+      "url": "https://developers.redhat.com/articles/2026/12/01/openshell-enforceable-boundaries-ai-agents",
+      "type": "article",
+      "dateAdded": "2026-12-24",
+      "summary": "The piece explains how OpenShell (now CNCF Sandbox) combines gateway, supervisor, and sandbox so network, filesystem, and process rules are enforced at the kernel while credentials stay outside the guest. It walks platform engineers through policy YAML, credential placeholders, and Kubernetes deployment patterns.",
+      "tags": [
+        "openshell",
+        "security",
+        "cncf",
+        "article"
+      ]
+    },
     {
       "id": "loopx-2026-12-23",
       "title": "LoopX",
@@ -10543,234 +10769,6 @@
         "isolation"
       ],
       "usecase": "Use it to give every agent task its own kernel-isolated Linux environment that boots in tens of milliseconds and never sees real secrets.",
-      "returning": false
-    },
-    {
-      "id": "sandcastle-2026-10-17",
-      "title": "Sandcastle",
-      "authors": "mattpocock",
-      "source": "GitHub",
-      "url": "https://github.com/mattpocock/sandcastle",
-      "type": "harness",
-      "dateAdded": "2026-10-17",
-      "summary": "TypeScript library that orchestrates coding agents inside isolated sandboxes with configurable branch strategies and merge-back.",
-      "tags": [
-        "harness",
-        "orchestration",
-        "typescript",
-        "sandbox"
-      ],
-      "usecase": "Use it to parallelize multiple AFK agents across Docker/Podman/Vercel sandboxes and automatically fold their commits.",
-      "returning": false
-    },
-    {
-      "id": "stately-agent-2026-10-17",
-      "title": "Stately Agent",
-      "authors": "statelyai",
-      "source": "GitHub",
-      "url": "https://github.com/statelyai/agent",
-      "type": "tool",
-      "dateAdded": "2026-10-17",
-      "summary": "XState-powered agents where the state machine owns control flow and the model only proposes legal events.",
-      "tags": [
-        "harness",
-        "state-machine",
-        "xstate",
-        "deterministic"
-      ],
-      "usecase": "Use it to make invalid agent actions impossible by encoding the entire loop as an inspectable, resumable state machine.",
-      "returning": false
-    },
-    {
-      "id": "a-mem-2026-10-17",
-      "title": "A-Mem",
-      "authors": "WujiangXu",
-      "source": "GitHub",
-      "url": "https://github.com/WujiangXu/A-mem",
-      "type": "repo",
-      "dateAdded": "2026-10-17",
-      "summary": "Agentic memory system that dynamically organizes notes with Zettelkasten-style linking and continuous evolution.",
-      "tags": [
-        "memory",
-        "agentic",
-        "knowledge-graph"
-      ],
-      "usecase": "Use it to let an agent itself decide how to index, link and refine long-term memories across sessions.",
-      "returning": false
-    },
-    {
-      "id": "meta-agent-2026-10-17",
-      "title": "Meta-Agent",
-      "authors": "canvas-org",
-      "source": "GitHub",
-      "url": "https://github.com/canvas-org/meta-agent",
-      "type": "repo",
-      "dateAdded": "2026-10-17",
-      "summary": "Continual harness optimizer that turns execution traces into prompt, tool and control-flow improvements without weight updates.",
-      "tags": [
-        "harness",
-        "meta",
-        "optimization"
-      ],
-      "usecase": "Use it to automatically evolve the scaffolding around a frozen model by evaluating candidate harness changes.",
-      "returning": false
-    },
-    {
-      "id": "agent-diff-2026-10-17",
-      "title": "Agent Diff",
-      "authors": "agent-diff-bench",
-      "source": "GitHub",
-      "url": "https://github.com/agent-diff-bench/agent-diff",
-      "type": "repo",
-      "dateAdded": "2026-10-17",
-      "summary": "Interactive sandboxes that replica third-party APIs (Slack, Linear, etc.) for deterministic agent evals and RL.",
-      "tags": [
-        "eval",
-        "sandbox",
-        "rl",
-        "api"
-      ],
-      "usecase": "Use it to train or score agents against realistic API state changes without side effects or rate limits.",
-      "returning": false
-    },
-    {
-      "id": "perplexity-open-sources-space-its-production-firecracker-agent-sandbox-2026-10-17",
-      "title": "Perplexity open-sources SPACE, its production Firecracker agent sandbox",
-      "authors": "Perplexity / MarkTechPost",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/10/16/perplexity-open-sources-space-firecracker-microvm-sandbox-ai-agents/",
-      "type": "release",
-      "dateAdded": "2026-10-17",
-      "summary": "SPACE, the sandbox behind every Perplexity Computer session, is now Apache-2.0 on GitHub. It gives each task a Firecracker microVM with host-controlled credentials and egress, median 60 ms spin-up, pause/resume and an E2B compatibility wrapper.",
-      "tags": [
-        "release",
-        "sandbox",
-        "microvm",
-        "perplexity"
-      ]
-    },
-    {
-      "id": "the-agent-sandbox-has-moved-into-the-operating-system-2026-10-17",
-      "title": "The agent sandbox has moved into the operating system",
-      "authors": "Ivan Tarin",
-      "source": "Tech Thought Leaders",
-      "url": "https://techthoughtleaders.io/agent-sandbox-moved-into-operating-system/",
-      "type": "article",
-      "dateAdded": "2026-10-17",
-      "summary": "Microsoft Execution Containers GA turns agent containment into a Windows platform feature with process, session and MicroVM backends. Policy now lives outside every framework, so enterprises buy isolation once instead of per-agent.",
-      "tags": [
-        "article",
-        "sandbox",
-        "os",
-        "windows"
-      ]
-    },
-    {
-      "id": "polos-2026-10-16",
-      "title": "Polos",
-      "authors": "polos-dev",
-      "source": "GitHub",
-      "url": "https://github.com/polos-dev/polos",
-      "type": "harness",
-      "dateAdded": "2026-10-16",
-      "summary": "Open-source agent runtime with Docker or E2B sandboxes, durable workflows that resume mid-step, HITL approvals, Slack triggers, and OpenTelemetry tracing.",
-      "tags": [
-        "runtime",
-        "durable",
-        "sandbox",
-        "observability"
-      ],
-      "usecase": "Use it to ship production agents that survive crashes and keep costs low via prompt caching.",
-      "returning": false
-    },
-    {
-      "id": "graphicle-2026-10-16",
-      "title": "Graphicle",
-      "authors": "Graphicle-AI",
-      "source": "GitHub",
-      "url": "https://github.com/Graphicle-AI/graphicle",
-      "type": "tool",
-      "dateAdded": "2026-10-16",
-      "summary": "Single Rust binary that builds a tree-sitter code graph plus project memory (docs, decisions, sessions) and serves cited excerpts over MCP within a token budget.",
-      "tags": [
-        "memory",
-        "code-graph",
-        "mcp",
-        "local-first"
-      ],
-      "usecase": "Use it to give any MCP coding agent precise file-and-line context instead of dumping whole files.",
-      "returning": false
-    },
-    {
-      "id": "rivet-agents-2026-10-16",
-      "title": "Rivet Agents",
-      "authors": "rivet-dev",
-      "source": "GitHub",
-      "url": "https://github.com/rivet-dev/agents",
-      "type": "harness",
-      "dateAdded": "2026-10-16",
-      "summary": "Durable actor runtime plus sandbox-agent server so coding agents run inside isolated boxes while the harness and memory live outside, controlled over HTTP/SSE.",
-      "tags": [
-        "durable",
-        "actors",
-        "sandbox",
-        "http"
-      ],
-      "usecase": "Use it to keep the agent loop durable and auditable while tools execute in disposable sandboxes.",
-      "returning": false
-    },
-    {
-      "id": "harness-rs-2026-10-16",
-      "title": "harness-rs",
-      "authors": "liliang-cn",
-      "source": "GitHub",
-      "url": "https://github.com/liliang-cn/harness-rs",
-      "type": "harness",
-      "dateAdded": "2026-10-16",
-      "summary": "Rust framework that turns models into production agents with typed ReAct loops, staged autonomy levels, guards, and built-in observability.",
-      "tags": [
-        "rust",
-        "framework",
-        "production",
-        "guards"
-      ],
-      "usecase": "Use it to build domain-specific agents with compile-time safety and progressive trust gates.",
-      "returning": false
-    },
-    {
-      "id": "graphmemory-2026-10-16",
-      "title": "graphmemory",
-      "authors": "graph-memory",
-      "source": "GitHub",
-      "url": "https://github.com/graph-memory/graphmemory",
-      "type": "tool",
-      "dateAdded": "2026-10-16",
-      "summary": "MCP server that indexes docs, code, and files into a semantic graph and exposes dozens of tools for search, knowledge, tasks, and skills.",
-      "tags": [
-        "memory",
-        "graph",
-        "mcp",
-        "indexing"
-      ],
-      "usecase": "Use it to give coding agents a shared project knowledge graph with REST and web UI.",
-      "returning": false
-    },
-    {
-      "id": "memorygraph-2026-10-16",
-      "title": "MemoryGraph",
-      "authors": "memory-graph",
-      "source": "GitHub",
-      "url": "https://github.com/memory-graph/memory-graph",
-      "type": "tool",
-      "dateAdded": "2026-10-16",
-      "summary": "Graph-DB MCP memory server for coding agents with relationship tracking, typed stores, and session briefing commands.",
-      "tags": [
-        "memory",
-        "graph",
-        "mcp",
-        "cli"
-      ],
-      "usecase": "Use it to persist patterns, fixes, and decisions across agent sessions with explicit links.",
       "returning": false
     }
   ]

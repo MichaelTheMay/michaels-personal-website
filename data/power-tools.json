@@ -1,7 +1,216 @@
 {
-  "lastUpdated": "2026-12-23",
-  "count": 816,
+  "lastUpdated": "2026-12-24",
+  "count": 824,
   "tools": [
+    {
+      "slug": "ag-ui",
+      "title": "AG-UI",
+      "authors": "ag-ui-protocol",
+      "source": "GitHub",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "type": "repo",
+      "summary": "Open event-based Agent-User Interaction protocol (1.0) with typed bi-directional streams, SDKs, and human-in-the-loop interrupts for frontends.",
+      "usecase": "Use it to connect any agent backend to web, mobile, or terminal UIs with a frozen JSON Schema event contract.",
+      "tags": [
+        "protocol",
+        "frontend",
+        "streaming",
+        "hitl"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentaps",
+      "title": "Agentaps",
+      "authors": "domenkozar / cachix",
+      "source": "GitHub",
+      "url": "https://github.com/domenkozar/agentaps",
+      "type": "tool",
+      "summary": "Rust desktop GUI that speaks Agent Client Protocol to drive multiple ACP-compatible coding harnesses side-by-side with diffs, terminals, and session resume.",
+      "usecase": "Use it to orchestrate local or SSH coding agents from one pane while reviewing changes and forking conversations.",
+      "tags": [
+        "gui",
+        "acp",
+        "coding-agent",
+        "desktop"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "boxlite",
+      "title": "BoxLite",
+      "authors": "boxlite-ai",
+      "source": "GitHub",
+      "url": "https://github.com/boxlite-ai/boxlite",
+      "type": "tool",
+      "summary": "Embeddable hardware-isolated micro-VM for agents that runs OCI images, persists state, supports secret injection, and egress allow-lists.",
+      "usecase": "Use it to give local or cloud agents a light micro-VM that survives turns without full VM overhead.",
+      "tags": [
+        "microvm",
+        "embeddable",
+        "oci",
+        "sandbox"
+      ],
+      "firstSeen": "2026-10-11",
+      "lastSeen": "2026-12-24",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "brickie",
+      "title": "Brickie",
+      "authors": "hatchet-dev",
+      "source": "GitHub",
+      "url": "https://github.com/hatchet-dev/brickie",
+      "type": "harness",
+      "summary": "Durable sandbox runner for your own Kubernetes cluster built on agent-sandbox with immutable object-store snapshots and Hatchet task retries.",
+      "usecase": "Use it to make every agent sandbox call a retryable, snapshot-forkable Hatchet task with warm pools.",
+      "tags": [
+        "kubernetes",
+        "durable",
+        "snapshot",
+        "hatchet"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "greyproxy",
+      "title": "Greyproxy",
+      "authors": "GreyhavenHQ",
+      "source": "GitHub",
+      "url": "https://github.com/GreyhavenHQ/greyproxy",
+      "type": "tool",
+      "summary": "SOCKS5/DNS/HTTP proxy companion to Greywall with dashboard, rule engine, pending-request approval, and sensitive-header redaction.",
+      "usecase": "Use it to observe and gate every network call an agent makes while keeping credentials out of logs.",
+      "tags": [
+        "proxy",
+        "network-policy",
+        "observability"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harnessmith",
+      "title": "harnessmith",
+      "authors": "surenjanath",
+      "source": "GitHub",
+      "url": "https://github.com/surenjanath/harnessmith",
+      "type": "repo",
+      "summary": "Rust port of Harness² with web UI, local models, guardrail gate, memory, and self-healing runs that keep going when models or servers fail.",
+      "usecase": "Use it to give small local models a recursive harness that tests, votes, and recovers without cloud lock-in.",
+      "tags": [
+        "rust",
+        "harness2",
+        "local-models",
+        "web-ui"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "hermes-agent",
+      "title": "Hermes Agent",
+      "authors": "NousResearch",
+      "source": "GitHub",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "type": "tool",
+      "summary": "Persistent personal-agent harness with skills, memory, multi-channel gateways, subagents, checkpoints, and desktop/CLI/mobile surfaces that grows with user workflows.",
+      "usecase": "Use it to run a long-lived self-hosted agent that acquires skills, persists state, and connects across messaging and local machines.",
+      "tags": [
+        "personal-agent",
+        "skills",
+        "memory",
+        "self-hosted"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "hotline",
+      "title": "Hotline",
+      "authors": "1broseidon",
+      "source": "GitHub",
+      "url": "https://github.com/1broseidon/hotline",
+      "type": "tool",
+      "summary": "Open-source self-hosted multi-agent room that runs ACP harnesses or built-in agents in container desktops with desktop and phone access.",
+      "usecase": "Use it to run named teammate agents with shared inboxes, schedules, and sandboxed computers you control.",
+      "tags": [
+        "multi-agent",
+        "acp",
+        "self-hosted",
+        "desktop"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "insforge",
+      "title": "InsForge",
+      "authors": "InsForge",
+      "source": "GitHub",
+      "url": "https://github.com/InsForge/InsForge",
+      "type": "repo",
+      "summary": "Open-source all-in-one backend (auth, Postgres, storage, edge functions, model gateway, compute) exposed to coding agents via MCP and CLI skills.",
+      "usecase": "Use it to let agents provision and operate full-stack backends end-to-end without leaving the agent loop.",
+      "tags": [
+        "backend",
+        "mcp",
+        "agentic-coding",
+        "self-hosted"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "kagent",
+      "title": "kagent",
+      "authors": "kagent-dev",
+      "source": "GitHub",
+      "url": "https://github.com/kagent-dev/kagent",
+      "type": "tool",
+      "summary": "CNCF Kubernetes-native framework for declaring, deploying, and governing AI agents that run on Agent Substrate with harness selection and A2A/MCP surfaces.",
+      "usecase": "Use it to treat agents, templates, and harnesses as first-class Kubernetes resources with UI, controller, and sandboxed execution.",
+      "tags": [
+        "kubernetes",
+        "sandbox",
+        "CLI",
+        "agent"
+      ],
+      "firstSeen": "2026-10-04",
+      "lastSeen": "2026-12-24",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agentlas-os",
       "title": "Agentlas-OS",
@@ -10071,27 +10280,6 @@
       ]
     },
     {
-      "slug": "boxlite",
-      "title": "BoxLite",
-      "authors": "boxlite-ai",
-      "source": "GitHub",
-      "url": "https://github.com/boxlite-ai/boxlite",
-      "type": "tool",
-      "summary": "Daemonless embeddable micro-VM runtime that runs OCI images inside hardware-isolated Boxes with secret brokering and egress allow-lists.",
-      "usecase": "Use it to give any coding agent a persistent, kernel-isolated workspace that boots fast and never leaks host credentials.",
-      "tags": [
-        "microvm",
-        "embeddable",
-        "oci",
-        "sandbox"
-      ],
-      "firstSeen": "2026-10-11",
-      "lastSeen": "2026-10-11",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "delonix-runtime",
       "title": "delonix-runtime",
       "authors": "angolardevops",
@@ -10941,27 +11129,6 @@
         "verification",
         "harness",
         "enterprise"
-      ],
-      "firstSeen": "2026-10-04",
-      "lastSeen": "2026-10-04",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "kagent",
-      "title": "kagent",
-      "authors": "kagent-dev",
-      "source": "GitHub",
-      "url": "https://github.com/kagent-dev/kagent",
-      "type": "tool",
-      "summary": "Kubernetes-native agent platform with sandbox workflows, templates and group agent commands.",
-      "usecase": "Use it to discover and run agents plus standalone sandboxes under one CLI on a cluster.",
-      "tags": [
-        "kubernetes",
-        "sandbox",
-        "CLI",
-        "agent"
       ],
       "firstSeen": "2026-10-04",
       "lastSeen": "2026-10-04",
