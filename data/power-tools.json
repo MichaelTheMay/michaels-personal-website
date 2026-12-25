@@ -1,7 +1,215 @@
 {
-  "lastUpdated": "2026-12-24",
-  "count": 824,
+  "lastUpdated": "2026-12-25",
+  "count": 831,
   "tools": [
+    {
+      "slug": "agent-sandbox-runner",
+      "title": "Agent Sandbox Runner",
+      "authors": "Radiant-O",
+      "source": "GitHub",
+      "url": "https://github.com/Radiant-O/agent-sandbox-runner",
+      "type": "repo",
+      "summary": "FastAPI service that runs untrusted Python in E2B microVMs with lifecycle control, failure classification, and a bounded tool-calling agent endpoint.",
+      "usecase": "Use it to expose a secure exec API for agent-generated Python with structured results and concurrency caps.",
+      "tags": [
+        "E2B",
+        "FastAPI",
+        "exec",
+        "lifecycle"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "env",
+      "title": "Agent Substrate Env",
+      "authors": "agent-substrate",
+      "source": "GitHub",
+      "url": "https://github.com/agent-substrate/env",
+      "type": "repo",
+      "summary": "Environment abstraction on Substrate with command execution, filesystem ops, and built-in MCP tools inside isolated actors.",
+      "usecase": "Use it to give agents a remote Linux-shaped computer API (exec, files, MCP) backed by Substrate snapshots.",
+      "tags": [
+        "environment",
+        "mcp",
+        "kubernetes",
+        "actor"
+      ],
+      "firstSeen": "2026-09-30",
+      "lastSeen": "2026-12-25",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "sandbox-runtime",
+      "title": "Anthropic Sandbox Runtime (srt)",
+      "authors": "anthropics",
+      "source": "GitHub",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "type": "tool",
+      "summary": "Lightweight OS-level fence (Seatbelt on macOS, bubblewrap on Linux) that restricts filesystem and network for any process, agent, or local MCP server without containers.",
+      "usecase": "Use it to wrap your own agent CLI or MCP servers with domain allowlists and path denies via a single srt prefix.",
+      "tags": [
+        "os-sandbox",
+        "seatbelt",
+        "bubblewrap",
+        "mcp"
+      ],
+      "firstSeen": "2026-09-21",
+      "lastSeen": "2026-12-25",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "beep",
+      "title": "Beep",
+      "authors": "Flashmind Labs",
+      "source": "GitHub",
+      "url": "https://github.com/flashmind-labs/beep",
+      "type": "tool",
+      "summary": "Open-source peer-to-peer ADE (MPL-2.0) that syncs projects across machines over iroh and runs coding agents on the machine that holds the checkout.",
+      "usecase": "Use it to drive Claude Code, Codex, OpenCode, or Pi on any linked laptop or server from one desktop UI without a central Beep account.",
+      "tags": [
+        "ADE",
+        "P2P",
+        "iroh",
+        "multi-machine"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "env-rl",
+      "title": "Env-RL",
+      "authors": "gke-labs",
+      "source": "GitHub",
+      "url": "https://github.com/gke-labs/env-rl",
+      "type": "harness",
+      "summary": "RL and eval fleet stack on Agent Substrate: remote stateful sandboxes over gRPC/HTTP/MCP with fleet SDKs, warm pools, and suspend between steps.",
+      "usecase": "Use it to drive large SWE-RL or eval rollouts against Substrate actors without managing Pod churn yourself.",
+      "tags": [
+        "RL",
+        "eval",
+        "fleet",
+        "Substrate"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "eve",
+      "title": "eve",
+      "authors": "Vercel",
+      "source": "GitHub",
+      "url": "https://github.com/vercel/eve",
+      "type": "harness",
+      "summary": "Filesystem-first TypeScript framework where an agent is a directory of instructions, tools, skills, channels, and schedules with durable execution and sandbox hooks.",
+      "usecase": "Use it to scaffold durable production agents with npx eve and deploy the same tree as a service with approvals and evals.",
+      "tags": [
+        "filesystem-first",
+        "durable",
+        "TypeScript",
+        "Workflow"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "harness-pi",
+      "title": "harness-pi",
+      "authors": "chasey-myagi",
+      "source": "GitHub",
+      "url": "https://github.com/chasey-myagi/harness-pi",
+      "type": "harness",
+      "summary": "Hook-first backend harness on pi-ai: minimal kernel plus plugin factories for budgets, compaction, sub-agents, and work pools aimed at workers, not a TUI.",
+      "usecase": "Use it to embed a pi-ai agent loop in a service or batch worker with first-class hooks instead of forking the terminal coding agent.",
+      "tags": [
+        "pi-ai",
+        "hooks",
+        "plugins",
+        "worker"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "learnharness",
+      "title": "LearnHarness",
+      "authors": "amosblomqvist",
+      "source": "GitHub",
+      "url": "https://github.com/amosblomqvist/learnharness",
+      "type": "harness",
+      "summary": "Agent harness for structured learning: measures understanding, plans dependency maps, teaches step by step, and keeps a persistent knowledge graph across sessions.",
+      "usecase": "Use it to wire agents into a closed teaching loop that adapts lessons from your answers rather than dumping explanations.",
+      "tags": [
+        "learning",
+        "knowledge-graph",
+        "planning"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "rewardharness",
+      "title": "RewardHarness",
+      "authors": "TIGER-AI-Lab",
+      "source": "GitHub",
+      "url": "https://github.com/TIGER-AI-Lab/RewardHarness",
+      "type": "repo",
+      "summary": "Self-evolving agentic reward framework that grows Skills and Tools libraries from ~100 preference demos without training a reward model.",
+      "usecase": "Use it to evolve an evaluation or GRPO reward signal for image-editing or similar tasks from a small preference set.",
+      "tags": [
+        "eval",
+        "reward",
+        "self-evolving",
+        "GRPO"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "sandbox-agent",
+      "title": "sandbox-agent",
+      "authors": "rivet-dev",
+      "source": "GitHub",
+      "url": "https://github.com/rivet-dev/sandbox-agent",
+      "type": "tool",
+      "summary": "HTTP/SSE control server that runs inside E2B, Daytona, Modal, or Docker sandboxes so you can drive coding agents over a network API.",
+      "usecase": "Use it to install a static binary in a cloud sandbox and control Claude Code, Codex, OpenCode, or Amp from outside the guest.",
+      "tags": [
+        "sandbox",
+        "HTTP",
+        "remote"
+      ],
+      "firstSeen": "2026-09-09",
+      "lastSeen": "2026-12-25",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "ag-ui",
       "title": "AG-UI",
@@ -11617,27 +11825,6 @@
       ]
     },
     {
-      "slug": "env",
-      "title": "Agent Substrate Env",
-      "authors": "agent-substrate",
-      "source": "GitHub",
-      "url": "https://github.com/agent-substrate/env",
-      "type": "repo",
-      "summary": "Environment abstraction on Substrate providing remote cmd, filesystem and built-in MCP tools inside isolated actors.",
-      "usecase": "Use it to give agents a stable remote environment API while Substrate handles multiplexing and snapshots underneath.",
-      "tags": [
-        "environment",
-        "mcp",
-        "kubernetes",
-        "actor"
-      ],
-      "firstSeen": "2026-09-30",
-      "lastSeen": "2026-09-30",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "agentplane",
       "title": "Agentplane",
       "authors": "basilisk-labs",
@@ -12626,27 +12813,6 @@
         "eval",
         "e2b",
         "research-origin"
-      ],
-      "firstSeen": "2026-09-21",
-      "lastSeen": "2026-09-21",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "sandbox-runtime",
-      "title": "Anthropic Sandbox Runtime (srt)",
-      "authors": "anthropics",
-      "source": "GitHub",
-      "url": "https://github.com/anthropics/sandbox-runtime",
-      "type": "tool",
-      "summary": "OS-level sandbox CLI and library using Seatbelt, bubblewrap, and Windows filters plus proxy-based network allowlists without containers.",
-      "usecase": "Use it to wrap MCP servers or agent bash with filesystem deny/allow rules and domain-scoped egress via srt.",
-      "tags": [
-        "os-sandbox",
-        "seatbelt",
-        "bubblewrap",
-        "mcp"
       ],
       "firstSeen": "2026-09-21",
       "lastSeen": "2026-09-21",
@@ -15565,26 +15731,6 @@
         "CLI",
         "SDK",
         "multi-provider"
-      ],
-      "firstSeen": "2026-09-09",
-      "lastSeen": "2026-09-09",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "sandbox-agent",
-      "title": "sandbox-agent",
-      "authors": "rivet-dev",
-      "source": "GitHub",
-      "url": "https://github.com/rivet-dev/sandbox-agent",
-      "type": "tool",
-      "summary": "Lightweight server that runs inside any sandbox and exposes HTTP/SSE control for coding agents so you can drive them remotely with streaming and permissions.",
-      "usecase": "Use it to install a static binary into E2B or Docker sandboxes and control Claude-style or OpenCode agents over the network from your app.",
-      "tags": [
-        "sandbox",
-        "HTTP",
-        "remote"
       ],
       "firstSeen": "2026-09-09",
       "lastSeen": "2026-09-09",

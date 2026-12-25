@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "issues": [
+    {
+      "date": "2026-12-25",
+      "title": "Isolation under the loop: microVMs, OS fences, and self-hosted control planes",
+      "blurb": "Today’s clone-worthy stack is less about chat UIs and more about what sits under the agent loop: dense Firecracker and KVM sandboxes, lightweight OS-level process fences, durable actor runtimes on Kubernetes, and local-first harnesses that keep credentials and approvals outside the guest. Power users wire these layers into their own loops instead of renting a closed IDE."
+    },
     {
       "date": "2026-12-24",
       "title": "MicroVM density meets policy runtimes for self-hosted agent fleets",
@@ -310,19 +315,220 @@
       "date": "2026-10-19",
       "title": "MicroVM sandboxes and recursive harnesses power users actually wire into loops",
       "blurb": "Today's picks cluster around hardware-isolated execution boundaries, Git-native control planes, and harnesses that improve themselves without touching model weights. Power users get clone-and-run isolation, policy gates, and eval loops instead of another chat IDE."
-    },
-    {
-      "date": "2026-10-18",
-      "title": "Isolation layers and control planes that power users actually wire under agent loops",
-      "blurb": "Today's digest surfaces clone-and-run microVM and WASM sandboxes, Rust-native harnesses, graph memories, and multi-agent control planes. Power users can drop these into custom loops for isolation, durable state, and orchestration without closed IDEs or household chatbots."
-    },
-    {
-      "date": "2026-10-17",
-      "title": "MicroVM sandboxes and open control planes that let power users own the agent loop",
-      "blurb": "Today's picks center on hardware-isolated runtimes, programmable egress, and cloneable harnesses that sit under any model. Power users get disposable kernels, policy outside the agent, and eval loops they can wire themselves instead of waiting on closed IDEs."
     }
   ],
   "items": [
+    {
+      "id": "anthropic-sandbox-runtime-srt-2026-12-25",
+      "title": "Anthropic Sandbox Runtime (srt)",
+      "authors": "Anthropic",
+      "source": "GitHub",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "type": "tool",
+      "dateAdded": "2026-12-25",
+      "summary": "Lightweight OS-level fence (Seatbelt on macOS, bubblewrap on Linux) that restricts filesystem and network for any process, agent, or local MCP server without containers.",
+      "tags": [
+        "OS-sandbox",
+        "Seatbelt",
+        "bubblewrap",
+        "MCP"
+      ],
+      "usecase": "Use it to wrap your own agent CLI or MCP servers with domain allowlists and path denies via a single srt prefix.",
+      "returning": false
+    },
+    {
+      "id": "sandbox-agent-2026-12-25",
+      "title": "Sandbox Agent",
+      "authors": "Rivet",
+      "source": "GitHub",
+      "url": "https://github.com/rivet-dev/sandbox-agent",
+      "type": "tool",
+      "dateAdded": "2026-12-25",
+      "summary": "HTTP/SSE control server that runs inside E2B, Daytona, Modal, or Docker sandboxes so you can drive coding agents over a network API.",
+      "tags": [
+        "HTTP",
+        "E2B",
+        "Daytona",
+        "coding-agent"
+      ],
+      "usecase": "Use it to install a static binary in a cloud sandbox and control Claude Code, Codex, OpenCode, or Amp from outside the guest.",
+      "returning": false
+    },
+    {
+      "id": "env-rl-2026-12-25",
+      "title": "Env-RL",
+      "authors": "gke-labs",
+      "source": "GitHub",
+      "url": "https://github.com/gke-labs/env-rl",
+      "type": "harness",
+      "dateAdded": "2026-12-25",
+      "summary": "RL and eval fleet stack on Agent Substrate: remote stateful sandboxes over gRPC/HTTP/MCP with fleet SDKs, warm pools, and suspend between steps.",
+      "tags": [
+        "RL",
+        "eval",
+        "fleet",
+        "Substrate"
+      ],
+      "usecase": "Use it to drive large SWE-RL or eval rollouts against Substrate actors without managing Pod churn yourself.",
+      "returning": false
+    },
+    {
+      "id": "agent-substrate-env-2026-12-25",
+      "title": "agent-substrate/env",
+      "authors": "agent-substrate",
+      "source": "GitHub",
+      "url": "https://github.com/agent-substrate/env",
+      "type": "harness",
+      "dateAdded": "2026-12-25",
+      "summary": "Environment abstraction on Substrate with command execution, filesystem ops, and built-in MCP tools inside isolated actors.",
+      "tags": [
+        "MCP",
+        "environment",
+        "Substrate",
+        "actors"
+      ],
+      "usecase": "Use it to give agents a remote Linux-shaped computer API (exec, files, MCP) backed by Substrate snapshots.",
+      "returning": false
+    },
+    {
+      "id": "eve-2026-12-25",
+      "title": "eve",
+      "authors": "Vercel",
+      "source": "GitHub",
+      "url": "https://github.com/vercel/eve",
+      "type": "harness",
+      "dateAdded": "2026-12-25",
+      "summary": "Filesystem-first TypeScript framework where an agent is a directory of instructions, tools, skills, channels, and schedules with durable execution and sandbox hooks.",
+      "tags": [
+        "filesystem-first",
+        "durable",
+        "TypeScript",
+        "Workflow"
+      ],
+      "usecase": "Use it to scaffold durable production agents with npx eve and deploy the same tree as a service with approvals and evals.",
+      "returning": false
+    },
+    {
+      "id": "beep-2026-12-25",
+      "title": "Beep",
+      "authors": "Flashmind Labs",
+      "source": "GitHub",
+      "url": "https://github.com/flashmind-labs/beep",
+      "type": "tool",
+      "dateAdded": "2026-12-25",
+      "summary": "Open-source peer-to-peer ADE (MPL-2.0) that syncs projects across machines over iroh and runs coding agents on the machine that holds the checkout.",
+      "tags": [
+        "ADE",
+        "P2P",
+        "iroh",
+        "multi-machine"
+      ],
+      "usecase": "Use it to drive Claude Code, Codex, OpenCode, or Pi on any linked laptop or server from one desktop UI without a central Beep account.",
+      "returning": false
+    },
+    {
+      "id": "harness-pi-2026-12-25",
+      "title": "harness-pi",
+      "authors": "chasey-myagi",
+      "source": "GitHub",
+      "url": "https://github.com/chasey-myagi/harness-pi",
+      "type": "harness",
+      "dateAdded": "2026-12-25",
+      "summary": "Hook-first backend harness on pi-ai: minimal kernel plus plugin factories for budgets, compaction, sub-agents, and work pools aimed at workers, not a TUI.",
+      "tags": [
+        "pi-ai",
+        "hooks",
+        "plugins",
+        "worker"
+      ],
+      "usecase": "Use it to embed a pi-ai agent loop in a service or batch worker with first-class hooks instead of forking the terminal coding agent.",
+      "returning": false
+    },
+    {
+      "id": "learnharness-2026-12-25",
+      "title": "LearnHarness",
+      "authors": "amosblomqvist",
+      "source": "GitHub",
+      "url": "https://github.com/amosblomqvist/learnharness",
+      "type": "harness",
+      "dateAdded": "2026-12-25",
+      "summary": "Agent harness for structured learning: measures understanding, plans dependency maps, teaches step by step, and keeps a persistent knowledge graph across sessions.",
+      "tags": [
+        "learning",
+        "knowledge-graph",
+        "planning"
+      ],
+      "usecase": "Use it to wire agents into a closed teaching loop that adapts lessons from your answers rather than dumping explanations.",
+      "returning": false
+    },
+    {
+      "id": "rewardharness-2026-12-25",
+      "title": "RewardHarness",
+      "authors": "TIGER-AI-Lab",
+      "source": "GitHub",
+      "url": "https://github.com/TIGER-AI-Lab/RewardHarness",
+      "type": "repo",
+      "dateAdded": "2026-12-25",
+      "summary": "Self-evolving agentic reward framework that grows Skills and Tools libraries from ~100 preference demos without training a reward model.",
+      "tags": [
+        "eval",
+        "reward",
+        "self-evolving",
+        "GRPO"
+      ],
+      "usecase": "Use it to evolve an evaluation or GRPO reward signal for image-editing or similar tasks from a small preference set.",
+      "returning": false
+    },
+    {
+      "id": "agent-sandbox-runner-2026-12-25",
+      "title": "Agent Sandbox Runner",
+      "authors": "Radiant-O",
+      "source": "GitHub",
+      "url": "https://github.com/Radiant-O/agent-sandbox-runner",
+      "type": "repo",
+      "dateAdded": "2026-12-25",
+      "summary": "FastAPI service that runs untrusted Python in E2B microVMs with lifecycle control, failure classification, and a bounded tool-calling agent endpoint.",
+      "tags": [
+        "E2B",
+        "FastAPI",
+        "exec",
+        "lifecycle"
+      ],
+      "usecase": "Use it to expose a secure exec API for agent-generated Python with structured results and concurrency caps.",
+      "returning": false
+    },
+    {
+      "id": "sjtu-ipads-open-sources-veridsh-with-formally-verified-vharness-2026-12-25",
+      "title": "SJTU IPADS open-sources veriDSH with formally verified vHarness",
+      "authors": "Pandaily / SJTU IPADS",
+      "source": "Pandaily",
+      "url": "https://pandaily.com/sjtu-ipads-vharness-formally-verified-agent-microkernel-veridsh-open-source",
+      "type": "release",
+      "dateAdded": "2026-12-25",
+      "summary": "Shanghai Jiao Tong IPADS and partners introduce vHarness, described as a formally verified microkernel for agent harnesses, and open-source veriDSH as a verified DeepSeek Harness path. Coverage reports full upstream test pass rates and structural prevention of a large share of historical harness bugs at low latency cost.",
+      "tags": [
+        "verification",
+        "vHarness",
+        "DeepSeek",
+        "open-source"
+      ]
+    },
+    {
+      "id": "agent-sandboxes-benchmarked-process-gvisor-and-microvms-2026-12-25",
+      "title": "Agent sandboxes benchmarked: process, gVisor, and microVMs",
+      "authors": "AgentConnect",
+      "source": "AgentConnect Blog",
+      "url": "https://www.agentconnect.md/blog/agent-sandbox-microvm-benchmarks/",
+      "type": "article",
+      "dateAdded": "2026-12-25",
+      "summary": "The team measures bubblewrap, runc, gVisor, Firecracker, Cloud Hypervisor, microsandbox, and Kata on one Linux host across startup, I/O, network, and idle memory. The writeup highlights when shared directories dominate cost versus guest block devices, and ships scripts so readers can reproduce the comparison.",
+      "tags": [
+        "benchmark",
+        "microVM",
+        "gVisor",
+        "isolation"
+      ]
+    },
     {
       "id": "kagent-2026-12-24",
       "title": "kagent",
@@ -10562,213 +10768,6 @@
         "local-first"
       ],
       "usecase": "Use it to keep multi-agent memory from leaking preferences or silently overriding facts via SQLite and MCP tools.",
-      "returning": false
-    },
-    {
-      "id": "sample-agentic-fabric-2026-10-19",
-      "title": "sample-agentic-fabric",
-      "authors": "aws-samples",
-      "source": "GitHub",
-      "url": "https://github.com/aws-samples/sample-agentic-fabric",
-      "type": "repo",
-      "dateAdded": "2026-10-19",
-      "summary": "Reference Arbiter control plane on AWS that fabricates workers on demand, evaluates authority scopes, and records legibility for multi-agent systems.",
-      "tags": [
-        "control-plane",
-        "aws",
-        "multi-agent",
-        "governance"
-      ],
-      "usecase": "Use it to prototype constitutional multi-agent coordination where every dispatch is governed and escalations become case law.",
-      "returning": false
-    },
-    {
-      "id": "memory-pod-fabric-2026-10-19",
-      "title": "Memory Pod Fabric",
-      "authors": "amotivv-inc",
-      "source": "GitHub",
-      "url": "https://github.com/amotivv-inc/memory-pod-fabric",
-      "type": "repo",
-      "dateAdded": "2026-10-19",
-      "summary": "Open protocol for AI memory infrastructure defining pods, capability tokens, Merkle-anchored audit trails, and Memory Card discovery.",
-      "tags": [
-        "memory",
-        "protocol",
-        "audit",
-        "mpf"
-      ],
-      "usecase": "Use it to standardize how agents store, retrieve, and share semantic memory across applications with verifiable receipts.",
-      "returning": false
-    },
-    {
-      "id": "anthropic-decouples-harness-from-sandbox-to-cut-first-token-time-90-2026-10-19",
-      "title": "Anthropic decouples harness from sandbox to cut first-token time 90%",
-      "authors": "Daniel Singer",
-      "source": "StartupHub.ai",
-      "url": "https://www.startuphub.ai/ai-news/technology/2026/anthropic-split-its-agent-to-cut-start-time-90",
-      "type": "article",
-      "dateAdded": "2026-10-19",
-      "summary": "Anthropic described a three-part split of session log, external harness brain, and on-demand sandboxes so credentials never enter the guest and failures become tool errors the model can recover from. The redesign also blocks prompt-injection exfiltration by injecting secrets only at a host proxy.",
-      "tags": [
-        "anthropic",
-        "harness",
-        "sandbox",
-        "architecture"
-      ]
-    },
-    {
-      "id": "show-hn-brig-microvm-sandbox-for-coding-agents-on-mac-and-linux-2026-10-19",
-      "title": "Show HN: Brig microVM sandbox for coding agents on Mac and Linux",
-      "authors": "spirosoik",
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=49802729",
-      "type": "release",
-      "dateAdded": "2026-10-19",
-      "summary": "Brig open-sources an Apache-2.0 Go CLI that boots a full guest kernel for agents, mounts only the named project, and keeps host keychain and SSH agent out of reach. The post highlights controlled autonomy for remediation and auto-approved local coding loops.",
-      "tags": [
-        "show-hn",
-        "microvm",
-        "brig",
-        "sandbox"
-      ]
-    },
-    {
-      "id": "neo4j-agent-memory-2026-10-18",
-      "title": "Neo4j Agent Memory",
-      "authors": "neo4j-labs",
-      "source": "GitHub",
-      "url": "https://github.com/neo4j-labs/agent-memory",
-      "type": "repo",
-      "dateAdded": "2026-10-18",
-      "summary": "Graph-native memory system storing conversations knowledge graphs and reasoning traces backed by Neo4j with short-term long-term and reasoning memory plus MCP.",
-      "tags": [
-        "memory",
-        "graph",
-        "neo4j",
-        "mcp"
-      ],
-      "usecase": "Use it to give agents durable entity-resolved memory with audit edges and eval harness that survives sessions across Python and TypeScript.",
-      "returning": false
-    },
-    {
-      "id": "pve-microvm-2026-10-18",
-      "title": "pve-microvm",
-      "authors": "rcarmo",
-      "source": "GitHub",
-      "url": "https://github.com/rcarmo/pve-microvm",
-      "type": "repo",
-      "dateAdded": "2026-10-18",
-      "summary": "Firecracker-like microVMs for Proxmox VE with KVM isolation under 200 ms boot supporting OCI images unikernels and agent workloads.",
-      "tags": [
-        "microvm",
-        "proxmox",
-        "kvm",
-        "homelab"
-      ],
-      "usecase": "Use it to run coding agents as lightweight hardware-isolated VMs inside existing Proxmox homelab or bare-metal clusters.",
-      "returning": false
-    },
-    {
-      "id": "archon-2026-10-18",
-      "title": "Archon",
-      "authors": "coleam00",
-      "source": "GitHub",
-      "url": "https://github.com/coleam00/Archon",
-      "type": "harness",
-      "dateAdded": "2026-10-18",
-      "summary": "Workflow engine for AI coding agents with YAML-defined phases isolated worktrees and validation gates.",
-      "tags": [
-        "workflow",
-        "worktrees",
-        "validation"
-      ],
-      "usecase": "Use it to encode multi-phase coding workflows that spawn agents in worktrees and enforce gates before merge.",
-      "returning": false
-    },
-    {
-      "id": "matt-pocock-skills-2026-10-18",
-      "title": "Matt Pocock Skills",
-      "authors": "mattpocock",
-      "source": "GitHub",
-      "url": "https://github.com/mattpocock/skills",
-      "type": "repo",
-      "dateAdded": "2026-10-18",
-      "summary": "Composable engineering skills for coding agents covering alignment shared language ADRs specs tests and code review loops.",
-      "tags": [
-        "skills",
-        "coding-agents",
-        "adr",
-        "review"
-      ],
-      "usecase": "Use it to drop reusable skill files into agent contexts so they consistently produce ADRs tests and reviews.",
-      "returning": false
-    },
-    {
-      "id": "aiagentos-2026-10-18",
-      "title": "AIagentOS",
-      "authors": "surya-koritala",
-      "source": "GitHub",
-      "url": "https://github.com/surya-koritala/AIagentOS",
-      "type": "harness",
-      "dateAdded": "2026-10-18",
-      "summary": "Governed user-space Rust runtime and control plane for long-lived AI agents with lifecycle scheduling durable context tool authorization quotas and operator interfaces.",
-      "tags": [
-        "rust",
-        "control-plane",
-        "runtime",
-        "governance"
-      ],
-      "usecase": "Use it to treat agents like OS processes with quotas authorization and durable state outside the model loop.",
-      "returning": false
-    },
-    {
-      "id": "digitalocean-harness-runtime-adds-openhands-and-crewai-support-plus-signals-prev-2026-10-18",
-      "title": "DigitalOcean Harness Runtime adds OpenHands and CrewAI support plus Signals preview",
-      "authors": "DigitalOcean",
-      "source": "DigitalOcean Docs",
-      "url": "https://docs.digitalocean.com/release-notes/agent-harness-runtime/",
-      "type": "release",
-      "dateAdded": "2026-10-18",
-      "summary": "October 2026 updates let users run OpenHands Agent Server and CrewAI agents inside isolated sandboxes with model connections. Signals public preview detects behavioral issues like failed tools or loops so operators can surface bad conversations without reading every transcript.",
-      "tags": [
-        "release",
-        "harness",
-        "sandbox",
-        "observability"
-      ]
-    },
-    {
-      "id": "commoditized-the-agent-sandbox-layer-has-become-a-utility-and-the-moat-is-moving-2026-10-18",
-      "title": "Commoditized: The Agent Sandbox Layer Has Become a Utility — and the Moat Is Moving",
-      "authors": "Blair Hayes",
-      "source": "Forkast",
-      "url": "https://forkast.news/commoditized-the-agent-sandbox-layer-has-become-a-utility-and-the-moat-is-moving/",
-      "type": "article",
-      "dateAdded": "2026-10-18",
-      "summary": "The piece argues that per-agent isolation via Firecracker microVMs and similar has converged across E2B Vercel Fly Perplexity and Google K8s CRDs into baseline infrastructure. Moats are shifting upward to orchestration memory and governance now that sandboxes are utilities.",
-      "tags": [
-        "article",
-        "sandbox",
-        "microvm",
-        "infrastructure"
-      ]
-    },
-    {
-      "id": "space-2026-10-17",
-      "title": "SPACE",
-      "authors": "Perplexity AI",
-      "source": "GitHub",
-      "url": "https://github.com/perplexityai/SPACE",
-      "type": "repo",
-      "dateAdded": "2026-10-17",
-      "summary": "Firecracker microVM sandbox platform with HTTP API, pause/resume, snapshots, and host-side credential and egress control.",
-      "tags": [
-        "sandbox",
-        "microvm",
-        "firecracker",
-        "isolation"
-      ],
-      "usecase": "Use it to give every agent task its own kernel-isolated Linux environment that boots in tens of milliseconds and never sees real secrets.",
       "returning": false
     }
   ]
