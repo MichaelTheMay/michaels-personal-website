@@ -1,7 +1,203 @@
 {
-  "lastUpdated": "2026-12-25",
-  "count": 831,
+  "lastUpdated": "2026-12-26",
+  "count": 836,
   "tools": [
+    {
+      "slug": "agent-sandbox.md",
+      "title": "agent-sandbox CRD path notes",
+      "authors": "opensandbox-group examples",
+      "source": "GitHub",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/blob/main/docs/examples/agent-sandbox.md",
+      "type": "repo",
+      "summary": "Runnable OpenSandbox example wiring kubernetes-sigs agent-sandbox v1beta1 as the workload provider for K8s-native agent pods.",
+      "usecase": "Use it to validate agent-sandbox CRDs as the backend under an OpenSandbox server before production rollout.",
+      "tags": [
+        "kubernetes",
+        "crd",
+        "opensandbox",
+        "example",
+        "sig-apps"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agnes-harness",
+      "title": "Agnes Harness",
+      "authors": "AgnesAI-Labs",
+      "source": "GitHub",
+      "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+      "type": "harness",
+      "summary": "Pluggable FDE-oriented harness where business tools, loops, model adapters, and UI panels ship as installable plugins with approvals and traces.",
+      "usecase": "Use it to package customer-specific integrations as plugins and redeploy the same harness across sites.",
+      "tags": [
+        "harness",
+        "fde",
+        "evidence"
+      ],
+      "firstSeen": "2026-10-10",
+      "lastSeen": "2026-12-26",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "fv-agent-harness",
+      "title": "fv-agent-harness",
+      "authors": "Intrinsic Technologies",
+      "source": "GitHub",
+      "url": "https://github.com/intrinsic-technologies/fv-agent-harness",
+      "type": "repo",
+      "summary": "Coding-agent loop on a ~5k-line custom bare-metal kernel with Lean 4 proofs that agent code cannot escape /work or steal the API token.",
+      "usecase": "Use it to study or prototype formally verified isolation for adversarial coding agents on metal.",
+      "tags": [
+        "formal-verification",
+        "lean4",
+        "kernel",
+        "isolation",
+        "research"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "monty",
+      "title": "Monty",
+      "authors": "pydantic",
+      "source": "GitHub",
+      "url": "https://github.com/pydantic/monty",
+      "type": "tool",
+      "summary": "Rust-built secure Python interpreter sandbox for LLM-generated code with sub-millisecond pool starts and no filesystem, env, or network by default.",
+      "usecase": "Use it to execute short agent-written Python tool calls without spinning a container or microVM.",
+      "tags": [
+        "python-sandbox",
+        "rust",
+        "code-mode",
+        "low-latency",
+        "pydantic"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "labs-oo-agents",
+      "title": "NOOA (Object Oriented Agents)",
+      "authors": "NVIDIA-NeMo",
+      "source": "GitHub",
+      "url": "https://github.com/NVIDIA-NeMo/labs-OO-Agents",
+      "type": "harness",
+      "summary": "Pythonic agent harness where a class holds state, methods are capabilities, docstrings are prompts, and types are contracts with pass-by-reference tools.",
+      "usecase": "Use it to express coding or support agents as typed Python objects instead of prompt-plus-tool soup.",
+      "tags": [
+        "python",
+        "typed",
+        "nvidia",
+        "research",
+        "object-oriented"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "qm",
+      "title": "QM",
+      "authors": "yc-software",
+      "source": "GitHub",
+      "url": "https://github.com/yc-software/qm",
+      "type": "harness",
+      "summary": "Multiplayer team harness with Slack and web surfaces, per-person scopes, Postgres-backed durable state, and on-demand sandboxes under your keys.",
+      "usecase": "Use it to self-host always-on org agents that share scopes, skills, and sandboxes across Slack and a web UI.",
+      "tags": [
+        "multiplayer",
+        "org",
+        "sandbox",
+        "policy",
+        "durable"
+      ],
+      "firstSeen": "2026-09-29",
+      "lastSeen": "2026-12-26",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "scuro",
+      "title": "Scuro",
+      "authors": "frizzoot",
+      "source": "GitHub",
+      "url": "https://github.com/frizzoot/Scuro",
+      "type": "repo",
+      "summary": "Fresh alpha microVM engine for Linux with GPU path, encrypted storage, secrets, secure routing, CLI, dashboard, and MCP.",
+      "usecase": "Use it to isolate untrusted agent workloads locally with GPU access and machine-readable control surfaces.",
+      "tags": [
+        "microvm",
+        "gpu",
+        "alpha",
+        "mcp",
+        "linux"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "box",
+      "title": "Strands Box",
+      "authors": "strands-agents / AWS",
+      "source": "GitHub",
+      "url": "https://github.com/strands-agents/box",
+      "type": "tool",
+      "summary": "Rust OS sandbox plus default-deny Dogwood policies and credential injection so coding agents never hold real secrets.",
+      "usecase": "Use it to wrap Claude Code, Codex, or Pi on macOS or Linux under a policy you own.",
+      "tags": [
+        "sandbox",
+        "policy",
+        "dogwood",
+        "macos",
+        "os-isolation"
+      ],
+      "firstSeen": "2026-10-07",
+      "lastSeen": "2026-12-26",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "shell",
+      "title": "Strands Shell",
+      "authors": "strands-agents",
+      "source": "GitHub",
+      "url": "https://github.com/strands-agents/shell",
+      "type": "tool",
+      "summary": "Virtual shell that exposes only the files, URLs, and credentials you allow so agents never see the host shell surface.",
+      "usecase": "Use it to give an agent a constrained shell without handing over host keys or full filesystem access.",
+      "tags": [
+        "rust",
+        "shell",
+        "vfs",
+        "isolation",
+        "mcp"
+      ],
+      "firstSeen": "2026-09-24",
+      "lastSeen": "2026-12-26",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-sandbox-runner",
       "title": "Agent Sandbox Runner",
@@ -10737,26 +10933,6 @@
       ]
     },
     {
-      "slug": "agnes-harness",
-      "title": "Agnes Harness",
-      "authors": "AgnesAI-Labs",
-      "source": "GitHub",
-      "url": "https://github.com/AgnesAI-Labs/agnes-harness",
-      "type": "harness",
-      "summary": "Pluggable agent harness designed for forward-deployed engineering with recoverable evidence-first execution.",
-      "usecase": "Use it to run trustable agent workflows that produce auditable artifacts and can resume after failures.",
-      "tags": [
-        "harness",
-        "fde",
-        "evidence"
-      ],
-      "firstSeen": "2026-10-10",
-      "lastSeen": "2026-10-10",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "deepagents-sbx",
       "title": "deepagents-sbx",
       "authors": "restuhaqza",
@@ -11210,28 +11386,6 @@
         "self-hosted",
         "harness",
         "sandbox"
-      ],
-      "firstSeen": "2026-10-07",
-      "lastSeen": "2026-10-07",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "box",
-      "title": "Strands Box",
-      "authors": "strands-agents / AWS",
-      "source": "GitHub",
-      "url": "https://github.com/strands-agents/box",
-      "type": "tool",
-      "summary": "OS-isolation sandbox with default-deny Dogwood semantic policies, credential injection, and event-history aware rules for any agent harness.",
-      "usecase": "Use it to confine any coding agent on macOS Apple silicon under temporal and argument-aware policies without secrets entering the box.",
-      "tags": [
-        "sandbox",
-        "policy",
-        "dogwood",
-        "macos",
-        "os-isolation"
       ],
       "firstSeen": "2026-10-07",
       "lastSeen": "2026-10-07",
@@ -12017,28 +12171,6 @@
       ]
     },
     {
-      "slug": "qm",
-      "title": "QM",
-      "authors": "yc-software",
-      "source": "GitHub",
-      "url": "https://github.com/yc-software/qm",
-      "type": "harness",
-      "summary": "Multiplayer organizational agent harness with per-person and per-room scopes, durable sandboxes, memory, permissions, and swappable coding runtimes.",
-      "usecase": "Use it to give a team scoped agent rooms with Postgres-backed sessions and policy-controlled sandboxes.",
-      "tags": [
-        "multiplayer",
-        "org",
-        "sandbox",
-        "policy",
-        "durable"
-      ],
-      "firstSeen": "2026-09-29",
-      "lastSeen": "2026-09-29",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "rlmagents",
       "title": "RLMAgents",
       "authors": "Hmbown",
@@ -12455,28 +12587,6 @@
         "python",
         "trajectory",
         "judge"
-      ],
-      "firstSeen": "2026-09-24",
-      "lastSeen": "2026-09-24",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "shell",
-      "title": "Strands Shell",
-      "authors": "strands-agents",
-      "source": "GitHub",
-      "url": "https://github.com/strands-agents/shell",
-      "type": "tool",
-      "summary": "In-process Bourne-compatible shell for agents with VFS, 50-plus commands, URL allowlists, and secret injection that never forks or exposes host credentials.",
-      "usecase": "Use it to give coding agents grep, sed, jq, and curl in under 1 ms cold start without Docker or microVMs.",
-      "tags": [
-        "rust",
-        "shell",
-        "vfs",
-        "isolation",
-        "mcp"
       ],
       "firstSeen": "2026-09-24",
       "lastSeen": "2026-09-24",

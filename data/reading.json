@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "issues": [
+    {
+      "date": "2026-12-26",
+      "title": "Boundaries under the loop: microVMs, verified kernels, and thin harnesses",
+      "blurb": "Power users are wiring isolation substrates and minimal control planes under the model loop rather than buying another chat IDE. Today's list favors clone-and-run sandboxes, policy boxes, formally checked kernels, and harnesses that refuse to second-guess frontier models."
+    },
     {
       "date": "2026-12-25",
       "title": "Isolation under the loop: microVMs, OS fences, and self-hosted control planes",
@@ -305,19 +310,231 @@
       "date": "2026-10-21",
       "title": "Recursive harness optimizers and microVM sandboxes that power users actually wire in",
       "blurb": "Today's picks center on cloneable harness runtimes, recursive improvement loops around fixed models, and hardware-isolated microVM sandboxes. Power users get control planes, memory fabrics, and eval surfaces they can drop into their own agent loops without vendor lock-in."
-    },
-    {
-      "date": "2026-10-20",
-      "title": "Self-hosted isolation layers and durable runtimes under the agent loop",
-      "blurb": "Power users are wiring cloneable microVM sandboxes, WASM guest OSes, approval-gated TypeScript runtimes, temporal memory graphs, and plan-native harnesses straight into their coding loops. The through-line is infrastructure you own and fork, not another chat IDE."
-    },
-    {
-      "date": "2026-10-19",
-      "title": "MicroVM sandboxes and recursive harnesses power users actually wire into loops",
-      "blurb": "Today's picks cluster around hardware-isolated execution boundaries, Git-native control planes, and harnesses that improve themselves without touching model weights. Power users get clone-and-run isolation, policy gates, and eval loops instead of another chat IDE."
     }
   ],
   "items": [
+    {
+      "id": "qm-2026-12-26",
+      "title": "QM",
+      "authors": "yc-software",
+      "source": "GitHub",
+      "url": "https://github.com/yc-software/qm",
+      "type": "harness",
+      "dateAdded": "2026-12-26",
+      "summary": "Multiplayer team harness with Slack and web surfaces, per-person scopes, Postgres-backed durable state, and on-demand sandboxes under your keys.",
+      "tags": [
+        "multiplayer",
+        "slack",
+        "self-hosted",
+        "sandbox",
+        "teams"
+      ],
+      "usecase": "Use it to self-host always-on org agents that share scopes, skills, and sandboxes across Slack and a web UI.",
+      "returning": false
+    },
+    {
+      "id": "agnes-harness-2026-12-26",
+      "title": "Agnes Harness",
+      "authors": "AgnesAI-Labs",
+      "source": "GitHub",
+      "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-26",
+      "summary": "Pluggable FDE-oriented harness where business tools, loops, model adapters, and UI panels ship as installable plugins with approvals and traces.",
+      "tags": [
+        "plugins",
+        "fde",
+        "desktop",
+        "approvals",
+        "enterprise"
+      ],
+      "usecase": "Use it to package customer-specific integrations as plugins and redeploy the same harness across sites.",
+      "returning": false
+    },
+    {
+      "id": "monty-2026-12-26",
+      "title": "Monty",
+      "authors": "pydantic",
+      "source": "GitHub",
+      "url": "https://github.com/pydantic/monty",
+      "type": "tool",
+      "dateAdded": "2026-12-26",
+      "summary": "Rust-built secure Python interpreter sandbox for LLM-generated code with sub-millisecond pool starts and no filesystem, env, or network by default.",
+      "tags": [
+        "python-sandbox",
+        "rust",
+        "code-mode",
+        "low-latency",
+        "pydantic"
+      ],
+      "usecase": "Use it to execute short agent-written Python tool calls without spinning a container or microVM.",
+      "returning": false
+    },
+    {
+      "id": "strands-box-2026-12-26",
+      "title": "Strands Box",
+      "authors": "strands-agents",
+      "source": "GitHub",
+      "url": "https://github.com/strands-agents/box",
+      "type": "tool",
+      "dateAdded": "2026-12-26",
+      "summary": "Rust OS sandbox plus default-deny Dogwood policies and credential injection so coding agents never hold real secrets.",
+      "tags": [
+        "policy",
+        "sandbox",
+        "credentials",
+        "rust",
+        "dogwood"
+      ],
+      "usecase": "Use it to wrap Claude Code, Codex, or Pi on macOS or Linux under a policy you own.",
+      "returning": false
+    },
+    {
+      "id": "fv-agent-harness-2026-12-26",
+      "title": "fv-agent-harness",
+      "authors": "Intrinsic Technologies",
+      "source": "GitHub",
+      "url": "https://github.com/intrinsic-technologies/fv-agent-harness",
+      "type": "repo",
+      "dateAdded": "2026-12-26",
+      "summary": "Coding-agent loop on a ~5k-line custom bare-metal kernel with Lean 4 proofs that agent code cannot escape /work or steal the API token.",
+      "tags": [
+        "formal-verification",
+        "lean4",
+        "kernel",
+        "isolation",
+        "research"
+      ],
+      "usecase": "Use it to study or prototype formally verified isolation for adversarial coding agents on metal.",
+      "returning": false
+    },
+    {
+      "id": "nooa-object-oriented-agents-2026-12-26",
+      "title": "NOOA (Object Oriented Agents)",
+      "authors": "NVIDIA-NeMo",
+      "source": "GitHub",
+      "url": "https://github.com/NVIDIA-NeMo/labs-OO-Agents",
+      "type": "harness",
+      "dateAdded": "2026-12-26",
+      "summary": "Pythonic agent harness where a class holds state, methods are capabilities, docstrings are prompts, and types are contracts with pass-by-reference tools.",
+      "tags": [
+        "python",
+        "typed",
+        "nvidia",
+        "research",
+        "object-oriented"
+      ],
+      "usecase": "Use it to express coding or support agents as typed Python objects instead of prompt-plus-tool soup.",
+      "returning": false
+    },
+    {
+      "id": "scuro-2026-12-26",
+      "title": "Scuro",
+      "authors": "frizzoot",
+      "source": "GitHub",
+      "url": "https://github.com/frizzoot/Scuro",
+      "type": "repo",
+      "dateAdded": "2026-12-26",
+      "summary": "Fresh alpha microVM engine for Linux with GPU path, encrypted storage, secrets, secure routing, CLI, dashboard, and MCP.",
+      "tags": [
+        "microvm",
+        "gpu",
+        "alpha",
+        "mcp",
+        "linux"
+      ],
+      "usecase": "Use it to isolate untrusted agent workloads locally with GPU access and machine-readable control surfaces.",
+      "returning": false
+    },
+    {
+      "id": "strands-shell-2026-12-26",
+      "title": "Strands Shell",
+      "authors": "strands-agents",
+      "source": "GitHub",
+      "url": "https://github.com/strands-agents/shell",
+      "type": "tool",
+      "dateAdded": "2026-12-26",
+      "summary": "Virtual shell that exposes only the files, URLs, and credentials you allow so agents never see the host shell surface.",
+      "tags": [
+        "shell",
+        "least-privilege",
+        "credentials",
+        "sandbox",
+        "strands"
+      ],
+      "usecase": "Use it to give an agent a constrained shell without handing over host keys or full filesystem access.",
+      "returning": false
+    },
+    {
+      "id": "agent-sandbox-crd-path-notes-2026-12-26",
+      "title": "agent-sandbox CRD path notes",
+      "authors": "opensandbox-group examples",
+      "source": "GitHub",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/blob/main/docs/examples/agent-sandbox.md",
+      "type": "repo",
+      "dateAdded": "2026-12-26",
+      "summary": "Runnable OpenSandbox example wiring kubernetes-sigs agent-sandbox v1beta1 as the workload provider for K8s-native agent pods.",
+      "tags": [
+        "kubernetes",
+        "crd",
+        "opensandbox",
+        "example",
+        "sig-apps"
+      ],
+      "usecase": "Use it to validate agent-sandbox CRDs as the backend under an OpenSandbox server before production rollout.",
+      "returning": false
+    },
+    {
+      "id": "cubesandbox-v0-9-cubestor-cross-node-recovery-dynamic-scale-up-2026-12-26",
+      "title": "CubeSandbox v0.9: Cubestor, cross-node recovery, dynamic scale-up",
+      "authors": "Cube Sandbox Team",
+      "source": "CubeSandbox Blog",
+      "url": "https://cubesandbox.com/blog/",
+      "type": "release",
+      "dateAdded": "2026-12-26",
+      "summary": "v0.9 ships Cubestor for near-local I/O with cross-node pause/resume, one-click evacuation after node failure, dynamic CPU/memory/disk at create time, and K8s canary upgrades. Follow-on v0.9.1 hardens global egress denylists and Cubestor template sharing.",
+      "tags": [
+        "microvm",
+        "release",
+        "storage",
+        "kubernetes",
+        "tencent"
+      ]
+    },
+    {
+      "id": "formally-verified-isolation-for-adversarial-agents-via-a-custom-os-kernel-2026-12-26",
+      "title": "Formally verified isolation for adversarial agents via a custom OS kernel",
+      "authors": "Intrinsic Technologies",
+      "source": "Intrinsic Blog",
+      "url": "https://www.intrinsictech.com/blog/fv-isolation",
+      "type": "article",
+      "dateAdded": "2026-12-26",
+      "summary": "Intrinsic releases fv-agent-harness: a minimal bare-metal kernel plus coding harness with Lean 4 proofs that agent code cannot leave its workspace, steal the API token, or open arbitrary network paths. The post argues custom verified kernels beat patching Linux and hypervisors after agent escapes.",
+      "tags": [
+        "formal-verification",
+        "isolation",
+        "lean4",
+        "security",
+        "engineering"
+      ]
+    },
+    {
+      "id": "show-hn-scuro-a-security-focused-microvm-engine-for-linux-2026-12-26",
+      "title": "Show HN: Scuro, a security-focused MicroVM engine for Linux",
+      "authors": "frizzoot",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51057430",
+      "type": "release",
+      "dateAdded": "2026-12-26",
+      "summary": "First alpha of Scuro lands with CPU support, optional NVIDIA GPU kernel path, encrypted storage, secrets, secure routing, CLI, dashboard, and MCP. Desktop clients for Linux and Windows via WSL2 are available alongside the core engine.",
+      "tags": [
+        "show-hn",
+        "microvm",
+        "alpha",
+        "gpu",
+        "local"
+      ]
+    },
     {
       "id": "anthropic-sandbox-runtime-srt-2026-12-25",
       "title": "Anthropic Sandbox Runtime (srt)",
@@ -10558,216 +10775,6 @@
         "mcp"
       ],
       "usecase": "Use it to own a self-hosted agent runtime with full audit and replay for long sessions.",
-      "returning": false
-    },
-    {
-      "id": "chainguard-launches-workspaces-for-security-first-agent-isolation-2026-10-21",
-      "title": "Chainguard launches Workspaces for security-first agent isolation",
-      "authors": "Joab Jackson",
-      "source": "DevOps.com",
-      "url": "https://devops.com/chainguard-debuts-a-security-first-agent-platform",
-      "type": "release",
-      "dateAdded": "2026-10-21",
-      "summary": "Chainguard released Workspaces in beta, placing agents in hardware-isolated ephemeral microVMs built from zero-CVE Chainguard OS packages. The platform maps agents to repositories and toolchains while using Chainguard Checks for CI-style verification of generated code.",
-      "tags": [
-        "release",
-        "sandbox",
-        "security",
-        "microvm"
-      ]
-    },
-    {
-      "id": "easy-agent-2026-10-20",
-      "title": "Easy Agent",
-      "authors": "ConardLi",
-      "source": "GitHub",
-      "url": "https://github.com/ConardLi/easy-agent",
-      "type": "tool",
-      "dateAdded": "2026-10-20",
-      "summary": "Readable layered terminal coding agent with permission rules, OS sandboxing, MCP, skills, sub-agents and multi-provider support.",
-      "tags": [
-        "terminal",
-        "coding-agent",
-        "permissions",
-        "mcp"
-      ],
-      "usecase": "Use it to run a production-style coding loop next to your repo with fail-closed sandbox and rewindable checkpoints.",
-      "returning": false
-    },
-    {
-      "id": "basically-ai-harness-2026-10-20",
-      "title": "basically-ai-harness",
-      "authors": "TejasQ",
-      "source": "GitHub",
-      "url": "https://github.com/TejasQ/basically-ai-harness",
-      "type": "repo",
-      "dateAdded": "2026-10-20",
-      "summary": "Minimal TypeScript agent harness built branch-by-branch for a harness-engineering talk, covering eval versus agent loops.",
-      "tags": [
-        "typescript",
-        "harness",
-        "educational",
-        "from-scratch"
-      ],
-      "usecase": "Use it to clone and step through a from-scratch harness so you can fork the control flow patterns into your own loop.",
-      "returning": false
-    },
-    {
-      "id": "agent-sdk-go-2026-10-20",
-      "title": "agent-sdk-go",
-      "authors": "agenticenv",
-      "source": "GitHub",
-      "url": "https://github.com/agenticenv/agent-sdk-go",
-      "type": "repo",
-      "dateAdded": "2026-10-20",
-      "summary": "Durable execution framework for Go AI agents that keeps state, tool calls and loops resilient across crashes via durable-go or Temporal.",
-      "tags": [
-        "go",
-        "durable",
-        "sdk",
-        "temporal"
-      ],
-      "usecase": "Use it to write crash-resilient Go agents that resume mid-tool-call without rebuilding session context.",
-      "returning": false
-    },
-    {
-      "id": "eval-harness-nano-step-2026-10-20",
-      "title": "eval-harness (nano-step)",
-      "authors": "nano-step",
-      "source": "GitHub",
-      "url": "https://github.com/nano-step/eval-harness",
-      "type": "harness",
-      "dateAdded": "2026-10-20",
-      "summary": "Typed evaluation for skills and agents with capability, regression and product checks plus provider-neutral evidence grading.",
-      "tags": [
-        "eval",
-        "typed",
-        "ci",
-        "skills"
-      ],
-      "usecase": "Use it to grade OpenCode skills or external runner evidence in CI without collapsing results into a single score.",
-      "returning": false
-    },
-    {
-      "id": "open-multi-agent-core-examples-2026-10-20",
-      "title": "Open Multi-Agent core examples",
-      "authors": "open-multi-agent",
-      "source": "GitHub",
-      "url": "https://github.com/open-multi-agent/open-multi-agent/tree/main/packages/core/examples",
-      "type": "repo",
-      "dateAdded": "2026-10-20",
-      "summary": "Runnable starter teams, PR-review and security agents that demonstrate OMA scheduler, checkpoints and offline dashboard.",
-      "tags": [
-        "examples",
-        "typescript",
-        "multi-agent",
-        "scaffold"
-      ],
-      "usecase": "Use it to scaffold a no-key local demo then swap in your providers for production multi-agent pipelines.",
-      "returning": false
-    },
-    {
-      "id": "what-we-ve-learned-3-years-into-harness-engineering-2026-10-20",
-      "title": "What we’ve learned 3 years into Harness Engineering",
-      "authors": "Bassim Eledath",
-      "source": "Medium / Asurion",
-      "url": "https://medium.com/asurion-product-development/what-weve-learned-3-years-into-harness-engineering-1e8e01943661",
-      "type": "article",
-      "dateAdded": "2026-10-20",
-      "summary": "Asurion traces three years of agentic frameworks into AURA, a single contributor-plugin harness now powering chat and voice. The piece argues the next step is turning the harness into an event-driven agent runtime plus a platform so product teams can keep agents healthy without touching framework code.",
-      "tags": [
-        "harness-engineering",
-        "aura",
-        "enterprise",
-        "essay"
-      ]
-    },
-    {
-      "id": "cloudflare-just-made-ai-agent-sandboxes-6-faster-2026-10-20",
-      "title": "Cloudflare Just Made AI Agent Sandboxes 6× Faster",
-      "authors": "Tech Scoop",
-      "source": "Substack",
-      "url": "https://techscoop.substack.com/p/cloudflare-just-made-ai-agent-sandboxes",
-      "type": "article",
-      "dateAdded": "2026-10-20",
-      "summary": "Cloudflare’s new Containers architecture with durable_object scheduling, filesystem snapshots and Sandbox SDK 1.0 drops median agent sandbox startup from roughly 4 s to 648 ms. Developers now control image, compute, network and snapshot lifecycle directly from Durable Object code.",
-      "tags": [
-        "cloudflare",
-        "sandbox",
-        "containers",
-        "release"
-      ]
-    },
-    {
-      "id": "harness2-2026-10-19",
-      "title": "Harness2",
-      "authors": "Google Research",
-      "source": "GitHub",
-      "url": "https://github.com/google-research/harness2",
-      "type": "harness",
-      "dateAdded": "2026-10-19",
-      "summary": "Research framework for recursive agent harnessing that edits prompts, memory, skills, tools, and subagents via Propose-Probe-Compose while keeping model weights fixed.",
-      "tags": [
-        "harness-engineering",
-        "recursion",
-        "eval",
-        "research"
-      ],
-      "usecase": "Use it to run open-world harness optimization loops on JobBench, LAB, or WorkBuddy and accumulate an improvement library across tasks.",
-      "returning": false
-    },
-    {
-      "id": "firecode-2026-10-19",
-      "title": "firecode",
-      "authors": "deadtrickster",
-      "source": "GitHub",
-      "url": "https://github.com/deadtrickster/firecode",
-      "type": "tool",
-      "dateAdded": "2026-10-19",
-      "summary": "Firecracker and libvirt sandboxes for coding agents with layered rootfs, 60ms checkpoint restores, a verify gate, and live run interaction.",
-      "tags": [
-        "firecracker",
-        "checkpoint",
-        "verify",
-        "cli"
-      ],
-      "usecase": "Use it to run an agent with root inside a microVM, copy work out only after a host-side verify script passes.",
-      "returning": false
-    },
-    {
-      "id": "nemo-fabric-2026-10-19",
-      "title": "NeMo Fabric",
-      "authors": "NVIDIA",
-      "source": "GitHub",
-      "url": "https://github.com/NVIDIA/NeMo-Fabric",
-      "type": "harness",
-      "dateAdded": "2026-10-19",
-      "summary": "Execution layer that gives apps and eval systems a consistent interface to compose, validate, and switch agent harnesses with normalized telemetry.",
-      "tags": [
-        "fabric",
-        "adapters",
-        "eval",
-        "nvidia"
-      ],
-      "usecase": "Use it to run the same consumer config against Claude Code, deepagents, OpenHands, or Pi adapters without rewriting integrations.",
-      "returning": false
-    },
-    {
-      "id": "agent-memory-control-plane-2026-10-19",
-      "title": "Agent Memory Control Plane",
-      "authors": "AlekseiUL",
-      "source": "GitHub",
-      "url": "https://github.com/AlekseiUL/agent-memory-control-plane",
-      "type": "harness",
-      "dateAdded": "2026-10-19",
-      "summary": "Local-first governance layer for agent memory with deterministic routing, ownership, review gates, scope-aware retrieval, and auditable receipts.",
-      "tags": [
-        "memory",
-        "governance",
-        "mcp",
-        "local-first"
-      ],
-      "usecase": "Use it to keep multi-agent memory from leaking preferences or silently overriding facts via SQLite and MCP tools.",
       "returning": false
     }
   ]
