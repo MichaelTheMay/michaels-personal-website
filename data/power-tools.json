@@ -1,7 +1,260 @@
 {
-  "lastUpdated": "2026-12-26",
-  "count": 836,
+  "lastUpdated": "2026-12-27",
+  "count": 844,
   "tools": [
+    {
+      "slug": "agent-safehouse",
+      "title": "Agent Safehouse",
+      "authors": "eugene1g",
+      "source": "GitHub",
+      "url": "https://github.com/eugene1g/agent-safehouse",
+      "type": "tool",
+      "summary": "macOS sandbox-exec wrapper with deny-first composable profiles so coding agents only see the paths and integrations they need.",
+      "usecase": "Use it to wrap any local agent CLI under Seatbelt policies with workdir-scoped grants and machine-local override profiles.",
+      "tags": [
+        "macos",
+        "sandbox",
+        "policy",
+        "cli"
+      ],
+      "firstSeen": "2026-09-23",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-browser",
+      "title": "agent-browser",
+      "authors": "vercel-labs",
+      "source": "GitHub",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "type": "tool",
+      "summary": "Native browser automation CLI for AI agents with accessibility snapshots, semantic locators, screenshots, and batch execution.",
+      "usecase": "Use it to give a coding or research agent a headless browser tool that returns structured accessibility trees instead of raw pixels.",
+      "tags": [
+        "browser",
+        "rust",
+        "infra"
+      ],
+      "firstSeen": "2026-09-15",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentic-stack",
+      "title": "agentic-stack",
+      "authors": "codejunkie99",
+      "source": "GitHub",
+      "url": "https://github.com/codejunkie99/agentic-stack",
+      "type": "repo",
+      "summary": "Portable memory, skills, protocols, and dashboard layer that keeps state coherent across multiple coding-agent harnesses.",
+      "usecase": "Use it to share skills and session memory when you bounce the same project between different terminal agents.",
+      "tags": [
+        "memory",
+        "skills",
+        "portable",
+        "multi-harness"
+      ],
+      "firstSeen": "2026-09-13",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "capsule",
+      "title": "Capsule",
+      "authors": "capsulerun",
+      "source": "GitHub",
+      "url": "https://github.com/capsulerun/capsule",
+      "type": "repo",
+      "summary": "Durable agent task runtime that executes work inside isolated WebAssembly sandboxes with retries and lifecycle tracking.",
+      "usecase": "Use it to run untrusted agent-written programs in WASM with resource limits instead of spinning a full container or VM.",
+      "tags": [
+        "wasm",
+        "sandbox",
+        "runtime",
+        "tasks"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "context-mode",
+      "title": "context-mode",
+      "authors": "context-mode",
+      "source": "GitHub",
+      "url": "https://github.com/context-mode/context-mode",
+      "type": "tool",
+      "summary": "Context-window optimization layer that sandboxes tool output before the model sees it and persists session memory across many agent platforms via MCP.",
+      "usecase": "Use it to progressive-disclose tool results and keep long sessions coherent without stuffing full blobs into every turn.",
+      "tags": [
+        "context",
+        "mcp",
+        "memory",
+        "sandbox"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "eryx",
+      "title": "Eryx",
+      "authors": "Eryx",
+      "source": "GitHub",
+      "url": "https://github.com/eryx-ai/eryx",
+      "type": "repo",
+      "summary": "Rust library that runs real CPython 3.14 inside Wasmtime with fuel metering and host-policed sockets for agent loops.",
+      "usecase": "Use it to execute agent-generated Python with CPU/memory limits and no default filesystem or network access.",
+      "tags": [
+        "python",
+        "wasm",
+        "wasmtime",
+        "rust"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "gondolin",
+      "title": "Gondolin",
+      "authors": "earendil-works",
+      "source": "GitHub",
+      "url": "https://github.com/earendil-works/gondolin",
+      "type": "repo",
+      "summary": "Local Linux microVM agent sandbox with a TypeScript control plane, programmable HTTP/TLS egress hooks, and secret injection that never enters the guest.",
+      "usecase": "Use it to exec agent shell and network calls inside libkrun or QEMU VMs while host-side hooks allowlist destinations and substitute tokens.",
+      "tags": [
+        "microvm",
+        "sandbox",
+        "typescript",
+        "control-plane"
+      ],
+      "firstSeen": "2026-10-09",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "guest-sandbox",
+      "title": "guest-sandbox",
+      "authors": "vercel-labs",
+      "source": "GitHub",
+      "url": "https://github.com/vercel-labs/guest-sandbox",
+      "type": "repo",
+      "summary": "Rust substrate for production-shaped local Linux microVMs with a Vercel Sandbox-compatible API and host-side credential binding.",
+      "usecase": "Use it to run coding agents in local microVMs where API keys stay on the host egress proxy and never enter guest memory.",
+      "tags": [
+        "microvm",
+        "rust",
+        "credentials",
+        "vercel",
+        "local"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "libresbx",
+      "title": "LibreSBX",
+      "authors": "LibreSBX",
+      "source": "GitHub",
+      "url": "https://github.com/libresbx/libresbx",
+      "type": "tool",
+      "summary": "Runs popular coding agents in persistent local Microsandbox microVMs with private Git copies and guest commits fetched as remote-tracking branches for review.",
+      "usecase": "Use it to keep agent worktrees isolated in microVMs while you review and merge only the commits you pull back as tracking branches.",
+      "tags": [
+        "microvm",
+        "git",
+        "coding-agent",
+        "review"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "mantrap",
+      "title": "mantrap",
+      "authors": "mantrap-dev",
+      "source": "GitHub",
+      "url": "https://github.com/mantrap-dev/mantrap",
+      "type": "tool",
+      "summary": "Local-first Linux CLI that runs untrusted agent commands in deny-by-default bubblewrap with path allowlists, cleared env, approvals, and tamper-evident audit logs.",
+      "usecase": "Use it to wrap shell tool calls from any harness so only listed paths are visible and the run aborts if the sandbox cannot be enforced.",
+      "tags": [
+        "linux",
+        "bubblewrap",
+        "cli",
+        "audit",
+        "deny-default"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "wassette",
+      "title": "Wassette",
+      "authors": "Wassette",
+      "source": "GitHub",
+      "url": "https://github.com/microsoft/wassette",
+      "type": "tool",
+      "summary": "Security-oriented runtime that serves WebAssembly components as MCP tools with browser-grade isolation.",
+      "usecase": "Use it to expose untrusted tool implementations to agents as MCP servers without giving them a full OS sandbox.",
+      "tags": [
+        "wasm",
+        "mcp",
+        "tools",
+        "isolation"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "yolo-cage",
+      "title": "yolo-cage",
+      "authors": "yolo-cage",
+      "source": "GitHub",
+      "url": "https://github.com/yolo-cage/yolo-cage",
+      "type": "tool",
+      "summary": "VM-based sandbox for AI coding agents that blocks secret exfiltration and stops agents from merging their own PRs.",
+      "usecase": "Use it to run high-autonomy coding agents where git writeback and outbound secrets are policy-gated at the VM boundary.",
+      "tags": [
+        "vm",
+        "sandbox",
+        "git",
+        "exfiltration"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-sandbox.md",
       "title": "agent-sandbox CRD path notes",
@@ -11076,27 +11329,6 @@
       ]
     },
     {
-      "slug": "gondolin",
-      "title": "Gondolin",
-      "authors": "earendil-works",
-      "source": "GitHub",
-      "url": "https://github.com/earendil-works/gondolin",
-      "type": "repo",
-      "summary": "Local Linux micro-VMs with a TypeScript control plane for programmable network, filesystem, and secret injection policies.",
-      "usecase": "Use it to wrap agent tool calls in disposable QEMU or krun VMs while keeping credentials and egress on the host.",
-      "tags": [
-        "microvm",
-        "sandbox",
-        "typescript",
-        "control-plane"
-      ],
-      "firstSeen": "2026-10-09",
-      "lastSeen": "2026-10-09",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "prime-sandboxes-microvms-agentic-rl",
       "title": "Prime Sandboxes",
       "authors": "Prime Intellect",
@@ -12616,27 +12848,6 @@
       ]
     },
     {
-      "slug": "agent-safehouse",
-      "title": "Agent Safehouse",
-      "authors": "eugene1g",
-      "source": "GitHub",
-      "url": "https://github.com/eugene1g/agent-safehouse",
-      "type": "tool",
-      "summary": "macOS sandbox-exec wrapper that applies deny-first composable profiles so coding agents can only touch the files and tools they need.",
-      "usecase": "Use it to wrap any local agent CLI so it cannot read SSH keys or shell configs while still working in the project directory.",
-      "tags": [
-        "macos",
-        "sandbox",
-        "policy",
-        "cli"
-      ],
-      "firstSeen": "2026-09-23",
-      "lastSeen": "2026-09-23",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "agentharness",
       "title": "AgentHarness",
       "authors": "alexzhu0",
@@ -13917,26 +14128,6 @@
       ]
     },
     {
-      "slug": "agent-browser",
-      "title": "agent-browser",
-      "authors": "vercel-labs",
-      "source": "GitHub",
-      "url": "https://github.com/vercel-labs/agent-browser",
-      "type": "tool",
-      "summary": "Rust agent browser infrastructure aimed at fast, scriptable browser control for agent loops.",
-      "usecase": "Use it to give coding or research agents a low-latency browser surface without a full desktop stack.",
-      "tags": [
-        "browser",
-        "rust",
-        "infra"
-      ],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "aichat",
       "title": "aichat",
       "authors": "sigoden",
@@ -14467,27 +14658,6 @@
         "layers",
         "skills",
         "hooks"
-      ],
-      "firstSeen": "2026-09-13",
-      "lastSeen": "2026-09-13",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agentic-stack",
-      "title": "agentic-stack",
-      "authors": "codejunkie99",
-      "source": "GitHub",
-      "url": "https://github.com/codejunkie99/agentic-stack",
-      "type": "repo",
-      "summary": "Portable .agent/ folder carrying memory, skills, and protocols that plugs into many coding harnesses so knowledge survives tool switches.",
-      "usecase": "Use it to drop one brain into a project and keep the same skills and memory when moving between Claude Code, Cursor, OpenCode, Hermes, or a DIY Python loop.",
-      "tags": [
-        "memory",
-        "skills",
-        "portable",
-        "multi-harness"
       ],
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-09-13",
