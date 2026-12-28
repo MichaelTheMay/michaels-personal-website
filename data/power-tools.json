@@ -1,7 +1,217 @@
 {
-  "lastUpdated": "2026-12-27",
-  "count": 844,
+  "lastUpdated": "2026-12-28",
+  "count": 853,
   "tools": [
+    {
+      "slug": "aegis",
+      "title": "Aegis Control Plane",
+      "authors": "agentlifylabs",
+      "source": "GitHub",
+      "url": "https://github.com/agentlifylabs/Aegis",
+      "type": "harness",
+      "summary": "Open-source control plane that enforces least-privilege capabilities, hash-chained audit, and deterministic replay between agents and the world.",
+      "usecase": "Use it to sit between any framework and tools so undeclared calls, budget overruns, and tainted high-risk actions are denied or paused.",
+      "tags": [
+        "control-plane",
+        "audit",
+        "replay",
+        "policy"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness",
+      "title": "agent-harness (PLEE93)",
+      "authors": "PLEE93",
+      "source": "GitHub",
+      "url": "https://github.com/PLEE93/agent-harness",
+      "type": "harness",
+      "summary": "Portable state-machine harness that turns goals into durable phase ledgers with handoffs and verdicts across terminal agents.",
+      "usecase": "Use it to commit structured plans, execute phase-by-phase with Claude or Codex adapters, and resume after context resets.",
+      "tags": [
+        "state-machine",
+        "durable",
+        "phases",
+        "cli"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "bead",
+      "title": "bead",
+      "authors": "bead.run",
+      "source": "bead.run",
+      "url": "https://bead.run/",
+      "type": "tool",
+      "summary": "Cloud Linux microVM computers for agents with E2B-compatible API, fork, pause/resume of memory and processes, and nested KVM.",
+      "usecase": "Use it to give coding agents disposable full machines you can fork mid-run or pause to storage-only billing while keeping state.",
+      "tags": [
+        "microvm",
+        "e2b-compatible",
+        "fork",
+        "pause"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "ecosystem.md",
+      "title": "jmagly agentic-sandbox ecosystem notes",
+      "authors": "jmagly",
+      "source": "GitHub",
+      "url": "https://github.com/jmagly/agentic-sandbox/blob/main/docs/ECOSYSTEM.md",
+      "type": "repo",
+      "summary": "Docs catalog linking the KVM runtime to AIWG agents, skills, and mission dispatch for full self-hosted SDLC loops.",
+      "usecase": "Use it to wire persistent VM agents into broader workflow scaffolding without a hosted control plane.",
+      "tags": [
+        "docs",
+        "ecosystem",
+        "aiwg",
+        "self-hosted"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "little-coder",
+      "title": "little-coder",
+      "authors": "itayinbarr",
+      "source": "GitHub",
+      "url": "https://github.com/itayinbarr/little-coder",
+      "type": "harness",
+      "summary": "Coding-agent harness tuned for smaller and local LLMs with write-vs-edit invariants, evidence tools, and quality monitors.",
+      "usecase": "Use it to get reliable coding loops from compact models by injecting skills, capping thinking, and enforcing evidence-aware compaction.",
+      "tags": [
+        "small-models",
+        "local-llm",
+        "evidence",
+        "cli"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "nono",
+      "title": "nono",
+      "authors": "nolabs-ai",
+      "source": "GitHub",
+      "url": "https://github.com/nolabs-ai/nono",
+      "type": "tool",
+      "summary": "Zero-setup kernel-enforced agent runtime security binary that sandboxes tools, credentials, and network per call with profiles and audit.",
+      "usecase": "Use it to wrap any coding agent CLI so each tool call runs under Landlock or Seatbelt with phantom tokens and deny-by-default grants.",
+      "tags": [
+        "landlock",
+        "seatbelt",
+        "agent-sandbox",
+        "zero-trust"
+      ],
+      "firstSeen": "2026-10-14",
+      "lastSeen": "2026-12-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "omega",
+      "title": "Omega",
+      "authors": "Future AGI",
+      "source": "GitHub",
+      "url": "https://github.com/future-agi/omega",
+      "type": "harness",
+      "summary": "TypeScript framework for long-running self-improving agent teams with durable workflows, memory engine, and multi-agent societies.",
+      "usecase": "Use it to run crash-resumable goal-driven crews that wake on webhooks, share budgets, and keep episodic memory without a vector DB.",
+      "tags": [
+        "durable",
+        "multi-agent",
+        "typescript",
+        "memory"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "pctx",
+      "title": "pctx",
+      "authors": "portofcontext",
+      "source": "GitHub",
+      "url": "https://github.com/portofcontext/pctx",
+      "type": "tool",
+      "summary": "Execution layer that aggregates MCP servers and turns tools into Code Mode functions running inside Deno sandboxes.",
+      "usecase": "Use it to let agents write TypeScript that calls many MCP tools in one sandboxed step instead of sequential context-heavy calls.",
+      "tags": [
+        "code-mode",
+        "mcp",
+        "deno",
+        "sandbox"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "rocketride-workshops",
+      "title": "RocketRide workshops",
+      "authors": "rocketride-org",
+      "source": "GitHub",
+      "url": "https://github.com/rocketride-org/rocketride-workshops",
+      "type": "repo",
+      "summary": "Hands-on Jupyter notebooks that boot the RocketRide stack and build deployable agent pipelines and apps.",
+      "usecase": "Use it to go from empty folder to a published agent app or diagram agent in an existing codebase in minutes.",
+      "tags": [
+        "workshops",
+        "pipelines",
+        "deploy",
+        "mcp"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "starnet",
+      "title": "StarNet",
+      "authors": "androoAGI",
+      "source": "GitHub",
+      "url": "https://github.com/androoAGI/starnet",
+      "type": "tool",
+      "summary": "Local-first desktop multi-agent harness rendered as a pixel-art station where rooms and objects enforce capability scopes.",
+      "usecase": "Use it to run a crew of agents with distinct loadouts, handoffs, and schedules while watching live state on one screen.",
+      "tags": [
+        "desktop",
+        "multi-agent",
+        "local-first",
+        "byok"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-safehouse",
       "title": "Agent Safehouse",
@@ -10702,27 +10912,6 @@
         "landlock",
         "unprivileged",
         "linux"
-      ],
-      "firstSeen": "2026-10-14",
-      "lastSeen": "2026-10-14",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "nono",
-      "title": "nono",
-      "authors": "nolabs-ai",
-      "source": "GitHub",
-      "url": "https://github.com/nolabs-ai/nono",
-      "type": "tool",
-      "summary": "Zero-setup, zero-latency kernel sandbox using Landlock and Seatbelt that enforces least privilege without containers or VMs.",
-      "usecase": "Use it to wrap Claude Code, Codex, or Pi with capability packs so filesystem and network access become structurally impossible outside the allowlist.",
-      "tags": [
-        "landlock",
-        "seatbelt",
-        "agent-sandbox",
-        "zero-trust"
       ],
       "firstSeen": "2026-10-14",
       "lastSeen": "2026-10-14",

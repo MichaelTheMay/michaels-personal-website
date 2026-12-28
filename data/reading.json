@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-28",
   "issues": [
+    {
+      "date": "2026-12-28",
+      "title": "Self-hosted sandboxes and Rust harness cores that power users loop themselves",
+      "blurb": "Today's digest favors clone-and-run microVM runtimes, kernel-enforced tool brokers, evidence-backed execution layers, and durable control planes. Power users get isolation and continuity without closed IDEs or household chatbots."
+    },
     {
       "date": "2026-12-27",
       "title": "Credential-outside microVMs and programmable harness control planes",
@@ -290,19 +295,237 @@
       "date": "2026-10-26",
       "title": "MicroVM isolation and harness routers overtake single-agent CLIs",
       "blurb": "Power users are cloning local microVM sandboxes and self-hosted control planes that isolate any coding agent and route tasks across interchangeable harnesses. The through-line is runtime ownership: branchable VMs, unified protocols, and eval gates that sit under the model loop."
-    },
-    {
-      "date": "2026-10-25",
-      "title": "Decentralized swarms meet OS-level sandboxes under the agent loop",
-      "blurb": "Power users get clone-and-run multi-agent coordination that scales without a central boss plus lightweight isolation primitives that keep credentials and host state out of every coding session. The through-line is control planes and sandboxes you wire yourself rather than closed IDEs."
-    },
-    {
-      "date": "2026-10-24",
-      "title": "MicroVM sandboxes meet self-evolving harnesses and external control planes",
-      "blurb": "Power users get clone-and-run isolation layers, observability-driven harness evolution, and policy engines that sit outside the model. The through-line is infrastructure you wire into agent loops yourself rather than another chat IDE."
     }
   ],
   "items": [
+    {
+      "id": "nono-2026-12-28",
+      "title": "nono",
+      "authors": "NoLabs / always-further",
+      "source": "GitHub",
+      "url": "https://github.com/nolabs-ai/nono",
+      "type": "tool",
+      "dateAdded": "2026-12-28",
+      "summary": "Zero-setup kernel-enforced agent runtime security binary that sandboxes tools, credentials, and network per call with profiles and audit.",
+      "tags": [
+        "sandbox",
+        "security",
+        "landlock",
+        "cli"
+      ],
+      "usecase": "Use it to wrap any coding agent CLI so each tool call runs under Landlock or Seatbelt with phantom tokens and deny-by-default grants.",
+      "returning": false
+    },
+    {
+      "id": "starnet-2026-12-28",
+      "title": "StarNet",
+      "authors": "androoAGI",
+      "source": "GitHub",
+      "url": "https://github.com/androoAGI/starnet",
+      "type": "tool",
+      "dateAdded": "2026-12-28",
+      "summary": "Local-first desktop multi-agent harness rendered as a pixel-art station where rooms and objects enforce capability scopes.",
+      "tags": [
+        "desktop",
+        "multi-agent",
+        "local-first",
+        "byok"
+      ],
+      "usecase": "Use it to run a crew of agents with distinct loadouts, handoffs, and schedules while watching live state on one screen.",
+      "returning": false
+    },
+    {
+      "id": "pctx-2026-12-28",
+      "title": "pctx",
+      "authors": "portofcontext",
+      "source": "GitHub",
+      "url": "https://github.com/portofcontext/pctx",
+      "type": "tool",
+      "dateAdded": "2026-12-28",
+      "summary": "Execution layer that aggregates MCP servers and turns tools into Code Mode functions running inside Deno sandboxes.",
+      "tags": [
+        "code-mode",
+        "mcp",
+        "deno",
+        "sandbox"
+      ],
+      "usecase": "Use it to let agents write TypeScript that calls many MCP tools in one sandboxed step instead of sequential context-heavy calls.",
+      "returning": false
+    },
+    {
+      "id": "omega-2026-12-28",
+      "title": "Omega",
+      "authors": "Future AGI",
+      "source": "GitHub",
+      "url": "https://github.com/future-agi/omega",
+      "type": "harness",
+      "dateAdded": "2026-12-28",
+      "summary": "TypeScript framework for long-running self-improving agent teams with durable workflows, memory engine, and multi-agent societies.",
+      "tags": [
+        "durable",
+        "multi-agent",
+        "typescript",
+        "memory"
+      ],
+      "usecase": "Use it to run crash-resumable goal-driven crews that wake on webhooks, share budgets, and keep episodic memory without a vector DB.",
+      "returning": false
+    },
+    {
+      "id": "little-coder-2026-12-28",
+      "title": "little-coder",
+      "authors": "itayinbarr",
+      "source": "GitHub",
+      "url": "https://github.com/itayinbarr/little-coder",
+      "type": "harness",
+      "dateAdded": "2026-12-28",
+      "summary": "Coding-agent harness tuned for smaller and local LLMs with write-vs-edit invariants, evidence tools, and quality monitors.",
+      "tags": [
+        "small-models",
+        "local-llm",
+        "evidence",
+        "cli"
+      ],
+      "usecase": "Use it to get reliable coding loops from compact models by injecting skills, capping thinking, and enforcing evidence-aware compaction.",
+      "returning": false
+    },
+    {
+      "id": "aegis-control-plane-2026-12-28",
+      "title": "Aegis Control Plane",
+      "authors": "agentlifylabs",
+      "source": "GitHub",
+      "url": "https://github.com/agentlifylabs/Aegis",
+      "type": "harness",
+      "dateAdded": "2026-12-28",
+      "summary": "Open-source control plane that enforces least-privilege capabilities, hash-chained audit, and deterministic replay between agents and the world.",
+      "tags": [
+        "control-plane",
+        "audit",
+        "replay",
+        "policy"
+      ],
+      "usecase": "Use it to sit between any framework and tools so undeclared calls, budget overruns, and tainted high-risk actions are denied or paused.",
+      "returning": false
+    },
+    {
+      "id": "agent-harness-plee93-2026-12-28",
+      "title": "agent-harness (PLEE93)",
+      "authors": "PLEE93",
+      "source": "GitHub",
+      "url": "https://github.com/PLEE93/agent-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-28",
+      "summary": "Portable state-machine harness that turns goals into durable phase ledgers with handoffs and verdicts across terminal agents.",
+      "tags": [
+        "state-machine",
+        "durable",
+        "phases",
+        "cli"
+      ],
+      "usecase": "Use it to commit structured plans, execute phase-by-phase with Claude or Codex adapters, and resume after context resets.",
+      "returning": false
+    },
+    {
+      "id": "bead-2026-12-28",
+      "title": "bead",
+      "authors": "bead.run",
+      "source": "bead.run",
+      "url": "https://bead.run/",
+      "type": "tool",
+      "dateAdded": "2026-12-28",
+      "summary": "Cloud Linux microVM computers for agents with E2B-compatible API, fork, pause/resume of memory and processes, and nested KVM.",
+      "tags": [
+        "microvm",
+        "e2b-compatible",
+        "fork",
+        "pause"
+      ],
+      "usecase": "Use it to give coding agents disposable full machines you can fork mid-run or pause to storage-only billing while keeping state.",
+      "returning": false
+    },
+    {
+      "id": "jmagly-agentic-sandbox-ecosystem-notes-2026-12-28",
+      "title": "jmagly agentic-sandbox ecosystem notes",
+      "authors": "jmagly",
+      "source": "GitHub",
+      "url": "https://github.com/jmagly/agentic-sandbox/blob/main/docs/ECOSYSTEM.md",
+      "type": "repo",
+      "dateAdded": "2026-12-28",
+      "summary": "Docs catalog linking the KVM runtime to AIWG agents, skills, and mission dispatch for full self-hosted SDLC loops.",
+      "tags": [
+        "docs",
+        "ecosystem",
+        "aiwg",
+        "self-hosted"
+      ],
+      "usecase": "Use it to wire persistent VM agents into broader workflow scaffolding without a hosted control plane.",
+      "returning": false
+    },
+    {
+      "id": "rocketride-workshops-2026-12-28",
+      "title": "RocketRide workshops",
+      "authors": "rocketride-org",
+      "source": "GitHub",
+      "url": "https://github.com/rocketride-org/rocketride-workshops",
+      "type": "repo",
+      "dateAdded": "2026-12-28",
+      "summary": "Hands-on Jupyter notebooks that boot the RocketRide stack and build deployable agent pipelines and apps.",
+      "tags": [
+        "workshops",
+        "pipelines",
+        "deploy",
+        "mcp"
+      ],
+      "usecase": "Use it to go from empty folder to a published agent app or diagram agent in an existing codebase in minutes.",
+      "returning": false
+    },
+    {
+      "id": "omega-open-source-framework-for-long-running-agent-teams-2026-12-28",
+      "title": "Omega open-source framework for long-running agent teams",
+      "authors": "Future AGI",
+      "source": "Future AGI Substack",
+      "url": "https://futureagi.substack.com/p/introducing-omega-our-open-source",
+      "type": "release",
+      "dateAdded": "2026-12-28",
+      "summary": "Omega ships as an Apache-2.0 TypeScript stack for crash-resumable durable workflows, multi-agent societies, and built-in memory without a vector database. Power users install the CLI, define flows, and run always-on crews that survive restarts and wake on events.",
+      "tags": [
+        "release",
+        "durable",
+        "multi-agent",
+        "typescript"
+      ]
+    },
+    {
+      "id": "jcode-v1-12-0-one-chat-across-phone-and-computer-2026-12-28",
+      "title": "jcode v1.12.0 one chat across phone and computer",
+      "authors": "1jehuang",
+      "source": "GitHub Releases",
+      "url": "https://github.com/1jehuang/jcode/releases",
+      "type": "release",
+      "dateAdded": "2026-12-28",
+      "summary": "The latest jcode release adds cross-device session continuity so a hosted reply can continue on phone when the desktop goes offline, plus live tool tracking and background bash from mobile. It keeps the Rust harness focus on low RAM multi-agent swarms and shared MCP discovery.",
+      "tags": [
+        "release",
+        "rust",
+        "mobile",
+        "harness"
+      ]
+    },
+    {
+      "id": "sandboxes-as-a-core-primitive-for-secure-ai-agents-2026-12-28",
+      "title": "Sandboxes as a core primitive for secure AI agents",
+      "authors": "Infisical",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51087687",
+      "type": "article",
+      "dateAdded": "2026-12-28",
+      "summary": "The post argues that disposable isolated environments are the foundational building block for any serious agent system rather than an optional add-on. It frames sandboxes as the place credentials stay outside and untrusted code can fail safely, matching the power-user focus on wiring isolation into loops.",
+      "tags": [
+        "article",
+        "sandbox",
+        "security",
+        "hn"
+      ]
+    },
     {
       "id": "gondolin-2026-12-27",
       "title": "Gondolin",
@@ -10561,227 +10784,6 @@
         "control-plane"
       ],
       "usecase": "Use it to let any coding agent ship real software inside isolated environments that expose instant preview endpoints.",
-      "returning": false
-    },
-    {
-      "id": "agentplane-2026-10-26",
-      "title": "agentplane",
-      "authors": "hupe1980",
-      "source": "GitHub",
-      "url": "https://github.com/hupe1980/agentplane",
-      "type": "harness",
-      "dateAdded": "2026-10-26",
-      "summary": "Durable, replayable Rust agent runtime whose journal is the single plan of record for every step and decision.",
-      "tags": [
-        "runtime",
-        "journal",
-        "rust",
-        "replay"
-      ],
-      "usecase": "Use it to run agents that can be fully audited, replayed and resumed from a cryptographically consistent log.",
-      "returning": false
-    },
-    {
-      "id": "agent-reliability-2026-10-26",
-      "title": "agent-reliability",
-      "authors": "kladak",
-      "source": "GitHub",
-      "url": "https://github.com/kladak/agent-reliability",
-      "type": "harness",
-      "dateAdded": "2026-10-26",
-      "summary": "Reliability platform with schema-validated tool routing, JSONL traces, deterministic graders and CI regression gates.",
-      "tags": [
-        "eval",
-        "reliability",
-        "traces",
-        "ci"
-      ],
-      "usecase": "Use it to add offline eval reports and fail-the-build gates to any tool-using agent loop.",
-      "returning": false
-    },
-    {
-      "id": "google-just-open-sourced-self-improving-agents-the-harness-beat-the-model-2026-10-26",
-      "title": "Google just open-sourced self-improving agents. The harness beat the model.",
-      "authors": "AJ Awan",
-      "source": "Flowtivity",
-      "url": "https://flowtivity.ai/blog/google-harness2-self-improving-agents/",
-      "type": "article",
-      "dateAdded": "2026-10-26",
-      "summary": "Google Cloud AI Research released Harness2, a framework that lets an agent rewrite its own system prompt, tools, memory and skills while the model stays frozen. One improvement step was enough for GLM-5 under the new harness to outscore a stronger baseline model on WorkBuddy-Bench.",
-      "tags": [
-        "harness",
-        "self-improving",
-        "google",
-        "benchmark"
-      ]
-    },
-    {
-      "id": "harbor-docker-sandboxes-run-safe-reproducible-agent-evals-2026-10-26",
-      "title": "Harbor + Docker Sandboxes: Run Safe, Reproducible Agent Evals",
-      "authors": "Docker",
-      "source": "Docker Blog",
-      "url": "https://www.docker.com/blog/harbor-docker-sandboxes-run-safe-reproducible-agent-evals/",
-      "type": "release",
-      "dateAdded": "2026-10-26",
-      "summary": "Harbor can now execute every evaluation task inside Docker Sandboxes, which are microVM environments with their own kernel. Configurable network policies let setup download dependencies then lock down the agent for fair, reproducible scoring both locally and in the cloud.",
-      "tags": [
-        "eval",
-        "sandbox",
-        "docker",
-        "microvm"
-      ]
-    },
-    {
-      "id": "agentic-harness-architecture-2026-white-paper-2026-10-26",
-      "title": "Agentic Harness Architecture: 2026 White Paper",
-      "authors": "Zach Gardner",
-      "source": "Keyhole Software",
-      "url": "https://keyholesoftware.com/agentic-harness/",
-      "type": "article",
-      "dateAdded": "2026-10-26",
-      "summary": "The paper maps the six core components of an agentic harness and shows measured score and cost swings when only the harness changes. It closes with vendor comparisons and a concrete reference design aimed at data-engineering workloads.",
-      "tags": [
-        "architecture",
-        "survey",
-        "harness",
-        "whitepaper"
-      ]
-    },
-    {
-      "id": "agensh-2026-10-25",
-      "title": "Agensh",
-      "authors": "Microsoft Research (Zhihao Zhan et al.)",
-      "source": "GitHub",
-      "url": "https://github.com/microsoft/Agensh",
-      "type": "harness",
-      "dateAdded": "2026-10-25",
-      "summary": "Self-organized multi-agent harness that scales to 1024 agents with async task claiming, shared workspace, and no central orchestrator.",
-      "tags": [
-        "multi-agent",
-        "decentralized",
-        "research-origin"
-      ],
-      "usecase": "Use it to spin up large peer teams that rebuild reference programs from observations on ProgramBench-style tasks.",
-      "returning": false
-    },
-    {
-      "id": "anthropic-open-sources-sandbox-runtime-for-container-free-agent-isolation-2026-10-25",
-      "title": "Anthropic open-sources sandbox-runtime for container-free agent isolation",
-      "authors": "Anthropic / Emergent",
-      "source": "emergent.sh",
-      "url": "https://emergent.sh/news/anthropic-launches-sandbox-runtime-ai-agent",
-      "type": "release",
-      "dateAdded": "2026-10-25",
-      "summary": "srt ships as an OS-level tool using Seatbelt on macOS and bubblewrap on Linux plus network proxies. It powers Claude Code security and is now available for any agent or MCP server that needs filesystem and egress restrictions without containers.",
-      "tags": [
-        "sandbox",
-        "release",
-        "security"
-      ]
-    },
-    {
-      "id": "ai-agent-sandboxes-compared-eight-options-platform-teams-are-evaluating-this-qua-2026-10-25",
-      "title": "AI Agent Sandboxes Compared: eight options platform teams are evaluating this quarter",
-      "authors": "InfraZen Engineering",
-      "source": "infrazen.io",
-      "url": "https://infrazen.io/blog/ai-agent-sandboxes-compared-2026",
-      "type": "article",
-      "dateAdded": "2026-10-25",
-      "summary": "The piece ranks gVisor, Kata, Firecracker and policy sandboxes by isolation boundary, maturity and the ten controls that actually stop recent agent escapes. It argues most published failures were control gaps rather than kernel escapes and maps each option to laptop versus cluster use.",
-      "tags": [
-        "comparison",
-        "sandbox",
-        "engineering"
-      ]
-    },
-    {
-      "id": "devops-agent-harness-2026-10-24",
-      "title": "DevOps Agent Harness",
-      "authors": "stwins60",
-      "source": "GitHub",
-      "url": "https://github.com/stwins60/devops-agent-harness",
-      "type": "harness",
-      "dateAdded": "2026-10-24",
-      "summary": "Model-agnostic harness that turns any coding agent into a governed DevOps engineer with policy, approvals, audit, secret redaction and rollback enforced outside the LLM.",
-      "tags": [
-        "devops",
-        "policy",
-        "mcp",
-        "approvals"
-      ],
-      "usecase": "Use it to drive Jira-to-PR incident response or Kubernetes diagnosis while every tool call hits an external policy engine.",
-      "returning": false
-    },
-    {
-      "id": "sidekernel-2026-10-24",
-      "title": "SideKernel",
-      "authors": "minoansecurity",
-      "source": "GitHub",
-      "url": "https://github.com/minoansecurity/sidekernel",
-      "type": "tool",
-      "dateAdded": "2026-10-24",
-      "summary": "Zero-dependency macOS microVM sandbox using only Apple frameworks and a Rust guest agent for Claude and other coding agents.",
-      "tags": [
-        "macos",
-        "microvm",
-        "sandbox",
-        "rust"
-      ],
-      "usecase": "Use it to launch an ephemeral Linux microVM from the current directory with sclaude or scodex wrappers.",
-      "returning": false
-    },
-    {
-      "id": "awesome-harness-engineering-2026-10-24",
-      "title": "Awesome Harness Engineering",
-      "authors": "ai-boost",
-      "source": "GitHub",
-      "url": "https://github.com/ai-boost/awesome-harness-engineering",
-      "type": "repo",
-      "dateAdded": "2026-10-24",
-      "summary": "Curated map of harness engineering primitives covering context, tools, memory, sandboxes, permissions, evals and observability.",
-      "tags": [
-        "awesome-list",
-        "context",
-        "memory",
-        "sandbox"
-      ],
-      "usecase": "Use it to map the five harness primitives and find the matching open-source module for each.",
-      "returning": false
-    },
-    {
-      "id": "multiharness-2026-10-24",
-      "title": "Multiharness",
-      "authors": "eror-0",
-      "source": "GitHub / DEV",
-      "url": "https://dev.to/eror-0/multiharness-orchestrating-autonomous-multi-agent-workflows-across-open-source-coding-harnesses-3b40",
-      "type": "harness",
-      "dateAdded": "2026-10-24",
-      "summary": "Go multi-agent orchestrator that delegates planner, implementer and reviewer roles across open coding harnesses with iterative review loops.",
-      "tags": [
-        "multi-agent",
-        "orchestration",
-        "go",
-        "coding"
-      ],
-      "usecase": "Use it to run a Codex planner plus OpenCode executor team on one folder with configurable reasoning levels.",
-      "returning": false
-    },
-    {
-      "id": "agent-hq-primitives-open-ecosystem-view-2026-10-24",
-      "title": "Agent HQ primitives (open ecosystem view)",
-      "authors": "GitHub",
-      "source": "GitHub Blog",
-      "url": "https://github.blog/news-insights/company-news/welcome-home-agents/",
-      "type": "tool",
-      "dateAdded": "2026-10-24",
-      "summary": "Mission-control style orchestration surface that unifies assignment, steering and tracking of multiple coding agents across GitHub, VS Code, mobile and CLI.",
-      "tags": [
-        "orchestration",
-        "mission-control",
-        "multi-agent",
-        "platform"
-      ],
-      "usecase": "Use it to study how a single control plane can route work to heterogeneous agents while keeping enterprise review and metrics.",
       "returning": false
     }
   ]
