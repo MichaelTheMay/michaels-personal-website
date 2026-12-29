@@ -1,7 +1,153 @@
 {
-  "lastUpdated": "2026-12-28",
-  "count": 853,
+  "lastUpdated": "2026-12-29",
+  "count": 856,
   "tools": [
+    {
+      "slug": "vostride",
+      "title": "Agent QA",
+      "authors": "Vostride",
+      "source": "GitHub",
+      "url": "https://github.com/vostride/vostride",
+      "type": "tool",
+      "summary": "Self-improving TypeScript QA harness with natural-language web and mobile tests, memory, and MCP access.",
+      "usecase": "Use it to describe user journeys in plain language and let the harness heal selectors while storing evidence.",
+      "tags": [
+        "qa",
+        "memory",
+        "mcp",
+        "web-mobile"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "ecc",
+      "title": "ECC",
+      "authors": "affaan-m",
+      "source": "GitHub",
+      "url": "https://github.com/affaan-m/ECC",
+      "type": "harness",
+      "summary": "Cross-harness skills, instincts, memory, and security pack that installs into many coding agent CLIs.",
+      "usecase": "Use it to drop research-first skills, hooks, and AgentShield scanning onto Claude, Codex, or Pi.",
+      "tags": [
+        "skills",
+        "cross-harness",
+        "os"
+      ],
+      "firstSeen": "2026-10-03",
+      "lastSeen": "2026-12-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "omnara",
+      "title": "omnara",
+      "authors": "omnara-ai",
+      "source": "GitHub",
+      "url": "https://github.com/omnara-ai/omnara",
+      "type": "harness",
+      "summary": "Open-source managed-agent control plane: durable loops, secrets, permissions, and machines via outbound daemon.",
+      "usecase": "Use it to self-host a Claude Managed Agents style API that runs any model on your laptops or sandboxes.",
+      "tags": [
+        "managed",
+        "durable",
+        "profiles",
+        "multi-machine"
+      ],
+      "firstSeen": "2026-09-10",
+      "lastSeen": "2026-12-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "sandcastle",
+      "title": "Sandcastle",
+      "authors": "mattpocock",
+      "source": "GitHub",
+      "url": "https://github.com/mattpocock/sandcastle",
+      "type": "harness",
+      "summary": "TypeScript library that orchestrates coding agents inside isolated sandboxes and merges commits back.",
+      "usecase": "Use it to call sandcastle.run() so agent work lands as reviewable commits in your repo automatically.",
+      "tags": [
+        "harness",
+        "orchestration",
+        "typescript",
+        "sandbox"
+      ],
+      "firstSeen": "2026-10-17",
+      "lastSeen": "2026-12-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "sandvault",
+      "title": "Sandvault",
+      "authors": "webcoyote",
+      "source": "GitHub",
+      "url": "https://github.com/webcoyote/sandvault",
+      "type": "tool",
+      "summary": "Native macOS sandbox via dedicated user account and sandbox-exec for common coding agents.",
+      "usecase": "Use it to run Claude, Codex, Pi, or Freehand without VMs while keeping host keys and files out of reach.",
+      "tags": [
+        "macos",
+        "sandbox-exec",
+        "local",
+        "cli"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "superserve",
+      "title": "Superserve",
+      "authors": "superserve-ai",
+      "source": "GitHub",
+      "url": "https://github.com/superserve-ai/superserve",
+      "type": "harness",
+      "summary": "Firecracker microVM infrastructure for long-running agents with snapshot, fork, and credentials broker.",
+      "usecase": "Use it to keep coding agents alive for days with pause, resume, and egress-locked keys outside the guest.",
+      "tags": [
+        "firecracker",
+        "sandbox",
+        "sdk",
+        "persistent"
+      ],
+      "firstSeen": "2026-10-13",
+      "lastSeen": "2026-12-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-harness",
+      "title": "viamin agent-harness",
+      "authors": "viamin",
+      "source": "GitHub",
+      "url": "https://github.com/viamin/agent-harness",
+      "type": "harness",
+      "summary": "Actively released agent harness with sandbox-aware OpenCode support and unattended execution fixes.",
+      "usecase": "Use it as a thin orchestration layer that honors external sandboxes for unattended coding runs.",
+      "tags": [
+        "harness",
+        "opencode",
+        "sandbox",
+        "release"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "aegis",
       "title": "Aegis Control Plane",
@@ -10545,27 +10691,6 @@
       ]
     },
     {
-      "slug": "sandcastle",
-      "title": "Sandcastle",
-      "authors": "mattpocock",
-      "source": "GitHub",
-      "url": "https://github.com/mattpocock/sandcastle",
-      "type": "harness",
-      "summary": "TypeScript library that orchestrates coding agents inside isolated sandboxes with configurable branch strategies and merge-back.",
-      "usecase": "Use it to parallelize multiple AFK agents across Docker/Podman/Vercel sandboxes and automatically fold their commits.",
-      "tags": [
-        "harness",
-        "orchestration",
-        "typescript",
-        "sandbox"
-      ],
-      "firstSeen": "2026-10-17",
-      "lastSeen": "2026-10-17",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "space",
       "title": "SPACE",
       "authors": "Perplexity AI",
@@ -11035,27 +11160,6 @@
         "spec-driven",
         "telemetry",
         "python"
-      ],
-      "firstSeen": "2026-10-13",
-      "lastSeen": "2026-10-13",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "superserve",
-      "title": "Superserve",
-      "authors": "superserve-ai",
-      "source": "GitHub",
-      "url": "https://github.com/superserve-ai/superserve",
-      "type": "harness",
-      "summary": "Firecracker microVM infrastructure with long-running sessions, COW forks, credential broker, and TypeScript/Python SDKs.",
-      "usecase": "Use it to give autonomous agents persistent isolated VMs that snapshot and fork without 24-hour kill limits.",
-      "tags": [
-        "firecracker",
-        "sandbox",
-        "sdk",
-        "persistent"
       ],
       "firstSeen": "2026-10-13",
       "lastSeen": "2026-10-13",
@@ -11972,26 +12076,6 @@
         "firewall",
         "sandbox",
         "policy"
-      ],
-      "firstSeen": "2026-10-03",
-      "lastSeen": "2026-10-03",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "ecc",
-      "title": "ECC",
-      "authors": "affaan-m",
-      "source": "GitHub",
-      "url": "https://github.com/affaan-m/ECC",
-      "type": "harness",
-      "summary": "Cross-harness operating system of skills, rules, hooks, and MCP conventions that works across multiple coding agents.",
-      "usecase": "Use it to install a shared skill pack and control pane so Claude Code, Codex, and others share the same workflows.",
-      "tags": [
-        "skills",
-        "cross-harness",
-        "os"
       ],
       "firstSeen": "2026-10-03",
       "lastSeen": "2026-10-03",
@@ -15894,27 +15978,6 @@
         "workflows",
         "mcp",
         "agents"
-      ],
-      "firstSeen": "2026-09-10",
-      "lastSeen": "2026-09-10",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "omnara",
-      "title": "omnara",
-      "authors": "omnara-ai",
-      "source": "GitHub",
-      "url": "https://github.com/omnara-ai/omnara",
-      "type": "harness",
-      "summary": "Open-source managed-agent platform that handles durable execution and state while you choose models, tools, machines and interaction surfaces.",
-      "usecase": "Use it to launch profile-defined coding agents on Blaxel, Daytona or your own VMs with crash recovery and multi-machine attachment.",
-      "tags": [
-        "managed",
-        "durable",
-        "profiles",
-        "multi-machine"
       ],
       "firstSeen": "2026-09-10",
       "lastSeen": "2026-09-10",

@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "issues": [
+    {
+      "date": "2026-12-29",
+      "title": "Thin harnesses meet dense microVM substrates",
+      "blurb": "Today's picks cluster around two power-user moves: strip preset scaffolding so frontier models own the loop, and wire clone-and-run isolation (Firecracker, KVM, native OS) under the agent so long sessions fork, pause, and stay auditable without a hosted control plane."
+    },
     {
       "date": "2026-12-28",
       "title": "Self-hosted sandboxes and Rust harness cores that power users loop themselves",
@@ -290,14 +295,135 @@
       "date": "2026-10-27",
       "title": "Cloneable harnesses, WASM sandboxes and control planes that own the agent loop",
       "blurb": "Power users get self-hostable runtimes, millisecond sandboxes and policy layers they can wire into any coding agent. The through-line is infrastructure you actually clone, run and extend instead of closed IDE chatbots."
-    },
-    {
-      "date": "2026-10-26",
-      "title": "MicroVM isolation and harness routers overtake single-agent CLIs",
-      "blurb": "Power users are cloning local microVM sandboxes and self-hosted control planes that isolate any coding agent and route tasks across interchangeable harnesses. The through-line is runtime ownership: branchable VMs, unified protocols, and eval gates that sit under the model loop."
     }
   ],
   "items": [
+    {
+      "id": "agent-qa-2026-12-29",
+      "title": "Agent QA",
+      "authors": "Vostride",
+      "source": "GitHub",
+      "url": "https://github.com/vostride/vostride",
+      "type": "tool",
+      "dateAdded": "2026-12-29",
+      "summary": "Self-improving TypeScript QA harness with natural-language web and mobile tests, memory, and MCP access.",
+      "tags": [
+        "qa",
+        "memory",
+        "mcp",
+        "web-mobile"
+      ],
+      "usecase": "Use it to describe user journeys in plain language and let the harness heal selectors while storing evidence.",
+      "returning": false
+    },
+    {
+      "id": "omnara-2026-12-29",
+      "title": "Omnara",
+      "authors": "omnara-ai",
+      "source": "GitHub",
+      "url": "https://github.com/omnara-ai/omnara",
+      "type": "harness",
+      "dateAdded": "2026-12-29",
+      "summary": "Open-source managed-agent control plane: durable loops, secrets, permissions, and machines via outbound daemon.",
+      "tags": [
+        "control-plane",
+        "durable",
+        "self-hosted",
+        "daemon"
+      ],
+      "usecase": "Use it to self-host a Claude Managed Agents style API that runs any model on your laptops or sandboxes.",
+      "returning": false
+    },
+    {
+      "id": "superserve-2026-12-29",
+      "title": "Superserve",
+      "authors": "superserve-ai",
+      "source": "GitHub",
+      "url": "https://github.com/superserve-ai/superserve",
+      "type": "repo",
+      "dateAdded": "2026-12-29",
+      "summary": "Firecracker microVM infrastructure for long-running agents with snapshot, fork, and credentials broker.",
+      "tags": [
+        "firecracker",
+        "long-running",
+        "credentials",
+        "sdk"
+      ],
+      "usecase": "Use it to keep coding agents alive for days with pause, resume, and egress-locked keys outside the guest.",
+      "returning": false
+    },
+    {
+      "id": "sandvault-2026-12-29",
+      "title": "Sandvault",
+      "authors": "webcoyote",
+      "source": "GitHub",
+      "url": "https://github.com/webcoyote/sandvault",
+      "type": "tool",
+      "dateAdded": "2026-12-29",
+      "summary": "Native macOS sandbox via dedicated user account and sandbox-exec for common coding agents.",
+      "tags": [
+        "macos",
+        "sandbox-exec",
+        "local",
+        "cli"
+      ],
+      "usecase": "Use it to run Claude, Codex, Pi, or Freehand without VMs while keeping host keys and files out of reach.",
+      "returning": false
+    },
+    {
+      "id": "sandcastle-2026-12-29",
+      "title": "Sandcastle",
+      "authors": "mattpocock",
+      "source": "GitHub",
+      "url": "https://github.com/mattpocock/sandcastle",
+      "type": "repo",
+      "dateAdded": "2026-12-29",
+      "summary": "TypeScript library that orchestrates coding agents inside isolated sandboxes and merges commits back.",
+      "tags": [
+        "typescript",
+        "orchestration",
+        "sandbox",
+        "git"
+      ],
+      "usecase": "Use it to call sandcastle.run() so agent work lands as reviewable commits in your repo automatically.",
+      "returning": false
+    },
+    {
+      "id": "viamin-agent-harness-2026-12-29",
+      "title": "viamin agent-harness",
+      "authors": "viamin",
+      "source": "GitHub",
+      "url": "https://github.com/viamin/agent-harness",
+      "type": "harness",
+      "dateAdded": "2026-12-29",
+      "summary": "Actively released agent harness with sandbox-aware OpenCode support and unattended execution fixes.",
+      "tags": [
+        "harness",
+        "opencode",
+        "sandbox",
+        "release"
+      ],
+      "usecase": "Use it as a thin orchestration layer that honors external sandboxes for unattended coding runs.",
+      "returning": false
+    },
+    {
+      "id": "ecc-2026-12-29",
+      "title": "ECC",
+      "authors": "affaan-m",
+      "source": "GitHub",
+      "url": "https://github.com/affaan-m/ECC",
+      "type": "tool",
+      "dateAdded": "2026-12-29",
+      "summary": "Cross-harness skills, instincts, memory, and security pack that installs into many coding agent CLIs.",
+      "tags": [
+        "skills",
+        "memory",
+        "security",
+        "multi-harness"
+      ],
+      "usecase": "Use it to drop research-first skills, hooks, and AgentShield scanning onto Claude, Codex, or Pi.",
+      "returning": false
+    },
     {
       "id": "nono-2026-12-28",
       "title": "nono",
@@ -10664,126 +10790,6 @@
         "safety"
       ],
       "usecase": "Use it to standardize how distributed agents coordinate and apply policy before dispatch.",
-      "returning": false
-    },
-    {
-      "id": "kitaru-2026-10-27",
-      "title": "Kitaru",
-      "authors": "zenml-io",
-      "source": "GitHub",
-      "url": "https://github.com/zenml-io/kitaru",
-      "type": "harness",
-      "dateAdded": "2026-10-27",
-      "summary": "Record-replay and improvement system that treats agent runs as evidence-rich sessions with evaluators and cohorts.",
-      "tags": [
-        "eval",
-        "observability",
-        "replay",
-        "sdk"
-      ],
-      "usecase": "Use it to capture production agent traces, define evaluators and run bounded replay experiments.",
-      "returning": false
-    },
-    {
-      "id": "alt-agent-harness-2026-10-27",
-      "title": "alt-agent-harness",
-      "authors": "mngaonkar",
-      "source": "GitHub",
-      "url": "https://github.com/mngaonkar/alt-agent-harness",
-      "type": "repo",
-      "dateAdded": "2026-10-27",
-      "summary": "Tiny skill-based local agent harness that makes the model, tools and disk skills fully visible in one sitting.",
-      "tags": [
-        "harness",
-        "skills",
-        "minimal",
-        "local"
-      ],
-      "usecase": "Use it to learn and extend a minimal laptop agent loop with Anthropic-style skills folders.",
-      "returning": false
-    },
-    {
-      "id": "gpt-6-1-terra-arrives-in-github-copilot-2026-10-27",
-      "title": "GPT-6.1 Terra arrives in GitHub Copilot",
-      "authors": "GitHub",
-      "source": "GitHub Changelog",
-      "url": "https://github.blog/changelog/2026-10-26-gpt-6-1-terra-in-github-copilot/",
-      "type": "release",
-      "dateAdded": "2026-10-27",
-      "summary": "OpenAI’s GPT-6.1 Terra is generally available across Copilot surfaces for everyday agentic coding and terminal work at lower cost than the Sol variant. Early tests show stronger results on terminal and C# tasks than prior Terra models.",
-      "tags": [
-        "model",
-        "copilot",
-        "release"
-      ]
-    },
-    {
-      "id": "4-key-decisions-to-solidify-your-harness-2026-10-27",
-      "title": "4 Key Decisions to Solidify Your Harness",
-      "authors": "Tejas Kumar",
-      "source": "Decoding AI",
-      "url": "https://www.decodingai.com/p/4-key-decisions-to-solidify-your",
-      "type": "article",
-      "dateAdded": "2026-10-27",
-      "summary": "The essay argues that after the agent loop works, harness engineering reduces to four ownership questions: who decides done, who holds keys, who says stop, and who is blamed. It shows how moving those decisions into deterministic harness code separates model bugs from scaffolding bugs.",
-      "tags": [
-        "essay",
-        "harness-engineering",
-        "architecture"
-      ]
-    },
-    {
-      "id": "coop-2026-10-26",
-      "title": "coop",
-      "authors": "trailofbits",
-      "source": "GitHub",
-      "url": "https://github.com/trailofbits/coop",
-      "type": "tool",
-      "dateAdded": "2026-10-26",
-      "summary": "Rust CLI that spins disposable Firecracker or Lima VMs so coding agents get full Docker, git and compiler access with zero host risk.",
-      "tags": [
-        "microvm",
-        "isolation",
-        "cli",
-        "firecracker"
-      ],
-      "usecase": "Use it to launch Claude Code, Codex or Grok Build inside a fresh isolated VM per project and tear it down when done.",
-      "returning": false
-    },
-    {
-      "id": "agents-sandbox-2026-10-26",
-      "title": "agents-sandbox",
-      "authors": "inoio",
-      "source": "GitHub",
-      "url": "https://github.com/inoio/agents-sandbox",
-      "type": "tool",
-      "dateAdded": "2026-10-26",
-      "summary": "Launcher that places supported coding agents inside per-project microVMs while keeping secrets and host paths under operator control.",
-      "tags": [
-        "sandbox",
-        "microvm",
-        "secrets",
-        "launcher"
-      ],
-      "usecase": "Use it to keep your existing agent CLI workflow yet isolate each repo and inject secrets only as placeholders.",
-      "returning": false
-    },
-    {
-      "id": "runtm-2026-10-26",
-      "title": "Runtm",
-      "authors": "runtm-ai",
-      "source": "GitHub",
-      "url": "https://github.com/runtm-ai/runtm-coding-agent-runtime-control-plane",
-      "type": "harness",
-      "dateAdded": "2026-10-26",
-      "summary": "Open-source sandboxes and control plane where coding agents build, test and deploy software with live HTTPS URLs, logs and previews.",
-      "tags": [
-        "sandbox",
-        "deploy",
-        "runtime",
-        "control-plane"
-      ],
-      "usecase": "Use it to let any coding agent ship real software inside isolated environments that expose instant preview endpoints.",
       "returning": false
     }
   ]
