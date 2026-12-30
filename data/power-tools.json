@@ -1,7 +1,203 @@
 {
-  "lastUpdated": "2026-12-29",
-  "count": 856,
+  "lastUpdated": "2026-12-30",
+  "count": 863,
   "tools": [
+    {
+      "slug": "agent-sandbox",
+      "title": "abox",
+      "authors": "4shil",
+      "source": "GitHub",
+      "url": "https://github.com/4shil/agent-sandbox",
+      "type": "tool",
+      "summary": "Transparent local wrapper that launches coding agents inside isolated workspaces and records sessions without changing the agent UX.",
+      "usecase": "Use it to run claude, opencode, or codex under abox so every session is sandboxed and replayable by default.",
+      "tags": [
+        "sandbox",
+        "wrapper",
+        "cli",
+        "session-recording",
+        "local"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agensh",
+      "title": "Agensh",
+      "authors": "Microsoft Research (Zhihao Zhan et al.)",
+      "source": "GitHub",
+      "url": "https://github.com/microsoft/Agensh",
+      "type": "harness",
+      "summary": "Self-organized multi-agent harness that scales to 1,024 workers claiming sub-tasks without a central orchestrator, now installable as a skill for any-task teams.",
+      "usecase": "Use it to launch a retiring-worker swarm on long coding or analysis jobs where many peers share a workspace and merge progress asynchronously.",
+      "tags": [
+        "multi-agent",
+        "decentralized",
+        "research-origin"
+      ],
+      "firstSeen": "2026-10-25",
+      "lastSeen": "2026-12-30",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-eval-harness",
+      "title": "Agent Eval Harness",
+      "authors": "fullsend-ai / Open Data Hub",
+      "source": "GitHub",
+      "url": "https://github.com/opendatahub-io/agent-eval-harness",
+      "type": "harness",
+      "summary": "Declarative eval.yaml harness that generates cases, runs agents, judges with LLM and code scorers, traces in MLflow, and optimizes skills.",
+      "usecase": "Use it to turn skill packages into measurable eval suites with pairwise judges and HTML reports before shipping prompt changes.",
+      "tags": [
+        "eval",
+        "harness",
+        "mlflow",
+        "skills",
+        "benchmark"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentscope",
+      "title": "AgentScope",
+      "authors": "agentscope-ai",
+      "source": "GitHub",
+      "url": "https://github.com/agentscope-ai/agentscope",
+      "type": "tool",
+      "summary": "Production multi-agent framework with ReAct loops, toolkits, MCP, skills, context compaction, memory backends, and pluggable sandboxes.",
+      "usecase": "Use it to build observable multi-agent apps that deploy tools into Docker, bubblewrap, E2B, or K8s sandboxes with streaming APIs.",
+      "tags": [
+        "python",
+        "framework",
+        "multi-agent",
+        "sandbox",
+        "mcp"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "hexstrike-ai",
+      "title": "HexStrike AI",
+      "authors": "HexStrike community",
+      "source": "GitHub",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "type": "tool",
+      "summary": "MIT MCP cybersecurity automation platform that connects agents to large security toolsets for authorized pentest and research workflows.",
+      "usecase": "Use it to drive authorized vulnerability research from an MCP-compatible agent with a curated toolbox instead of ad hoc scripts.",
+      "tags": [
+        "security",
+        "mcp",
+        "pentest",
+        "automation",
+        "tools"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "ling-harness",
+      "title": "Ling-Harness",
+      "authors": "inclusionAI (Ant Group)",
+      "source": "GitHub",
+      "url": "https://github.com/inclusionAI/Ling-Harness",
+      "type": "tool",
+      "summary": "MIT terminal coding agent for hours-long jobs with deterministic output recovery, faithful compaction, sub-agents, and optional verification loops as self-contained binaries.",
+      "usecase": "Use it to run unattended multi-file coding jobs that survive repeated context compressions without relying on prompt discipline alone.",
+      "tags": [
+        "coding-agent",
+        "cli",
+        "long-horizon",
+        "compaction",
+        "binary"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "loop-agent",
+      "title": "loop-agent",
+      "authors": "happy-ryo",
+      "source": "GitHub",
+      "url": "https://github.com/happy-ryo/loop-agent",
+      "type": "harness",
+      "summary": "Runtime vocabulary and CLI for agent-authored work loops with gather, act, review, verify stages, stop conditions, and template harnesses.",
+      "usecase": "Use it to embed bounded gather-act-review-verify loops inside an existing app or agent with explicit artifact gates.",
+      "tags": [
+        "loop",
+        "harness",
+        "python",
+        "verification",
+        "templates"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "paperclip",
+      "title": "Paperclip",
+      "authors": "paperclipai",
+      "source": "GitHub",
+      "url": "https://github.com/paperclipai/paperclip",
+      "type": "harness",
+      "summary": "Open-source control plane and app for running teams of agents like a company: org charts, budgets, goals, approvals, and adapters for many harnesses.",
+      "usecase": "Use it to assign goals and cost caps across a mixed fleet of coding agents from one dashboard while keeping human approval gates.",
+      "tags": [
+        "orchestration",
+        "multi-agent",
+        "governance",
+        "dashboard",
+        "adapters"
+      ],
+      "firstSeen": "2026-10-02",
+      "lastSeen": "2026-12-30",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "skysandbox",
+      "title": "SkySandbox",
+      "authors": "ginio15",
+      "source": "GitHub",
+      "url": "https://github.com/ginio15/skysandbox",
+      "type": "repo",
+      "summary": "TypeScript runtime and MCP server for transactional microVM snapshot-before-mutation, rollback, and PromptShield patterns around computer-use agents.",
+      "usecase": "Use it to wrap computer-use sessions so failed or injected actions roll back to a clean snapshot in one call.",
+      "tags": [
+        "sandbox",
+        "microvm",
+        "mcp",
+        "computer-use",
+        "rollback"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "vostride",
       "title": "Agent QA",
@@ -9985,26 +10181,6 @@
       ]
     },
     {
-      "slug": "agensh",
-      "title": "Agensh",
-      "authors": "Microsoft Research (Zhihao Zhan et al.)",
-      "source": "GitHub",
-      "url": "https://github.com/microsoft/Agensh",
-      "type": "harness",
-      "summary": "Self-organized multi-agent harness that scales to 1024 agents with async task claiming, shared workspace, and no central orchestrator.",
-      "usecase": "Use it to spin up large peer teams that rebuild reference programs from observations on ProgramBench-style tasks.",
-      "tags": [
-        "multi-agent",
-        "decentralized",
-        "research-origin"
-      ],
-      "firstSeen": "2026-10-25",
-      "lastSeen": "2026-10-25",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "welcome-home-agents",
       "title": "Agent HQ primitives (open ecosystem view)",
       "authors": "GitHub",
@@ -12330,28 +12506,6 @@
         "fork",
         "sandbox",
         "parallel"
-      ],
-      "firstSeen": "2026-10-02",
-      "lastSeen": "2026-10-02",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "paperclip",
-      "title": "Paperclip",
-      "authors": "paperclipai",
-      "source": "GitHub",
-      "url": "https://github.com/paperclipai/paperclip",
-      "type": "harness",
-      "summary": "Open-source app and server for managing teams of AI agents at work with org charts, budgets, goals, adapters, and cost tracking.",
-      "usecase": "Use it to hire heterogeneous agents as employees, assign company goals, and track handoffs and spend from one dashboard.",
-      "tags": [
-        "orchestration",
-        "multi-agent",
-        "governance",
-        "dashboard",
-        "adapters"
       ],
       "firstSeen": "2026-10-02",
       "lastSeen": "2026-10-02",
