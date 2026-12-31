@@ -1,7 +1,69 @@
 {
-  "lastUpdated": "2026-12-30",
-  "count": 863,
+  "lastUpdated": "2026-12-31",
+  "count": 865,
   "tools": [
+    {
+      "slug": "agentic-coding-harness",
+      "title": "agentic-coding-harness",
+      "authors": "sblattj",
+      "source": "GitHub",
+      "url": "https://github.com/sblattj/agentic-coding-harness",
+      "type": "tool",
+      "summary": "CLI that launches, meters, and verifies multiple coding agents with budget caps, OTel spans, Langfuse traces, and a live dashboard.",
+      "usecase": "Use it to run and cost-control Claude Code, Codex, Gemini CLI, and peers from one normalized event stream.",
+      "tags": [
+        "metering",
+        "observability",
+        "multi-agent",
+        "cli"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "plimsollmark",
+      "title": "Plimsoll",
+      "authors": "cagster / plimsollmark",
+      "source": "GitHub",
+      "url": "https://github.com/plimsollmark",
+      "type": "repo",
+      "summary": "Self-hosted Go sandbox daemon that unifies WASM, Docker, gVisor, and microVM backends with checksummed runs and credential proxying.",
+      "usecase": "Use it to give any agent a switchable isolation tier so local tests and production VMs share the same client.",
+      "tags": [
+        "sandbox",
+        "self-hosted",
+        "multi-backend",
+        "go"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "prime-agent",
+      "title": "Prime Agent",
+      "authors": "PrimeIntellect-ai",
+      "source": "GitHub",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+      "type": "tool",
+      "summary": "Self-improving RLM coding and research harness built on a persistent Python REPL plus continual harness state that the agent can refine.",
+      "usecase": "Use it to run long-horizon coding or eval tasks where context lives as variables and subagents are spawned as programmable function calls.",
+      "tags": [
+        "rlm",
+        "research",
+        "continual"
+      ],
+      "firstSeen": "2026-09-15",
+      "lastSeen": "2026-12-31",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-sandbox",
       "title": "abox",
@@ -14667,26 +14729,6 @@
         "sandbox",
         "go",
         "os-primitives"
-      ],
-      "firstSeen": "2026-09-15",
-      "lastSeen": "2026-09-15",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "prime-agent",
-      "title": "Prime Agent",
-      "authors": "PrimeIntellect-ai",
-      "source": "GitHub",
-      "url": "https://github.com/PrimeIntellect-ai/prime-agent",
-      "type": "tool",
-      "summary": "Self-improving RLM coding and research agent with a continual harness for durable skills, memory, and subagents.",
-      "usecase": "Use it to run long-horizon research loops where context lives as REPL variables and refinable harness state.",
-      "tags": [
-        "rlm",
-        "research",
-        "continual"
       ],
       "firstSeen": "2026-09-15",
       "lastSeen": "2026-09-15",

@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "issues": [
+    {
+      "date": "2026-12-31",
+      "title": "MicroVM sandboxes and thin harnesses power users clone into their own loops",
+      "blurb": "Today's digest favors hardware-isolated runtimes and lightweight control planes that sit under the agent rather than another chat IDE. Power users get clone-and-run substrates, E2B-compatible microVMs, declarative gates, and self-refining loops they can wire themselves."
+    },
     {
       "date": "2026-12-30",
       "title": "Self-hosted harness layers that sit under any model",
@@ -290,14 +295,79 @@
       "date": "2026-10-29",
       "title": "Self-hosted sandboxes and harnesses that own the agent loop",
       "blurb": "Power users get cloneable isolation layers, control planes, and evolution loops that wire agents into durable production systems without closed IDE lock-in. The through-line is infrastructure you actually run and extend yourself."
-    },
-    {
-      "date": "2026-10-28",
-      "title": "MicroVM density and branchable isolation redefine agent runtimes",
-      "blurb": "Today's picks emphasize hardware-isolated microVMs, WASM sandboxes, and Kubernetes control planes that oversubscribe idle agents while preserving full state, credentials outside the guest, and clone-ready checkpoints. Power users get clone-and-run harnesses that turn long-horizon loops into durable, inspectable infrastructure rather than chat sessions."
     }
   ],
   "items": [
+    {
+      "id": "prime-agent-2026-12-31",
+      "title": "Prime Agent",
+      "authors": "Prime Intellect",
+      "source": "GitHub",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+      "type": "harness",
+      "dateAdded": "2026-12-31",
+      "summary": "Self-improving RLM coding and research harness built on a persistent Python REPL plus continual harness state that the agent can refine.",
+      "tags": [
+        "rlm",
+        "self-improving",
+        "repl",
+        "long-horizon"
+      ],
+      "usecase": "Use it to run long-horizon coding or eval tasks where context lives as variables and subagents are spawned as programmable function calls.",
+      "returning": false
+    },
+    {
+      "id": "agentic-coding-harness-2026-12-31",
+      "title": "agentic-coding-harness",
+      "authors": "sblattj",
+      "source": "GitHub",
+      "url": "https://github.com/sblattj/agentic-coding-harness",
+      "type": "tool",
+      "dateAdded": "2026-12-31",
+      "summary": "CLI that launches, meters, and verifies multiple coding agents with budget caps, OTel spans, Langfuse traces, and a live dashboard.",
+      "tags": [
+        "metering",
+        "observability",
+        "multi-agent",
+        "cli"
+      ],
+      "usecase": "Use it to run and cost-control Claude Code, Codex, Gemini CLI, and peers from one normalized event stream.",
+      "returning": false
+    },
+    {
+      "id": "plimsoll-2026-12-31",
+      "title": "Plimsoll",
+      "authors": "cagster / plimsollmark",
+      "source": "GitHub",
+      "url": "https://github.com/plimsollmark",
+      "type": "repo",
+      "dateAdded": "2026-12-31",
+      "summary": "Self-hosted Go sandbox daemon that unifies WASM, Docker, gVisor, and microVM backends with checksummed runs and credential proxying.",
+      "tags": [
+        "sandbox",
+        "self-hosted",
+        "multi-backend",
+        "go"
+      ],
+      "usecase": "Use it to give any agent a switchable isolation tier so local tests and production VMs share the same client.",
+      "returning": false
+    },
+    {
+      "id": "15-best-agent-harnesses-compared-on-cost-safety-and-license-2026-12-31",
+      "title": "15 Best Agent Harnesses Compared on cost, safety, and license",
+      "authors": "MarkTechPost",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+      "type": "article",
+      "dateAdded": "2026-12-31",
+      "summary": "Independent ranking of fifteen coding harnesses by cost per solved task, pass rate, prompt overhead, and default sandbox posture. Open harnesses top the board while closed IDEs trail on measured dollars per solved task.",
+      "tags": [
+        "article",
+        "benchmark",
+        "harness",
+        "cost"
+      ]
+    },
     {
       "id": "agensh-2026-12-30",
       "title": "Agensh",
@@ -10733,72 +10803,6 @@
         "local"
       ],
       "usecase": "Use it to run a fast local TUI or headless agent loop with no daemons or telemetry.",
-      "returning": false
-    },
-    {
-      "id": "github-agentic-workflows-generally-available-2026-10-29",
-      "title": "GitHub Agentic Workflows generally available",
-      "authors": "GitHub",
-      "source": "GitHub Blog",
-      "url": "https://github.blog/changelog/2026-10-28-github-agentic-workflows-generally-available/",
-      "type": "release",
-      "dateAdded": "2026-10-29",
-      "summary": "GitHub Agentic Workflows from GitHub Next is now GA. Natural language Markdown compiles to Actions YAML with sandboxed agents, model routing, budget forecasting and micro-VM isolation options.",
-      "tags": [
-        "github",
-        "actions",
-        "workflows",
-        "release"
-      ]
-    },
-    {
-      "id": "microsoft-opens-github-built-copilot-harness-via-foundry-2026-10-29",
-      "title": "Microsoft opens GitHub-built Copilot harness via Foundry",
-      "authors": "David Ramel",
-      "source": "Visual Studio Magazine",
-      "url": "https://visualstudiomagazine.com/articles/2026/10/28/microsoft-opens-github-built-copilot-harness-to-developers-through-foundry.aspx",
-      "type": "article",
-      "dateAdded": "2026-10-29",
-      "summary": "Microsoft is releasing the internal multi-model Copilot agent harness through Foundry as both SDK and managed runtime. It supports 20-plus frontier models, MCP, skills and a recent Rust port for lower overhead.",
-      "tags": [
-        "microsoft",
-        "foundry",
-        "harness",
-        "sdk"
-      ]
-    },
-    {
-      "id": "anthropic-open-sources-sandbox-runtime-for-os-level-agent-isolation-2026-10-29",
-      "title": "Anthropic open-sources sandbox-runtime for OS-level agent isolation",
-      "authors": "MarkTechPost",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/10/24/anthropic-sandbox-runtime-ai-agent-sandbox/",
-      "type": "release",
-      "dateAdded": "2026-10-29",
-      "summary": "Anthropic released sandbox-runtime, an OS-level sandbox using Seatbelt on macOS and bubblewrap on Linux. It restricts filesystem and network for any process or MCP server without containers and powers Claude Code bash isolation.",
-      "tags": [
-        "anthropic",
-        "sandbox",
-        "os-level",
-        "security"
-      ]
-    },
-    {
-      "id": "fast-sandbox-2026-10-28",
-      "title": "Fast Sandbox",
-      "authors": "opensandbox-group",
-      "source": "GitHub",
-      "url": "https://github.com/opensandbox-group/fast-sandbox",
-      "type": "harness",
-      "dateAdded": "2026-10-28",
-      "summary": "Firecracker microVM runtime on Kubernetes with warm Fastlet pools, snapshot restore, and XFS reflink for sub-100 ms agent sandbox creation.",
-      "tags": [
-        "firecracker",
-        "kubernetes",
-        "snapshot",
-        "pool"
-      ],
-      "usecase": "Use it to back high-throughput eval or code-interpreter fleets with hardware isolation and declarative CRDs.",
       "returning": false
     }
   ]
