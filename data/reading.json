@@ -1,6 +1,11 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "issues": [
+    {
+      "date": "2027-01-01",
+      "title": "Local-first harnesses that own isolation, contracts, and evolution",
+      "blurb": "Power users are wiring self-hosted runtimes, fail-closed gates, trajectory collectors, and meta-evolution loops instead of renting closed IDEs. Today's picks emphasize clone-and-run control planes, micro-isolation, and harnesses that improve themselves while the model stays fixed."
+    },
     {
       "date": "2026-12-31",
       "title": "MicroVM sandboxes and thin harnesses power users clone into their own loops",
@@ -290,14 +295,124 @@
       "date": "2026-10-30",
       "title": "MicroVM isolation and K8s control planes that put the agent loop under power-user ownership",
       "blurb": "Today's picks center on cloneable sandboxes, zero-trust runtimes, and self-hosted harnesses that isolate untrusted agent code while exposing orchestration primitives. Power users get density, credential brokering, and durable sessions without closed IDE lock-in."
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Self-hosted sandboxes and harnesses that own the agent loop",
-      "blurb": "Power users get cloneable isolation layers, control planes, and evolution loops that wire agents into durable production systems without closed IDE lock-in. The through-line is infrastructure you actually run and extend yourself."
     }
   ],
   "items": [
+    {
+      "id": "agent-harness-framework-2027-01-01",
+      "title": "Agent Harness Framework",
+      "authors": "madebywild",
+      "source": "GitHub",
+      "url": "https://github.com/madebywild/agent-harness",
+      "type": "tool",
+      "dateAdded": "2027-01-01",
+      "summary": "Unified TypeScript config manager that treats prompts, skills, MCP servers and subagents as composable source and emits provider-specific artifacts.",
+      "tags": [
+        "config",
+        "multi-provider",
+        "skills"
+      ],
+      "usecase": "Use it to keep Codex, Claude Code, Copilot and Cursor configs synchronized from one monorepo .harness directory.",
+      "returning": false
+    },
+    {
+      "id": "crush-2027-01-01",
+      "title": "Crush",
+      "authors": "Charmbracelet",
+      "source": "GitHub",
+      "url": "https://github.com/charmbracelet/crush",
+      "type": "tool",
+      "dateAdded": "2027-01-01",
+      "summary": "Fast terminal coding agent with multi-model sessions, LSP awareness, ACP editor support and a drastically smaller system prompt.",
+      "tags": [
+        "terminal",
+        "coding-agent",
+        "acp"
+      ],
+      "usecase": "Use it to drive multi-provider coding sessions from a static binary that also plugs into ACP-capable editors.",
+      "returning": false
+    },
+    {
+      "id": "claw-code-agent-2027-01-01",
+      "title": "Claw Code Agent",
+      "authors": "HarnessLab",
+      "source": "GitHub",
+      "url": "https://github.com/HarnessLab/claw-code-agent",
+      "type": "repo",
+      "dateAdded": "2027-01-01",
+      "summary": "Zero-dependency Python reimplementation of a Claude Code-style agent architecture aimed at local open-weight models.",
+      "tags": [
+        "python",
+        "local-models",
+        "clone-and-run"
+      ],
+      "usecase": "Use it to run a full local coding agent loop against any OpenAI-compatible server without heavy external runtimes.",
+      "returning": false
+    },
+    {
+      "id": "coding-harness-tracing-2027-01-01",
+      "title": "Coding Harness Tracing",
+      "authors": "Arize-ai",
+      "source": "GitHub",
+      "url": "https://github.com/Arize-ai/coding-harness-tracing",
+      "type": "tool",
+      "dateAdded": "2027-01-01",
+      "summary": "Tracing integrations that emit spans for prompts, tool calls and session lifecycle from popular coding harnesses into Arize or Phoenix.",
+      "tags": [
+        "observability",
+        "tracing",
+        "eval"
+      ],
+      "usecase": "Use it to instrument existing coding-agent sessions for observability without rewriting the agent loop.",
+      "returning": false
+    },
+    {
+      "id": "sandbase-skills-2027-01-01",
+      "title": "SandBase Skills",
+      "authors": "SandBase",
+      "source": "GitHub",
+      "url": "https://github.com/sandbaseai/sandbase-skills",
+      "type": "repo",
+      "dateAdded": "2027-01-01",
+      "summary": "Reusable skill packages for research, marketing and business workflows that plug into the SandBase harness.",
+      "tags": [
+        "skills",
+        "local-first",
+        "packages"
+      ],
+      "usecase": "Use it to give local SandBase agents ready-made skill packs without writing every tool from scratch.",
+      "returning": false
+    },
+    {
+      "id": "crush-v1-2-ships-acp-support-and-half-size-system-prompt-2027-01-01",
+      "title": "Crush v1.2 ships ACP support and half-size system prompt",
+      "authors": "Charmbracelet",
+      "source": "GitHub Releases",
+      "url": "https://github.com/charmbracelet/crush/releases",
+      "type": "release",
+      "dateAdded": "2027-01-01",
+      "summary": "Crush 1.2 adds Agent Client Protocol support so editors can host full Crush sessions, cuts the interactive system prompt roughly in half, and improves memory and first-token latency. The release keeps the static multi-platform binary model while expanding editor integration.",
+      "tags": [
+        "terminal",
+        "acp",
+        "release"
+      ]
+    },
+    {
+      "id": "same-model-better-agent-what-harness-engineering-changes-2027-01-01",
+      "title": "Same Model, Better Agent: what harness engineering changes",
+      "authors": "muratcanumit",
+      "source": "GitHub Gist",
+      "url": "https://gist.github.com/muratcanumit/e8b335e1f50760f53750475a23f63564",
+      "type": "article",
+      "dateAdded": "2027-01-01",
+      "summary": "The essay argues that moving from a minimal to a full harness moved coding-task scores far more than swapping models inside the same harness. It lists five concrete harness levers (failure handling, measurement, permissions, sensors, recovery) power users can fix this week.",
+      "tags": [
+        "essay",
+        "harness-engineering",
+        "practice"
+      ]
+    },
     {
       "id": "prime-agent-2026-12-31",
       "title": "Prime Agent",
@@ -10682,127 +10797,6 @@
         "integrations"
       ],
       "usecase": "Use it to give LangChain, OpenAI Agents or smolagents a one-call Firecracker backend with credential brokering.",
-      "returning": false
-    },
-    {
-      "id": "agro-2026-10-30",
-      "title": "AGRO",
-      "authors": "mifunedev",
-      "source": "GitHub",
-      "url": "https://github.com/mifunedev/agro",
-      "type": "harness",
-      "dateAdded": "2026-10-30",
-      "summary": "Agent Governance Runtime Orchestrator that packages Docker sandboxes and shared procedures for side-by-side coding harnesses under operator control.",
-      "tags": [
-        "governance",
-        "docker",
-        "workspace",
-        "herdr"
-      ],
-      "usecase": "Use it to give multiple coding agents a portable workspace with Herdr, microsandbox and tool installs inside one governed sandbox.",
-      "returning": false
-    },
-    {
-      "id": "awesome-agent-sandboxes-2026-10-30",
-      "title": "awesome-agent-sandboxes",
-      "authors": "arjan",
-      "source": "GitHub",
-      "url": "https://github.com/arjan/awesome-agent-sandboxes",
-      "type": "repo",
-      "dateAdded": "2026-10-30",
-      "summary": "Curated list of code-execution sandboxes for LLM agents spanning cloud microVMs, self-hosted Firecracker options and process jails.",
-      "tags": [
-        "sandbox",
-        "microvm",
-        "comparison"
-      ],
-      "usecase": "Use it to pick isolation strength versus startup latency for your agent eval or production hands.",
-      "returning": false
-    },
-    {
-      "id": "herdr-2026-10-30",
-      "title": "herdr",
-      "authors": "herdrdev",
-      "source": "GitHub",
-      "url": "https://github.com/herdrdev/herdr",
-      "type": "tool",
-      "dateAdded": "2026-10-30",
-      "summary": "Rust terminal workspace and multiplexer runtime that hosts coding agents with TUI panes, orchestration hooks and low-overhead session management.",
-      "tags": [
-        "rust",
-        "tui",
-        "multiplexer",
-        "terminal"
-      ],
-      "usecase": "Use it as the interactive shell layer under multiple parallel agent CLIs on a single machine.",
-      "returning": false
-    },
-    {
-      "id": "akamai-launches-agent-sandbox-and-inference-for-ai-generated-code-2026-10-30",
-      "title": "Akamai launches Agent Sandbox and Inference for AI-generated code",
-      "authors": "CryptoBriefing",
-      "source": "CryptoBriefing",
-      "url": "https://cryptobriefing.com/akamai-launches-agent-sandbox-ai-security/",
-      "type": "release",
-      "dateAdded": "2026-10-30",
-      "summary": "Akamai shipped Agent Sandbox in beta, isolating agent-written code inside WebAssembly via the open Spin framework with tight compute, memory and egress limits. It launched alongside Akamai Inference, a managed OpenAI-compatible service for open-weight models.",
-      "tags": [
-        "sandbox",
-        "wasm",
-        "akamai",
-        "inference"
-      ]
-    },
-    {
-      "id": "managed-deep-agents-0-10-public-beta-adds-browser-use-and-async-subagents-2026-10-30",
-      "title": "Managed Deep Agents 0.10 public beta adds browser use and async subagents",
-      "authors": "LangChain",
-      "source": "X / LangChain",
-      "url": "https://x.com/LangChain/status/2115854162202444119",
-      "type": "release",
-      "dateAdded": "2026-10-30",
-      "summary": "LangChain released Managed Deep Agents 0.10 with built-in browser tools running in LangSmith sandboxes so agents can act on sites without APIs. Async subagents let long tasks run in the background while the main agent continues the conversation.",
-      "tags": [
-        "langchain",
-        "browser",
-        "subagents",
-        "sandbox"
-      ]
-    },
-    {
-      "id": "sandstorm-2026-10-29",
-      "title": "Sandstorm",
-      "authors": "deeplethe",
-      "source": "GitHub",
-      "url": "https://github.com/deeplethe/sandstorm",
-      "type": "repo",
-      "dateAdded": "2026-10-29",
-      "summary": "gVisor-based fleet that checkpoints idle agent sandboxes so cheap machines hold thousands of paused instances.",
-      "tags": [
-        "gvisor",
-        "checkpoint",
-        "fleet",
-        "density"
-      ],
-      "usecase": "Use it to oversubscribe hosts and wake frozen sandboxes on demand for fan-out agent workloads.",
-      "returning": false
-    },
-    {
-      "id": "ka-harness-2026-10-29",
-      "title": "Ka Harness",
-      "authors": "jaltez",
-      "source": "GitHub",
-      "url": "https://github.com/jaltez/ka",
-      "type": "tool",
-      "dateAdded": "2026-10-29",
-      "summary": "Extremely lightweight model-agnostic coding agent harness written in Rust as a single static binary.",
-      "tags": [
-        "rust",
-        "lightweight",
-        "tui",
-        "local"
-      ],
-      "usecase": "Use it to run a fast local TUI or headless agent loop with no daemons or telemetry.",
       "returning": false
     }
   ]

@@ -1,7 +1,109 @@
 {
-  "lastUpdated": "2026-12-31",
-  "count": 865,
+  "lastUpdated": "2027-01-01",
+  "count": 868,
   "tools": [
+    {
+      "slug": "agent-harness",
+      "title": "Agent Harness Framework",
+      "authors": "madebywild",
+      "source": "GitHub",
+      "url": "https://github.com/madebywild/agent-harness",
+      "type": "tool",
+      "summary": "Unified TypeScript config manager that treats prompts, skills, MCP servers and subagents as composable source and emits provider-specific artifacts.",
+      "usecase": "Use it to keep Codex, Claude Code, Copilot and Cursor configs synchronized from one monorepo .harness directory.",
+      "tags": [
+        "config",
+        "multi-provider",
+        "skills"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "claw-code-agent",
+      "title": "Claw Code Agent",
+      "authors": "HarnessLab",
+      "source": "GitHub",
+      "url": "https://github.com/HarnessLab/claw-code-agent",
+      "type": "repo",
+      "summary": "Zero-dependency Python reimplementation of a Claude Code-style agent architecture aimed at local open-weight models.",
+      "usecase": "Use it to run a full local coding agent loop against any OpenAI-compatible server without heavy external runtimes.",
+      "tags": [
+        "Python",
+        "local-models",
+        "plugins"
+      ],
+      "firstSeen": "2026-09-09",
+      "lastSeen": "2027-01-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "coding-harness-tracing",
+      "title": "Coding Harness Tracing",
+      "authors": "Arize-ai",
+      "source": "GitHub",
+      "url": "https://github.com/Arize-ai/coding-harness-tracing",
+      "type": "tool",
+      "summary": "Tracing integrations that emit spans for prompts, tool calls and session lifecycle from popular coding harnesses into Arize or Phoenix.",
+      "usecase": "Use it to instrument existing coding-agent sessions for observability without rewriting the agent loop.",
+      "tags": [
+        "observability",
+        "tracing",
+        "eval"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "crush",
+      "title": "Crush",
+      "authors": "Charmbracelet",
+      "source": "GitHub",
+      "url": "https://github.com/charmbracelet/crush",
+      "type": "tool",
+      "summary": "Fast terminal coding agent with multi-model sessions, LSP awareness, ACP editor support and a drastically smaller system prompt.",
+      "usecase": "Use it to drive multi-provider coding sessions from a static binary that also plugs into ACP-capable editors.",
+      "tags": [
+        "cli",
+        "tui",
+        "go",
+        "mcp",
+        "lsp"
+      ],
+      "firstSeen": "2026-09-05",
+      "lastSeen": "2027-01-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "sandbase-skills",
+      "title": "SandBase Skills",
+      "authors": "SandBase",
+      "source": "GitHub",
+      "url": "https://github.com/sandbaseai/sandbase-skills",
+      "type": "repo",
+      "summary": "Reusable skill packages for research, marketing and business workflows that plug into the SandBase harness.",
+      "usecase": "Use it to give local SandBase agents ready-made skill packs without writing every tool from scratch.",
+      "tags": [
+        "skills",
+        "local-first",
+        "packages"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agentic-coding-harness",
       "title": "agentic-coding-harness",
@@ -16287,26 +16389,6 @@
       ]
     },
     {
-      "slug": "claw-code-agent",
-      "title": "Claw Code Agent",
-      "authors": "HarnessLab",
-      "source": "GitHub",
-      "url": "https://github.com/HarnessLab/claw-code-agent",
-      "type": "repo",
-      "summary": "Zero-external-dependency Python reimplementation of a full coding-agent architecture with plugins, nested delegation, MCP, worktrees, and a local GUI.",
-      "usecase": "Use it to run a complete local-model coding loop with session persistence and custom agent profiles without Rust or TypeScript toolchains.",
-      "tags": [
-        "Python",
-        "local-models",
-        "plugins"
-      ],
-      "firstSeen": "2026-09-09",
-      "lastSeen": "2026-09-09",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "evolving-agent-harnesses",
       "title": "evolving-agent-harnesses",
       "authors": "prakashkagitha",
@@ -17253,28 +17335,6 @@
         "eval",
         "observability",
         "optimization"
-      ],
-      "firstSeen": "2026-09-05",
-      "lastSeen": "2026-09-05",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "crush",
-      "title": "Crush",
-      "authors": "Charmbracelet",
-      "source": "GitHub",
-      "url": "https://github.com/charmbracelet/crush",
-      "type": "tool",
-      "summary": "Go-native terminal coding agent with polished TUI, LSP intelligence, multi-provider switching mid-session, MCP extensibility, and session persistence.",
-      "usecase": "Use it to run provider-agnostic agentic coding sessions directly in the terminal with LSP-backed edits and MCP tools.",
-      "tags": [
-        "cli",
-        "tui",
-        "go",
-        "mcp",
-        "lsp"
       ],
       "firstSeen": "2026-09-05",
       "lastSeen": "2026-09-05",
