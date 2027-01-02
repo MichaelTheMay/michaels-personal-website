@@ -1,7 +1,154 @@
 {
-  "lastUpdated": "2027-01-01",
-  "count": 868,
+  "lastUpdated": "2027-01-02",
+  "count": 873,
   "tools": [
+    {
+      "slug": "agent-harness-kit",
+      "title": "Agent Harness Kit",
+      "authors": "Eduardo-Salvador",
+      "source": "GitHub",
+      "url": "https://github.com/Eduardo-Salvador/Agent-Harness-Kit",
+      "type": "harness",
+      "summary": "Installable governance layer for Codex and Claude-style agents with durable context, task graphs, and bounded recovery.",
+      "usecase": "Use it to add preflight, scoped lanes, and resumeable graphs around an existing coding agent without rewriting it.",
+      "tags": [
+        "governance",
+        "coding-agent",
+        "contracts",
+        "local"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-house",
+      "title": "agent-house",
+      "authors": "mariobm",
+      "source": "GitHub",
+      "url": "https://github.com/mariobm/agent-house",
+      "type": "tool",
+      "summary": "Self-hostable stateful Linux microVM sandboxes for coding agents with client install and KVM-backed servers.",
+      "usecase": "Use it to give coding agents persistent machines on a Linux box you control without a public API port.",
+      "tags": [
+        "microvm",
+        "self-host",
+        "persistent",
+        "snapshots"
+      ],
+      "firstSeen": "2026-10-06",
+      "lastSeen": "2027-01-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agentplaza",
+      "title": "AgentPlaza",
+      "authors": "JumpHash",
+      "source": "GitHub",
+      "url": "https://github.com/JumpHash/agentplaza",
+      "type": "harness",
+      "summary": "Self-hosted control plane that runs each agent in a sealed microVM with JHRL laws, budgets, review, and STOP ALL.",
+      "usecase": "Use it to leave overnight agent fleets on your hardware with signed transcripts and per-call policy gates.",
+      "tags": [
+        "microvm",
+        "control-plane",
+        "policy",
+        "self-hosted"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "codeduet-microvm-ai-agent-sandbox",
+      "title": "codeduet microvm sandbox",
+      "authors": "CodeDuet",
+      "source": "GitHub",
+      "url": "https://github.com/CodeDuet/codeduet-microvm-ai-agent-sandbox",
+      "type": "tool",
+      "summary": "Cloud Hypervisor microVM sandbox with Linux and Windows guests, FastAPI control plane, and snapshot restore.",
+      "usecase": "Use it to provision hardware-isolated agent VMs with REST control and multi-OS guest support.",
+      "tags": [
+        "cloud-hypervisor",
+        "sdk",
+        "multi-os",
+        "isolation"
+      ],
+      "firstSeen": "2026-10-28",
+      "lastSeen": "2027-01-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "agent-house",
+      "title": "ealush Agent House",
+      "authors": "ealush",
+      "source": "GitHub",
+      "url": "https://github.com/ealush/agent-house",
+      "type": "harness",
+      "summary": "Self-hosted home for multiple coding-agent CLIs with shared spaces, mail, tmux sessions, and phone clients.",
+      "usecase": "Use it to coordinate several real CLI agents on one always-on machine and decide escalations from iOS or web.",
+      "tags": [
+        "multi-agent",
+        "tmux",
+        "self-hosted",
+        "orchestration"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "flue",
+      "title": "Flue",
+      "authors": "withastro",
+      "source": "GitHub",
+      "url": "https://github.com/withastro/flue",
+      "type": "harness",
+      "summary": "TypeScript agent harness framework with built-in sessions, tools, skills, and sandbox hooks for headless autonomous agents.",
+      "usecase": "Use it to define agents as TypeScript functions and deploy the same harness to Node, Cloudflare, or CI.",
+      "tags": [
+        "typescript",
+        "framework",
+        "sandbox",
+        "headless"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
+    {
+      "slug": "voidrun",
+      "title": "VoidRun",
+      "authors": "voidrun-ai",
+      "source": "GitHub",
+      "url": "https://github.com/voidrun-ai/voidrun",
+      "type": "repo",
+      "summary": "Go API and microVM sandbox stack for code interpreter, computer use, files, PTY, and MCP over cloud-hypervisor.",
+      "usecase": "Use it to self-host fast agent sandboxes with REST, WebSocket streams, and organization API keys.",
+      "tags": [
+        "microvm",
+        "sandbox",
+        "go",
+        "mcp"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "algorithms": [
+        "digest"
+      ]
+    },
     {
       "slug": "agent-harness",
       "title": "Agent Harness Framework",
@@ -10030,27 +10177,6 @@
       ]
     },
     {
-      "slug": "codeduet-microvm-ai-agent-sandbox",
-      "title": "codeduet microvm sandbox",
-      "authors": "CodeDuet",
-      "source": "GitHub",
-      "url": "https://github.com/CodeDuet/codeduet-microvm-ai-agent-sandbox",
-      "type": "tool",
-      "summary": "Cloud Hypervisor based microVM sandbox system with Python SDK supporting Linux and Windows guests for hardware-isolated agent code.",
-      "usecase": "Use it to launch REST-managed VMs that execute untrusted agent code with bidirectional host-guest HTTP.",
-      "tags": [
-        "cloud-hypervisor",
-        "sdk",
-        "multi-os",
-        "isolation"
-      ],
-      "firstSeen": "2026-10-28",
-      "lastSeen": "2026-10-28",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
       "slug": "fast-sandbox",
       "title": "Fast Sandbox",
       "authors": "opensandbox-group",
@@ -12254,27 +12380,6 @@
       ],
       "firstSeen": "2026-10-07",
       "lastSeen": "2026-10-07",
-      "algorithms": [
-        "digest"
-      ]
-    },
-    {
-      "slug": "agent-house",
-      "title": "agent-house",
-      "authors": "mariobm",
-      "source": "GitHub",
-      "url": "https://github.com/mariobm/agent-house",
-      "type": "tool",
-      "summary": "Self-hostable stateful Linux microVMs for coding agents with client on Mac/Linux and server-side isolation plus snapshots.",
-      "usecase": "Use it to give agents persistent interactive shells and files on hardware you control without public ports.",
-      "tags": [
-        "microvm",
-        "self-host",
-        "persistent",
-        "snapshots"
-      ],
-      "firstSeen": "2026-10-06",
-      "lastSeen": "2026-10-06",
       "algorithms": [
         "digest"
       ]
